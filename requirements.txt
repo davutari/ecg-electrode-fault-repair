@@ -1,0 +1,11 @@
+# versions used for the published results (CPU-only PyTorch)
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+torch==2.14.1
+wfdb==4.3.1
+lightgbm==4.7.0
+matplotlib==3.10.9
+pyarrow
+requests

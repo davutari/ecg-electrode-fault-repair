@@ -1,0 +1,10 @@
+part,parameters,ms_per_record_batch512,ms_single_record,machine
+decoder,151835.0,,,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu, 8 threads"
+"classifier, small CNN",348437.0,,,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu, 8 threads"
+"classifier, residual network",2198485.0,,,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu, 8 threads"
+"repair (9 matrices 8 x 8, 9 scalars)",585.0,,,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu, 8 threads"
+decoder,,1.1988580076831568,8.616300066933036,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu, 8 threads"
+"repair, one pass",,0.5511990234481345,0.328300055116415,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu, 8 threads"
+"front end, two passes",,2.935370898740075,16.740200109779835,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu, 8 threads"
+"classifier, small CNN",,1.7397382812305295,7.304599974304438,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu, 8 threads"
+"classifier, residual network",,6.988345117406425,26.028600055724382,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu, 8 threads"

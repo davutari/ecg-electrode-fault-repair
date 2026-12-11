@@ -1,0 +1,5 @@
+# downloaded and prepared data: never committed
+data/
+__pycache__/
+*.pyc
+.made_by_make_release

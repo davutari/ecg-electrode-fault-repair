@@ -1,0 +1,13 @@
+scope,group,n,alarm_rate,alarm_rate_sd
+fold 9,no note,1639,0.039048200122025624,
+fold 9,baseline_drift,229,0.06986899563318777,
+fold 9,static_noise,331,0.12386706948640483,
+fold 9,burst_noise,52,0.17307692307692307,
+fold 9,electrodes_problems,4,0.0,
+fold 9,one chest lead named,107,0.102803738317757,
+all folds,no note,16789,0.03240216808624695,
+all folds,baseline_drift,1598,0.09762202753441802,
+all folds,static_noise,3260,0.08619631901840491,
+all folds,burst_noise,613,0.09624796084828711,
+all folds,electrodes_problems,30,0.2,
+all folds,one chest lead named,896,0.12388392857142858,
