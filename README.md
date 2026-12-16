@@ -66,7 +66,7 @@ Run from the repository root.
 | `real_faults.py`, `residual.py`, `detector_compare.py`, `detector_fusion.py`, `cinc2011.py` | recordings with real faults or quality notes | `real_faults*.csv`, `detector_*.csv`, `cinc2011.csv` |
 | `cost.py` | size and computing time | `cost.csv` |
 | `data_summary.py` | description of the data | `data_summary.csv`, `label_prevalence.csv` |
-| `make_figures.py` | figures of the article | figures |
+| `make_figures.py` | figures 2 to 6 and S1 of the article; figure 3 (`fig_example`) needs the prepared signals; figure 1 is a TikZ drawing of the manuscript | `manuscript/figures/` |
 
 `code/src/front_end.py` holds the final configuration of the front end used by these analyses.
 

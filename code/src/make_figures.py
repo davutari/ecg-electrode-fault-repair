@@ -15,9 +15,12 @@ from matplotlib.patches import FancyBboxPatch
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 RES, FIG = ROOT / "results", ROOT / "manuscript" / "figures"
-BLUE, ORANGE, AQUA, INK, GREY = "#257de0", "#f47230", "#00b894", "#191919", "#666666"
+# house style (paper-schematics palette, 2026-12-14): all text black, grey strokes, blue accent only for the front
+# end the paper adds; the augmented baseline dark grey, the plain classifier light grey, the oracle repair green
+BLUE, ORANGE, AQUA, INK, GREY = "#0969DA", "#57606A", "#2DA44E", "#000000", "#8C959F"
 plt.rcParams.update({"font.size": 8, "font.family": "serif", "axes.spines.top": False, "axes.spines.right": False,
-                     "axes.edgecolor": GREY, "axes.labelcolor": INK, "xtick.color": GREY, "ytick.color": GREY,
+                     "axes.edgecolor": "#57606A", "axes.labelcolor": INK, "xtick.color": "#57606A",
+                     "ytick.color": "#57606A", "xtick.labelcolor": INK, "ytick.labelcolor": INK, "text.color": INK,
                      "grid.color": "#e6e6e6", "grid.linewidth": 0.6, "legend.frameon": False, "pdf.fonttype": 42})
 SERIES = [("plain", "Plain classifier", GREY, "s", ":"), ("aug", "Augmented classifier", ORANGE, "o", "--"),
           ("repair+aug", "Front end + augmented", BLUE, "D", "-")]
@@ -49,10 +52,11 @@ def fig_forest():
     for i, (sfx, name) in enumerate(names):
         d = pd.read_csv(RES / f"repair_noise_augreal{sfx}_wide_other_second_half.csv")
         d = d[(d.condition == "em") & (d.faulty_electrodes == 1)]
-        for snr, c, m, off in ((-6, BLUE, "D", -0.16), (0, ORANGE, "o", 0.16)):
+        for snr, mfc, m, off in ((-6, BLUE, "D", -0.16), (0, "white", "o", 0.16)):   # both are gains of the front end
             r = d[d.snr_db == snr].iloc[0]
-            ax.errorbar(r.gain, i + off, xerr=[[r.gain - r.gain_lo], [r.gain_hi - r.gain]], color=c, marker=m, ms=4,
-                        lw=1.4, capsize=2, label=f"{snr} dB".replace("-", "−") if i == 0 else None)
+            ax.errorbar(r.gain, i + off, xerr=[[r.gain - r.gain_lo], [r.gain_hi - r.gain]], color=BLUE, marker=m,
+                        ms=4, mfc=mfc, mec=BLUE, lw=1.4, capsize=2,
+                        label=f"{snr} dB".replace("-", "−") if i == 0 else None)
     ax.axvline(0, color=INK, lw=0.7)
     ax.set_xticks([0, 0.01, 0.02, 0.03, 0.04])
     ax.set_yticks(range(len(names))); ax.set_yticklabels([n for _, n in names], color=INK); ax.invert_yaxis()
@@ -229,7 +233,7 @@ def sfig_per_label():
     d = d.assign(loss=d.clean - d["em_-6_augmented"]).sort_values("loss")
     fig, ax = plt.subplots(figsize=(4.6, 0.19 * len(d) + 0.9))
     yy = np.arange(len(d))
-    ax.hlines(yy, d["em_-6_augmented"], d["em_-6_front_end"], color="#d0d0d0", lw=1.2)
+    ax.hlines(yy, d["em_-6_augmented"], d["em_-6_front_end"], color="#D0D7DE", lw=1.2)
     ax.scatter(d.clean, yy, marker="|", s=60, color=INK, label="Clean recordings", zorder=3)
     ax.scatter(d["em_-6_augmented"], yy, marker="o", s=16, color=ORANGE, label="Augmented, EM −6 dB", zorder=3)
     ax.scatter(d["em_-6_front_end"], yy, marker="D", s=14, color=BLUE, label="Front end, EM −6 dB", zorder=3)
@@ -240,11 +244,14 @@ def sfig_per_label():
     save(fig, "sfig_per_label")
 
 
-FIGURES = {"fig_pipeline": (fig_pipeline, []), "fig_snr": (fig_snr, []), "fig_forest": (fig_forest, []),
+# fig_pipeline is drawn in TikZ since 2026-12-12: manuscript/figures/fig_pipeline.tex (house style gh-schematic);
+# fig_pipeline() is kept for reference and is no longer run.
+FIGURES = {"fig_snr": (fig_snr, []), "fig_forest": (fig_forest, []),
            "fig_faults": (fig_faults, []), "fig_example": (fig_example, []),
            "fig_fidelity": (fig_fidelity, ["repair_fidelity.csv"]), "sfig_per_label": (sfig_per_label, ["per_label.csv"])}
 
 if __name__ == "__main__":
+    FIG.mkdir(parents=True, exist_ok=True)
     for name in sys.argv[1:] or [n for n in FIGURES if n != "fig_example"]:
         fn, needs = FIGURES[name]
         missing = [f for f in needs if not (RES / f).exists()]
