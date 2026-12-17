@@ -2,6 +2,8 @@
 
 Seed s pairs the noise decoder and the classifiers trained with seed s. Test faults (fold 9, recorded noise) are
 the same for all seeds and methods: one electrode at -6 / 0 / 6 / 12 dB, and two different electrodes at 0 dB.
+--test_fold 10 evaluates the frozen models on PTB-XL fold 10, held out until the configuration was fixed (nothing
+is refitted; fold 9 remains the development fold of all other analyses).
 Repair runs the decoder up to two times (detect, repair, detect again). Difference in macro AUC with a paired
 bootstrap over records (1000 resamples, mean over seeds).
 Writes results/repair_noise_seeds.csv.
@@ -41,6 +43,8 @@ def main():
     ap.add_argument("--source", default=TRAIN_SOURCE,
                     help="test database; other than PTB-XL: all records (at most --max_records), nothing is refitted")
     ap.add_argument("--max_records", type=int, default=6000)
+    ap.add_argument("--test_fold", type=int, choices=[9, 10], default=9,
+                    help="PTB-XL test fold: 9 (development) or 10 (held out); models and thresholds are unchanged")
     ap.add_argument("--arch", choices=["cnn", "resnet"], default="cnn", help="backbone of the classifiers")
     ap.add_argument("--repair_other", action="store_true",
                     help="wide decoder: also repair the most likely electrode when the fault is called not confined, "
@@ -56,12 +60,14 @@ def main():
     out = "repair_noise_seeds.csv" if base == "aug" else f"repair_noise_{base}.csv"
     if args.source != TRAIN_SOURCE:
         out = out.replace(".csv", f"_{args.source}.csv")
+        if args.test_fold != 9:
+            ap.error("--test_fold applies to PTB-XL only")
     torch.set_num_threads(8)
     meta = pd.read_parquet(PROCESSED / f"{TRAIN_SOURCE}_meta.parquet")
     arr = np.load(PROCESSED / f"{TRAIN_SOURCE}_X.npy", mmap_mode="r")
     classes = list(meta.columns[meta.columns.get_loc("AF"):meta.columns.get_loc("STE") + 1])
     fold = meta.strat_fold.values
-    fit, thr_idx, val = np.flatnonzero(fold <= 7), np.flatnonzero(fold == 8), np.flatnonzero(fold == 9)
+    fit, thr_idx, val = np.flatnonzero(fold <= 7), np.flatnonzero(fold == 8), np.flatnonzero(fold == args.test_fold)
     cov = covariance(arr, fit)
     wf, dp, _ = fit_whitening(cov)
     y_thr, y_val = load(thr_idx, arr), load(val, arr)
@@ -109,6 +115,8 @@ def main():
     if args.noise_half == "second":
         banks = {kind: b[:, b.shape[1] // 2:] for kind, b in banks.items()}
         out = out.replace(".csv", "_second_half.csv")
+    if args.test_fold != 9:
+        out = out.replace(".csv", f"_fold{args.test_fold}.csv")
     conditions = [("clean", None, 0)] + [(kind, snr, 1) for kind in ("em", "ma") for snr in (-6, 0, 6, 12)] \
         + [("em", 0, 2), ("ma", 0, 2)]
     if args.source != TRAIN_SOURCE:

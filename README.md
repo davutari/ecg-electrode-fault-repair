@@ -46,13 +46,15 @@ Run from the repository root.
    python code/src/classifier_headroom.py --augment --real_noise --seed 0            # also seeds 1, 2
    python code/src/classifier_headroom.py --augment --real_noise --arch resnet --seed 0
    ```
-3. Main table, PTB-XL fold 9 and the external databases:
+3. Main table, PTB-XL fold 9 (development), the held-out PTB-XL fold 10 and the external databases:
    ```
    python code/src/repair_noise_seeds.py --baseline augreal --decoder wide --repair_other --noise_half second
+   python code/src/repair_noise_seeds.py --baseline augreal --decoder wide --repair_other --noise_half second --test_fold 10
    python code/src/repair_noise_seeds.py --baseline augreal --decoder wide --repair_other --noise_half second --source georgia
    python code/src/repair_noise_seeds.py --baseline augreal --decoder wide --repair_other --noise_half second --arch resnet
    ```
-   (`--source` also `chapman_shaoxing`, `cpsc_2018`, `ningbo`.)
+   (`--source` also `chapman_shaoxing`, `cpsc_2018`, `ningbo`.) Fold 10 was held out until the configuration was
+   fixed and evaluated once (`results/repair_noise_augreal_wide_other_second_half_fold10.csv`).
 4. Further analyses of the article:
 
 | Script | Analysis | Output in `results/` |
@@ -69,6 +71,16 @@ Run from the repository root.
 | `make_figures.py` | figures 2 to 6 and S1 of the article; figure 3 (`fig_example`) needs the prepared signals; figure 1 is a TikZ drawing of the manuscript | `manuscript/figures/` |
 
 `code/src/front_end.py` holds the final configuration of the front end used by these analyses.
+
+## Duplicates and literature search
+
+`results/duplicate_audit.csv` lists the duplicate pairs found by `code/prep/duplicate_audit.py` (identical lead II,
+or a correlation above 0.99 between normalised 250-point summaries of lead II): 71 pairs between Chapman-Shaoxing
+and Ningbo and 10 within CPSC 2018, which the article reports and did not remove, and 352 pairs between CPSC 2018 and
+CPSC 2018-Extra, a source not tested in the article.
+
+`literature_search/` documents the PubMed search behind the statement on related work in the article: the six
+queries with their hits and PMIDs, the screening of all 168 records by title and abstract, and the search log.
 
 ## Licence
 

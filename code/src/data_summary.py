@@ -1,6 +1,6 @@
 """Step 22: description of the test data (no model).
 
-For PTB-XL (folds 1-7, 8 and 9) and the random samples of 6000 records of the four external databases that every
+For PTB-XL (folds 1-7, 8, 9 and the held-out fold 10) and the random samples of 6000 records of the four external databases that every
 external test used (repair_noise_seeds.py: numpy default_rng(0), without replacement): records, age, share of
 female records, scored labels, and the prevalence of the 21 labels.
 Ages of 300 in PTB-XL mark patients older than 89 years; they are counted as 90 for the quartiles.
@@ -19,9 +19,9 @@ def main():
     classes = list(meta.columns[meta.columns.get_loc("AF"):meta.columns.get_loc("STE") + 1])
     fold = meta.strat_fold.values
     sets = {"PTB-XL folds 1-7 (fitting)": meta[fold <= 7], "PTB-XL fold 8 (thresholds)": meta[fold == 8],
-            "PTB-XL fold 9 (test)": meta[fold == 9]}
+            "PTB-XL fold 9 (test)": meta[fold == 9], "PTB-XL fold 10 (held-out test)": meta[fold == 10]}
     totals = {"PTB-XL folds 1-7 (fitting)": len(meta), "PTB-XL fold 8 (thresholds)": len(meta),
-              "PTB-XL fold 9 (test)": len(meta)}
+              "PTB-XL fold 9 (test)": len(meta), "PTB-XL fold 10 (held-out test)": len(meta)}
     for src, name in EXTERNAL.items():
         ext = pd.read_parquet(PROCESSED / f"{src}_meta.parquet")
         idx = np.arange(len(ext))

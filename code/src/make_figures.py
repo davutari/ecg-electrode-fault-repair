@@ -46,11 +46,15 @@ def fig_snr():
 
 
 def fig_forest():
-    names = [("", "PTB-XL (fold 9)"), ("_georgia", "Georgia"), ("_chapman_shaoxing", "Chapman-Shaoxing"),
-             ("_cpsc_2018", "CPSC 2018"), ("_ningbo", "Ningbo")]
-    fig, ax = plt.subplots(figsize=(4.6, 2.6))
-    for i, (sfx, name) in enumerate(names):
-        d = pd.read_csv(RES / f"repair_noise_augreal{sfx}_wide_other_second_half.csv")
+    names = [("repair_noise_augreal_wide_other_second_half.csv", "PTB-XL fold 9"),
+             ("repair_noise_augreal_wide_other_second_half_fold10.csv", "PTB-XL fold 10"),   # held out, run once
+             ("repair_noise_augreal_georgia_wide_other_second_half.csv", "Georgia"),
+             ("repair_noise_augreal_chapman_shaoxing_wide_other_second_half.csv", "Chapman-Shaoxing"),
+             ("repair_noise_augreal_cpsc_2018_wide_other_second_half.csv", "CPSC 2018"),
+             ("repair_noise_augreal_ningbo_wide_other_second_half.csv", "Ningbo")]
+    fig, ax = plt.subplots(figsize=(4.6, 2.9))
+    for i, (fname, name) in enumerate(names):
+        d = pd.read_csv(RES / fname)
         d = d[(d.condition == "em") & (d.faulty_electrodes == 1)]
         for snr, mfc, m, off in ((-6, BLUE, "D", -0.16), (0, "white", "o", 0.16)):   # both are gains of the front end
             r = d[d.snr_db == snr].iloc[0]
