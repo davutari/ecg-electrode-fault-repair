@@ -21,6 +21,12 @@ RESULTS = ROOT / "results" / "experiments"
 # recommended PTB-XL split: folds 1-8 train, 9 validation (thresholds, calibration), 10 internal test
 TRAIN_FOLDS, VAL_FOLDS, TEST_FOLDS = list(range(1, 9)), [9], [10]
 EXTERNAL = ["georgia", "chapman_shaoxing", "ningbo", "cpsc_2018", "cpsc_2018_extra", "st_petersburg_incart"]
+# Confirmation set, frozen after the analysis of the other databases (notes/confirmation_sph_frozen_2026-12-19.md). It joins the
+# evaluation sets only when the environment variable ECG_CONFIRMATION=1 is set, so that the scripts that rewrite
+# the outputs of every split leave the outputs of the other databases untouched; sph_predict.py writes the sph outputs.
+CONFIRMATION = ["sph"]
+if __import__("os").environ.get("ECG_CONFIRMATION") == "1":
+    EXTERNAL = EXTERNAL + CONFIRMATION
 PTBXL_SPLITS = ("train", "val", "ptbxl_test")
 
 

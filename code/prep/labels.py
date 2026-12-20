@@ -71,3 +71,40 @@ def snomed_to_vector(codes):
 def scp_to_vector(scp_codes):
     codes = set(scp_codes)
     return [int(bool(SCP[c] & codes)) for c in CLASSES]
+
+
+# SPH (Liu et al 2022): AHA statement codes -> classes, frozen in notes/confirmation_sph_mapping_2026-12-19.md
+# before the labels were read. Entries are (primary code, required modifier or None).
+SPH = {
+    "AF": {("50", None)}, "AFL": {("51", None)}, "IAVB": {("82", None)}, "RBBB": {("106", None)},
+    "IRBBB": {("105", None)}, "LBBB": {("104", None)}, "LAnFB": {("101", None)}, "LQRSV": {("125", None)},
+    "LQT": {("148", None)}, "PAC": {("30", None), ("31", None)}, "PVC": {("60", None)}, "SB": {("22", None)},
+    "STach": {("21", None)}, "SA": {("23", None)}, "TAb": {("147", None)}, "TInv": {("147", "367")},
+    "STD": {("145", "362")}, "STE": {("145", "363")},
+}
+SPH_NOT_NSR = {"21", "22", "50", "51", "54", "108"}  # derived NSR: none of these primary codes
+SPH_NOT_EVALUABLE = ["NSIVCB", "PR"]
+
+
+def sph_statements(aha):
+    """'22;23' or '30+308;60' -> list of (primary, set of modifiers)."""
+    out = []
+    for s in filter(None, (t.strip() for t in str(aha).split(";"))):
+        p = s.split("+")
+        out.append((p[0], set(p[1:])))
+    return out
+
+
+def sph_to_vector(aha, nsr_code20):
+    """Class vector of one SPH record. nsr_code20: True when code 20 is used for NSR (mapping rule, branch 1)."""
+    st = sph_statements(aha)
+    prim = {p for p, _ in st}
+    v = []
+    for c in CLASSES:
+        if c == "NSR":
+            v.append(int("20" in prim) if nsr_code20 else int(not (prim & SPH_NOT_NSR)))
+        elif c in SPH:
+            v.append(int(any(p == code and (mod is None or mod in m) for p, m in st for code, mod in SPH[c])))
+        else:
+            v.append(0)
+    return v

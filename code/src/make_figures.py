@@ -71,13 +71,17 @@ def fig_forest():
 
 def fig_faults():
     d = pd.read_csv(RES / "fault_curve.csv")
+    j = pd.read_csv(RES / "fault_curve_joint.csv")
     fig, axes = plt.subplots(1, 2, figsize=(6.6, 2.5), sharey=True)
     for ax, snr in zip(axes, (0, -6)):
         s = d[(d.noise == "em") & (d.snr_db == snr)].sort_values("faulty_electrodes")
+        js = pd.concat([j[j.noise == "clean"], j[(j.noise == "em") & (j.snr_db == snr)]]).sort_values("faulty_electrodes")
         ax.plot(s.faulty_electrodes, s["augmented"], color=ORANGE, marker="o", ms=4, lw=1.6, ls="--",
                 label="Augmented classifier")
-        ax.plot(s.faulty_electrodes, s["repair+augmented"], color=BLUE, marker="D", ms=4, lw=1.6,
-                label="Front end + augmented")
+        ax.plot(s.faulty_electrodes, s["repair+augmented"], color=BLUE, marker="D", ms=4, lw=1.2, ls=":", mfc="white",
+                label="Front end, three passes")
+        ax.plot(js.faulty_electrodes, js["auc_joint"], color=BLUE, marker="s", ms=4, lw=1.6,
+                label="Multi-label decoder, joint repair")
         ax.set_title(f"Electrode motion artefact, {snr} dB".replace("-", "−"), fontsize=8, color=INK)
         ax.set_xlabel("Number of faulty electrodes"); ax.set_xticks([0, 1, 2, 3]); ax.grid(axis="y")
     axes[0].set_ylabel("Macro AUC (19 labels)"); axes[0].legend(loc="lower left", fontsize=7)

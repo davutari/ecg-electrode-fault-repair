@@ -5,6 +5,8 @@ repair of the most likely electrode (also when the decoder calls the fault not c
 passes, in front of the classifier augmented with interchange, synthetic and recorded noise (augreal), seeds 0-2.
 This is the configuration of repair_noise_seeds.py --baseline augreal --decoder wide --repair_other
 --noise_half second, whose results form the main table of the manuscript.
+With multilabel=True the front end also loads the multi-label decoders and their fold 8 thresholds for the joint repair
+of several faulty electrodes (multilabel.py, joint_repair).
 """
 import numpy as np
 import pandas as pd
@@ -16,6 +18,7 @@ from isolation_cnn import Decoder, predict
 from isolation_learned import A32, fit_whitening
 from isolation_linear import A, covariance, load
 from isolation_real_noise import noise_bank, segments
+from multilabel import JointRepair, predict_sigmoid, select, sets_of
 from repair_noise import repair_matrices
 from repair_noise_seeds import macro_auc
 
@@ -25,7 +28,7 @@ ELECTRODES = ["RA", "LA", "LL", "V1", "V2", "V3", "V4", "V5", "V6"]
 
 
 class FrontEnd:
-    def __init__(self, seeds=SEEDS, arch="cnn", baseline="augreal", classifiers=True):
+    def __init__(self, seeds=SEEDS, arch="cnn", baseline="augreal", classifiers=True, multilabel=False):
         torch.set_num_threads(8)
         meta = pd.read_parquet(PROCESSED / f"{TRAIN_SOURCE}_meta.parquet")
         arr = np.load(PROCESSED / f"{TRAIN_SOURCE}_X.npy", mmap_mode="r")
@@ -52,6 +55,13 @@ class FrontEnd:
                 clf = build(arch, len(self.classes))
                 clf.load_state_dict(torch.load(EXP / f"classifier_{baseline}{'_resnet' if arch == 'resnet' else ''}{sfx}.pt"))
             self.models[s] = (dec, np.quantile(1 - predict(dec, self.y_thr)[:, 0], 0.95), clf)
+        self.joint, self.multi = JointRepair(self.cov), {}
+        if multilabel:
+            theta = pd.read_csv(RESULTS / "multilabel_thresholds.csv").set_index("seed").theta
+            for s in seeds:
+                dec = Decoder(wf, dp, n_out=9)
+                dec.load_state_dict(torch.load(EXP / f"isolation_multilabel{'' if s == 0 else f'_s{s}'}.pt"))
+                self.multi[s] = (dec, float(theta.loc[s]))
         self.scale = np.sqrt(np.mean(self.y_val ** 2, axis=(1, 2)))
         self.banks = {kind: (lambda b: b[:, b.shape[1] // 2:])(noise_bank(kind)) for kind in ("em", "ma")}
 
@@ -84,6 +94,13 @@ class FrontEnd:
             first = k if first is None else first
             y = self.remove(y, k)
         return y, first
+
+    def joint_repair(self, seed, y):
+        """Multi-label decoder of one seed and joint soft repair of the named set, one pass (multilabel.py).
+        Returns the repaired records and the sets (empty: unchanged)."""
+        dec, theta = self.multi[seed]
+        sets = sets_of(select(predict_sigmoid(dec, y), theta))
+        return self.joint(y, sets), sets
 
     def classify(self, seed, y):
         return classify(self.models[seed][2], y)[:, self.keep]

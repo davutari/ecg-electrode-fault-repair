@@ -21,7 +21,7 @@ import scipy.io
 import wfdb
 from scipy.signal import butter, resample_poly, sosfiltfilt
 
-from labels import CLASSES, STANDARD_LEADS, scp_to_vector, snomed_to_vector
+from labels import CLASSES, STANDARD_LEADS, scp_to_vector, snomed_to_vector, sph_statements, sph_to_vector
 
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw"
@@ -119,6 +119,30 @@ def ptbxl_record(row, root):
     return x.astype(np.float16), meta
 
 
+def sph_nsr_branch(meta_csv):
+    """Branch of the frozen NSR rule: code 20 when it occurs in at least 30 records."""
+    n20 = sum(any(p == "20" for p, _ in sph_statements(a)) for a in pd.read_csv(meta_csv, dtype=str)["AHA_Code"])
+    return n20 >= 30, n20
+
+
+def sph_record(args):
+    """One SPH record (HDF5, 12 x N at 500 Hz, mV, standard lead order)."""
+    import h5py
+    row, root, nsr_code20 = args
+    with h5py.File(root / "records" / f"{row['ECG_ID']}.h5", "r") as f:
+        sig = f["ecg"][()].astype(np.float64)
+    x = standardise(sig.T, 500, STANDARD_LEADS)
+    if x is None:
+        return None
+    age = pd.to_numeric(row.get("Age"), errors="coerce")
+    meta = dict(record=row["ECG_ID"], patient=row["Patient_ID"], age=age,
+                sex={"M": "Male", "F": "Female"}.get(row.get("Sex")), fs_original=500.0, strat_fold=-1,
+                dx_raw=row["AHA_Code"])
+    meta.update(dict(zip(CLASSES, sph_to_vector(row["AHA_Code"], nsr_code20))))
+    meta["fingerprint"] = fingerprint(x)
+    return x.astype(np.float16), meta
+
+
 def _ptbxl_job(args):
     return ptbxl_record(*args)
 
@@ -164,6 +188,12 @@ def main():
                 root = next(RAW.glob("ptbxl/*/ptbxl_database.csv")).parent
                 db = pd.read_csv(root / "ptbxl_database.csv")
                 res = list(ex.map(_ptbxl_job, [(r, root) for r in db.to_dict("records")], chunksize=64))
+            elif k == "sph":
+                root = RAW / "sph"
+                nsr_code20, n20 = sph_nsr_branch(root / "metadata.csv")
+                print(f"sph: code 20 in {n20} records -> NSR {'= code 20' if nsr_code20 else 'derived'}", flush=True)
+                db = pd.read_csv(root / "metadata.csv", dtype=str)
+                res = list(ex.map(sph_record, [(r, root, nsr_code20) for r in db.to_dict("records")], chunksize=64))
             else:
                 heas = sorted((RAW / "challenge2021" / "training" / k).rglob("*.hea"))
                 res = list(ex.map(challenge_record, heas, chunksize=64))
