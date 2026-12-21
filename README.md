@@ -2,7 +2,7 @@
 
 Code, trained models and result tables of the article
 *Electrode-level fault isolation and soft linear repair as a front end for robust 12-lead ECG classification*
-(Davut Ari, submitted to Physiological Measurement).
+(Davut Ari, submitted to Medical Engineering & Physics).
 
 A disturbed electrode corrupts several leads of the 12-lead ECG at once. The front end models faults at the
 electrode through the electrode-to-lead matrix: a convolutional decoder names the faulty electrode from whitened
