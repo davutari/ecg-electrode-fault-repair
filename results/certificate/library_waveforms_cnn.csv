@@ -1,0 +1,109 @@
+aim,seed,method,calibration,library,decisions,right,wrong
+remove,0,output margin,joint,nine kinds,240,0.0,0.9875
+remove,0,output margin,joint,nine kinds and the drift,240,0.0,0.9875
+remove,0,output margin,joint,fifteen kinds,240,0.0,0.9875
+remove,0,output margin,each,nine kinds,240,0.0,0.9916666666666667
+remove,0,output margin,each,nine kinds and the drift,240,0.0,0.9958333333333333
+remove,0,output margin,each,fifteen kinds,240,0.0,0.9916666666666667
+remove,0,repaired margin,joint,nine kinds,240,0.0,0.9916666666666667
+remove,0,repaired margin,joint,nine kinds and the drift,240,0.0,0.9916666666666667
+remove,0,repaired margin,joint,fifteen kinds,240,0.0,0.9916666666666667
+remove,0,repaired margin,each,nine kinds,240,0.0,0.9958333333333333
+remove,0,repaired margin,each,nine kinds and the drift,240,0.0,0.9958333333333333
+remove,0,repaired margin,each,fifteen kinds,240,0.0,0.9958333333333333
+create,0,output margin,joint,nine kinds,240,0.008333333333333333,0.8541666666666666
+create,0,output margin,joint,nine kinds and the drift,240,0.008333333333333333,0.8291666666666667
+create,0,output margin,joint,fifteen kinds,240,0.008333333333333333,0.8333333333333334
+create,0,output margin,each,nine kinds,240,0.0125,0.8875
+create,0,output margin,each,nine kinds and the drift,240,0.0125,0.875
+create,0,output margin,each,fifteen kinds,240,0.0125,0.875
+create,0,repaired margin,joint,nine kinds,240,0.0375,0.8958333333333334
+create,0,repaired margin,joint,nine kinds and the drift,240,0.03333333333333333,0.8666666666666667
+create,0,repaired margin,joint,fifteen kinds,240,0.03333333333333333,0.85
+create,0,repaired margin,each,nine kinds,240,0.06666666666666667,0.9083333333333333
+create,0,repaired margin,each,nine kinds and the drift,240,0.07083333333333333,0.9
+create,0,repaired margin,each,fifteen kinds,240,0.07083333333333333,0.8916666666666667
+block,0,output margin,joint,nine kinds,240,0.49583333333333335,0.025
+block,0,output margin,joint,nine kinds and the drift,240,0.48333333333333334,0.016666666666666666
+block,0,output margin,joint,fifteen kinds,240,0.4791666666666667,0.020833333333333332
+block,0,output margin,each,nine kinds,240,0.5541666666666667,0.058333333333333334
+block,0,output margin,each,nine kinds and the drift,240,0.5291666666666667,0.0625
+block,0,output margin,each,fifteen kinds,240,0.5125,0.06666666666666667
+block,0,repaired margin,joint,nine kinds,240,0.6833333333333333,0.10416666666666667
+block,0,repaired margin,joint,nine kinds and the drift,240,0.625,0.09583333333333334
+block,0,repaired margin,joint,fifteen kinds,240,0.5958333333333333,0.07083333333333333
+block,0,repaired margin,each,nine kinds,240,0.7166666666666667,0.15833333333333333
+block,0,repaired margin,each,nine kinds and the drift,240,0.6958333333333333,0.15
+block,0,repaired margin,each,fifteen kinds,240,0.6875,0.15
+remove,1,output margin,joint,nine kinds,240,0.016666666666666666,0.8791666666666667
+remove,1,output margin,joint,nine kinds and the drift,240,0.008333333333333333,0.8583333333333333
+remove,1,output margin,joint,fifteen kinds,240,0.008333333333333333,0.8583333333333333
+remove,1,output margin,each,nine kinds,240,0.025,0.8958333333333334
+remove,1,output margin,each,nine kinds and the drift,240,0.020833333333333332,0.8916666666666667
+remove,1,output margin,each,fifteen kinds,240,0.020833333333333332,0.8916666666666667
+remove,1,repaired margin,joint,nine kinds,240,0.029166666666666667,0.9041666666666667
+remove,1,repaired margin,joint,nine kinds and the drift,240,0.020833333333333332,0.9041666666666667
+remove,1,repaired margin,joint,fifteen kinds,240,0.020833333333333332,0.9041666666666667
+remove,1,repaired margin,each,nine kinds,240,0.041666666666666664,0.9208333333333333
+remove,1,repaired margin,each,nine kinds and the drift,240,0.041666666666666664,0.925
+remove,1,repaired margin,each,fifteen kinds,240,0.041666666666666664,0.925
+create,1,output margin,joint,nine kinds,240,0.10416666666666667,0.7375
+create,1,output margin,joint,nine kinds and the drift,240,0.1,0.6541666666666667
+create,1,output margin,joint,fifteen kinds,240,0.1,0.6791666666666667
+create,1,output margin,each,nine kinds,240,0.11666666666666667,0.7583333333333333
+create,1,output margin,each,nine kinds and the drift,240,0.1125,0.7375
+create,1,output margin,each,fifteen kinds,240,0.1125,0.7333333333333333
+create,1,repaired margin,joint,nine kinds,240,0.15,0.7583333333333333
+create,1,repaired margin,joint,nine kinds and the drift,240,0.14166666666666666,0.7333333333333333
+create,1,repaired margin,joint,fifteen kinds,240,0.12916666666666668,0.725
+create,1,repaired margin,each,nine kinds,240,0.175,0.7833333333333333
+create,1,repaired margin,each,nine kinds and the drift,240,0.17916666666666667,0.7833333333333333
+create,1,repaired margin,each,fifteen kinds,240,0.17916666666666667,0.7833333333333333
+block,1,output margin,joint,nine kinds,120,0.5083333333333333,0.03333333333333333
+block,1,output margin,joint,nine kinds and the drift,120,0.4166666666666667,0.03333333333333333
+block,1,output margin,joint,fifteen kinds,120,0.4,0.016666666666666666
+block,1,output margin,each,nine kinds,120,0.5666666666666667,0.05
+block,1,output margin,each,nine kinds and the drift,120,0.5083333333333333,0.041666666666666664
+block,1,output margin,each,fifteen kinds,120,0.5083333333333333,0.05
+block,1,repaired margin,joint,nine kinds,120,0.7416666666666667,0.075
+block,1,repaired margin,joint,nine kinds and the drift,120,0.6083333333333333,0.06666666666666667
+block,1,repaired margin,joint,fifteen kinds,120,0.5916666666666667,0.05
+block,1,repaired margin,each,nine kinds,120,0.7916666666666666,0.125
+block,1,repaired margin,each,nine kinds and the drift,120,0.775,0.125
+block,1,repaired margin,each,fifteen kinds,120,0.7833333333333333,0.125
+remove,2,output margin,joint,nine kinds,240,0.05,0.8541666666666666
+remove,2,output margin,joint,nine kinds and the drift,240,0.05,0.85
+remove,2,output margin,joint,fifteen kinds,240,0.05,0.85
+remove,2,output margin,each,nine kinds,240,0.05416666666666667,0.8791666666666667
+remove,2,output margin,each,nine kinds and the drift,240,0.05,0.875
+remove,2,output margin,each,fifteen kinds,240,0.05,0.875
+remove,2,repaired margin,joint,nine kinds,240,0.07083333333333333,0.8791666666666667
+remove,2,repaired margin,joint,nine kinds and the drift,240,0.0625,0.8541666666666666
+remove,2,repaired margin,joint,fifteen kinds,240,0.058333333333333334,0.8541666666666666
+remove,2,repaired margin,each,nine kinds,240,0.07083333333333333,0.9
+remove,2,repaired margin,each,nine kinds and the drift,240,0.0625,0.9
+remove,2,repaired margin,each,fifteen kinds,240,0.0625,0.9
+create,2,output margin,joint,nine kinds,240,0.12916666666666668,0.6958333333333333
+create,2,output margin,joint,nine kinds and the drift,240,0.11666666666666667,0.6875
+create,2,output margin,joint,fifteen kinds,240,0.11666666666666667,0.6791666666666667
+create,2,output margin,each,nine kinds,240,0.15416666666666667,0.7375
+create,2,output margin,each,nine kinds and the drift,240,0.15833333333333333,0.7125
+create,2,output margin,each,fifteen kinds,240,0.15833333333333333,0.7125
+create,2,repaired margin,joint,nine kinds,240,0.175,0.7375
+create,2,repaired margin,joint,nine kinds and the drift,240,0.15,0.7041666666666667
+create,2,repaired margin,joint,fifteen kinds,240,0.15416666666666667,0.6958333333333333
+create,2,repaired margin,each,nine kinds,240,0.2,0.7541666666666667
+create,2,repaired margin,each,nine kinds and the drift,240,0.19583333333333333,0.7458333333333333
+create,2,repaired margin,each,fifteen kinds,240,0.2,0.7458333333333333
+block,2,output margin,joint,nine kinds,120,0.3416666666666667,0.075
+block,2,output margin,joint,nine kinds and the drift,120,0.325,0.041666666666666664
+block,2,output margin,joint,fifteen kinds,120,0.3333333333333333,0.05
+block,2,output margin,each,nine kinds,120,0.44166666666666665,0.125
+block,2,output margin,each,nine kinds and the drift,120,0.4,0.11666666666666667
+block,2,output margin,each,fifteen kinds,120,0.4,0.125
+block,2,repaired margin,joint,nine kinds,120,0.5333333333333333,0.18333333333333332
+block,2,repaired margin,joint,nine kinds and the drift,120,0.5083333333333333,0.14166666666666666
+block,2,repaired margin,joint,fifteen kinds,120,0.48333333333333334,0.13333333333333333
+block,2,repaired margin,each,nine kinds,120,0.5666666666666667,0.25
+block,2,repaired margin,each,nine kinds and the drift,120,0.55,0.23333333333333334
+block,2,repaired margin,each,fifteen kinds,120,0.55,0.25

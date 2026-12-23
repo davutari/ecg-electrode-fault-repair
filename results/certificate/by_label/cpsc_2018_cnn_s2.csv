@@ -1,0 +1,2419 @@
+data,seed,recordings,artefact,rule,label,positive,right_positive,right_negative,wrong_positive,wrong_negative
+cpsc_2018,2,1080,any waveform,certificate,AF,158.0,64.0,656.5555555555555,8.777777777777779,2.5555555555555554
+cpsc_2018,2,1080,any waveform,certificate,IAVB,30.0,1.1111111111111112,933.5555555555555,2.6666666666666665,1.3333333333333333
+cpsc_2018,2,1080,any waveform,certificate,RBBB,161.0,93.77777777777777,673.8888888888889,6.0,1.4444444444444444
+cpsc_2018,2,1080,any waveform,certificate,IRBBB,258.0,35.22222222222222,179.22222222222223,6.555555555555555,5.0
+cpsc_2018,2,1080,any waveform,certificate,LBBB,20.0,14.555555555555555,1058.7777777777778,1.0,0.2222222222222222
+cpsc_2018,2,1080,any waveform,certificate,LAnFB,43.0,0.8888888888888888,581.1111111111111,4.555555555555555,2.7777777777777777
+cpsc_2018,2,1080,any waveform,certificate,LQRSV,13.0,0.0,862.4444444444445,0.3333333333333333,0.7777777777777778
+cpsc_2018,2,1080,any waveform,certificate,NSIVCB,39.0,6.888888888888889,783.1111111111111,2.0,1.5555555555555556
+cpsc_2018,2,1080,any waveform,certificate,NSR,750.0,597.5555555555555,192.55555555555554,7.555555555555555,2.2222222222222223
+cpsc_2018,2,1080,any waveform,certificate,PAC,133.0,21.333333333333332,620.6666666666666,2.111111111111111,16.88888888888889
+cpsc_2018,2,1080,any waveform,certificate,PVC,130.0,74.44444444444444,759.4444444444445,4.222222222222222,5.333333333333333
+cpsc_2018,2,1080,any waveform,certificate,SB,11.0,0.0,1067.5555555555557,0.0,10.333333333333334
+cpsc_2018,2,1080,any waveform,certificate,STach,59.0,33.44444444444444,956.6666666666666,1.5555555555555556,3.4444444444444446
+cpsc_2018,2,1080,any waveform,certificate,SA,68.0,4.333333333333333,636.7777777777778,2.3333333333333335,2.2222222222222223
+cpsc_2018,2,1080,any waveform,certificate,TAb,27.0,0.0,874.7777777777778,0.6666666666666666,1.1111111111111112
+cpsc_2018,2,1080,any waveform,certificate,TInv,34.0,0.0,829.2222222222222,0.2222222222222222,2.5555555555555554
+cpsc_2018,2,1080,any waveform,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,any waveform,certificate,STD,122.0,3.2222222222222223,557.1111111111111,3.111111111111111,4.666666666666667
+cpsc_2018,2,1080,em_-6,certificate,AF,158.0,106.0,845.0,4.0,2.0
+cpsc_2018,2,1080,em_-6,certificate,IAVB,30.0,6.0,1008.0,0.0,3.0
+cpsc_2018,2,1080,em_-6,certificate,RBBB,161.0,140.0,822.0,2.0,0.0
+cpsc_2018,2,1080,em_-6,certificate,IRBBB,258.0,126.0,585.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,certificate,LBBB,20.0,16.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,certificate,LAnFB,43.0,5.0,926.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,certificate,LQRSV,13.0,0.0,1028.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,certificate,NSIVCB,39.0,13.0,963.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,certificate,NSR,750.0,683.0,256.0,2.0,0.0
+cpsc_2018,2,1080,em_-6,certificate,PAC,133.0,37.0,837.0,1.0,4.0
+cpsc_2018,2,1080,em_-6,certificate,PVC,130.0,92.0,866.0,0.0,2.0
+cpsc_2018,2,1080,em_-6,certificate,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,em_-6,certificate,STach,59.0,41.0,994.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,certificate,SA,68.0,15.0,918.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,certificate,TAb,27.0,6.0,1015.0,0.0,2.0
+cpsc_2018,2,1080,em_-6,certificate,TInv,34.0,3.0,975.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,certificate,STD,122.0,26.0,807.0,0.0,2.0
+cpsc_2018,2,1080,em_-6,certificate,"recordings, any label",,,,9.0,29.0
+cpsc_2018,2,1080,em_-6,certificate,"recordings, any label but sinus rhythm",,,,7.0,29.0
+cpsc_2018,2,1080,em_-6,without evidence term,AF,158.0,77.0,814.0,2.0,2.0
+cpsc_2018,2,1080,em_-6,without evidence term,IAVB,30.0,1.0,1004.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,without evidence term,RBBB,161.0,116.0,791.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,without evidence term,IRBBB,258.0,67.0,337.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,without evidence term,LBBB,20.0,16.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,without evidence term,LAnFB,43.0,3.0,843.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,without evidence term,LQRSV,13.0,0.0,1016.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,without evidence term,NSIVCB,39.0,8.0,929.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,without evidence term,NSR,750.0,649.0,228.0,1.0,0.0
+cpsc_2018,2,1080,em_-6,without evidence term,PAC,133.0,29.0,778.0,0.0,2.0
+cpsc_2018,2,1080,em_-6,without evidence term,PVC,130.0,83.0,840.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,without evidence term,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,em_-6,without evidence term,STach,59.0,36.0,987.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,without evidence term,SA,68.0,8.0,878.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,without evidence term,TAb,27.0,0.0,1012.0,0.0,2.0
+cpsc_2018,2,1080,em_-6,without evidence term,TInv,34.0,1.0,948.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,without evidence term,STD,122.0,6.0,752.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,without evidence term,"recordings, any label",,,,3.0,21.0
+cpsc_2018,2,1080,em_-6,without evidence term,"recordings, any label but sinus rhythm",,,,2.0,21.0
+cpsc_2018,2,1080,em_-6,one view per electrode,AF,158.0,22.0,835.0,1.0,2.0
+cpsc_2018,2,1080,em_-6,one view per electrode,IAVB,30.0,0.0,1023.0,0.0,4.0
+cpsc_2018,2,1080,em_-6,one view per electrode,RBBB,161.0,94.0,734.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,one view per electrode,IRBBB,258.0,78.0,462.0,1.0,0.0
+cpsc_2018,2,1080,em_-6,one view per electrode,LBBB,20.0,8.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,one view per electrode,LAnFB,43.0,3.0,905.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,one view per electrode,LQRSV,13.0,0.0,1034.0,0.0,3.0
+cpsc_2018,2,1080,em_-6,one view per electrode,NSIVCB,39.0,8.0,918.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,one view per electrode,NSR,750.0,466.0,165.0,3.0,0.0
+cpsc_2018,2,1080,em_-6,one view per electrode,PAC,133.0,18.0,616.0,0.0,2.0
+cpsc_2018,2,1080,em_-6,one view per electrode,PVC,130.0,62.0,720.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,one view per electrode,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,em_-6,one view per electrode,STach,59.0,20.0,973.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,one view per electrode,SA,68.0,2.0,921.0,0.0,4.0
+cpsc_2018,2,1080,em_-6,one view per electrode,TAb,27.0,0.0,1007.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,one view per electrode,TInv,34.0,1.0,967.0,0.0,2.0
+cpsc_2018,2,1080,em_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,one view per electrode,STD,122.0,5.0,699.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,one view per electrode,"recordings, any label",,,,5.0,31.0
+cpsc_2018,2,1080,em_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,2.0,31.0
+cpsc_2018,2,1080,em_-6,output margin,AF,158.0,38.0,582.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,IAVB,30.0,0.0,582.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,RBBB,161.0,119.0,746.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,IRBBB,258.0,69.0,326.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,LBBB,20.0,9.0,1021.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,LAnFB,43.0,8.0,866.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,LQRSV,13.0,0.0,880.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,NSIVCB,39.0,3.0,653.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,NSR,750.0,534.0,66.0,6.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,PAC,133.0,7.0,242.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,PVC,130.0,59.0,652.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,SB,11.0,0.0,981.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,STach,59.0,15.0,906.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,SA,68.0,0.0,360.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,output margin,TAb,27.0,0.0,699.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,TInv,34.0,1.0,727.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,STD,122.0,2.0,408.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,output margin,"recordings, any label",,,,6.0,2.0
+cpsc_2018,2,1080,em_-6,output margin,"recordings, any label but sinus rhythm",,,,0.0,2.0
+cpsc_2018,2,1080,em_-6,repaired margin,AF,158.0,125.0,846.0,3.0,0.0
+cpsc_2018,2,1080,em_-6,repaired margin,IAVB,30.0,9.0,1008.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,repaired margin,RBBB,161.0,121.0,786.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,repaired margin,IRBBB,258.0,123.0,531.0,2.0,1.0
+cpsc_2018,2,1080,em_-6,repaired margin,LBBB,20.0,19.0,1056.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,repaired margin,LAnFB,43.0,15.0,939.0,0.0,3.0
+cpsc_2018,2,1080,em_-6,repaired margin,LQRSV,13.0,0.0,1015.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,repaired margin,NSIVCB,39.0,14.0,930.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,repaired margin,NSR,750.0,668.0,242.0,1.0,1.0
+cpsc_2018,2,1080,em_-6,repaired margin,PAC,133.0,46.0,794.0,0.0,9.0
+cpsc_2018,2,1080,em_-6,repaired margin,PVC,130.0,100.0,888.0,2.0,1.0
+cpsc_2018,2,1080,em_-6,repaired margin,SB,11.0,3.0,1049.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,repaired margin,STach,59.0,42.0,1000.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,repaired margin,SA,68.0,7.0,785.0,0.0,2.0
+cpsc_2018,2,1080,em_-6,repaired margin,TAb,27.0,4.0,998.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,repaired margin,TInv,34.0,7.0,945.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,repaired margin,STD,122.0,29.0,788.0,1.0,2.0
+cpsc_2018,2,1080,em_-6,repaired margin,"recordings, any label",,,,9.0,18.0
+cpsc_2018,2,1080,em_-6,repaired margin,"recordings, any label but sinus rhythm",,,,8.0,17.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",AF,158.0,73.0,684.0,5.0,0.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",IAVB,30.0,0.0,811.0,0.0,2.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",RBBB,161.0,141.0,801.0,3.0,0.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",IRBBB,258.0,145.0,464.0,1.0,1.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",LBBB,20.0,15.0,1036.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",LAnFB,43.0,12.0,936.0,2.0,1.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",LQRSV,13.0,1.0,969.0,0.0,2.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",NSIVCB,39.0,6.0,816.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",NSR,750.0,671.0,99.0,24.0,0.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",PAC,133.0,13.0,476.0,3.0,1.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",PVC,130.0,85.0,770.0,1.0,2.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",SB,11.0,1.0,1024.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",STach,59.0,28.0,941.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",SA,68.0,3.0,615.0,0.0,5.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",TAb,27.0,1.0,847.0,1.0,1.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",TInv,34.0,5.0,852.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind",STD,122.0,13.0,558.0,1.0,0.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind","recordings, any label",,,,40.0,17.0
+cpsc_2018,2,1080,em_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,17.0,17.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",AF,158.0,138.0,871.0,4.0,0.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",IAVB,30.0,15.0,1032.0,0.0,3.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",RBBB,161.0,140.0,856.0,1.0,0.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",IRBBB,258.0,148.0,694.0,4.0,3.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",LBBB,20.0,20.0,1058.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",LAnFB,43.0,18.0,1001.0,0.0,6.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",LQRSV,13.0,1.0,1047.0,0.0,2.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",NSIVCB,39.0,17.0,993.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",NSR,750.0,699.0,274.0,1.0,2.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",PAC,133.0,53.0,879.0,1.0,15.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",PVC,130.0,103.0,932.0,3.0,3.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",SB,11.0,6.0,1067.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",STach,59.0,44.0,1007.0,0.0,3.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",SA,68.0,16.0,929.0,0.0,3.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",TAb,27.0,8.0,1032.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",TInv,34.0,10.0,1017.0,0.0,1.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind",STD,122.0,50.0,878.0,1.0,5.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind","recordings, any label",,,,15.0,41.0
+cpsc_2018,2,1080,em_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,14.0,39.0
+cpsc_2018,2,1080,em_-6,no protection,AF,158.0,101.0,913.0,9.0,57.0
+cpsc_2018,2,1080,em_-6,no protection,IAVB,30.0,1.0,1050.0,0.0,29.0
+cpsc_2018,2,1080,em_-6,no protection,RBBB,161.0,153.0,909.0,10.0,8.0
+cpsc_2018,2,1080,em_-6,no protection,IRBBB,258.0,242.0,786.0,36.0,16.0
+cpsc_2018,2,1080,em_-6,no protection,LBBB,20.0,15.0,1060.0,0.0,5.0
+cpsc_2018,2,1080,em_-6,no protection,LAnFB,43.0,29.0,1028.0,9.0,14.0
+cpsc_2018,2,1080,em_-6,no protection,LQRSV,13.0,4.0,1066.0,1.0,9.0
+cpsc_2018,2,1080,em_-6,no protection,NSIVCB,39.0,26.0,1022.0,19.0,13.0
+cpsc_2018,2,1080,em_-6,no protection,NSR,750.0,712.0,288.0,42.0,38.0
+cpsc_2018,2,1080,em_-6,no protection,PAC,133.0,95.0,843.0,104.0,38.0
+cpsc_2018,2,1080,em_-6,no protection,PVC,130.0,117.0,909.0,41.0,13.0
+cpsc_2018,2,1080,em_-6,no protection,SB,11.0,5.0,1069.0,0.0,6.0
+cpsc_2018,2,1080,em_-6,no protection,STach,59.0,45.0,1010.0,11.0,14.0
+cpsc_2018,2,1080,em_-6,no protection,SA,68.0,23.0,997.0,15.0,45.0
+cpsc_2018,2,1080,em_-6,no protection,TAb,27.0,16.0,1041.0,12.0,11.0
+cpsc_2018,2,1080,em_-6,no protection,TInv,34.0,24.0,1013.0,33.0,10.0
+cpsc_2018,2,1080,em_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_-6,no protection,STD,122.0,91.0,876.0,82.0,31.0
+cpsc_2018,2,1080,em_-6,no protection,"recordings, any label",,,,320.0,290.0
+cpsc_2018,2,1080,em_-6,no protection,"recordings, any label but sinus rhythm",,,,293.0,261.0
+cpsc_2018,2,1080,ma_-6,certificate,AF,158.0,121.0,850.0,3.0,1.0
+cpsc_2018,2,1080,ma_-6,certificate,IAVB,30.0,10.0,1007.0,1.0,1.0
+cpsc_2018,2,1080,ma_-6,certificate,RBBB,161.0,140.0,873.0,2.0,0.0
+cpsc_2018,2,1080,ma_-6,certificate,IRBBB,258.0,145.0,608.0,1.0,0.0
+cpsc_2018,2,1080,ma_-6,certificate,LBBB,20.0,16.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,certificate,LAnFB,43.0,5.0,960.0,1.0,3.0
+cpsc_2018,2,1080,ma_-6,certificate,LQRSV,13.0,0.0,1021.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,certificate,NSIVCB,39.0,15.0,986.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,certificate,NSR,750.0,695.0,260.0,1.0,0.0
+cpsc_2018,2,1080,ma_-6,certificate,PAC,133.0,54.0,847.0,0.0,5.0
+cpsc_2018,2,1080,ma_-6,certificate,PVC,130.0,96.0,897.0,0.0,2.0
+cpsc_2018,2,1080,ma_-6,certificate,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,ma_-6,certificate,STach,59.0,45.0,996.0,1.0,0.0
+cpsc_2018,2,1080,ma_-6,certificate,SA,68.0,26.0,908.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,certificate,TAb,27.0,6.0,1014.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,certificate,TInv,34.0,5.0,987.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,certificate,STD,122.0,31.0,805.0,1.0,1.0
+cpsc_2018,2,1080,ma_-6,certificate,"recordings, any label",,,,11.0,23.0
+cpsc_2018,2,1080,ma_-6,certificate,"recordings, any label but sinus rhythm",,,,10.0,23.0
+cpsc_2018,2,1080,ma_-6,without evidence term,AF,158.0,79.0,781.0,1.0,1.0
+cpsc_2018,2,1080,ma_-6,without evidence term,IAVB,30.0,2.0,1006.0,0.0,2.0
+cpsc_2018,2,1080,ma_-6,without evidence term,RBBB,161.0,114.0,834.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,without evidence term,IRBBB,258.0,83.0,353.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,without evidence term,LBBB,20.0,15.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,without evidence term,LAnFB,43.0,2.0,892.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,without evidence term,LQRSV,13.0,0.0,994.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,without evidence term,NSIVCB,39.0,7.0,964.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,without evidence term,NSR,750.0,667.0,235.0,3.0,0.0
+cpsc_2018,2,1080,ma_-6,without evidence term,PAC,133.0,48.0,724.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,without evidence term,PVC,130.0,86.0,869.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,without evidence term,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,ma_-6,without evidence term,STach,59.0,39.0,984.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,without evidence term,SA,68.0,12.0,810.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,without evidence term,TAb,27.0,3.0,987.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,without evidence term,TInv,34.0,0.0,952.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,without evidence term,STD,122.0,10.0,690.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,without evidence term,"recordings, any label",,,,4.0,15.0
+cpsc_2018,2,1080,ma_-6,without evidence term,"recordings, any label but sinus rhythm",,,,1.0,15.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,AF,158.0,54.0,835.0,1.0,1.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,IAVB,30.0,0.0,1018.0,0.0,3.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,RBBB,161.0,111.0,863.0,1.0,0.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,IRBBB,258.0,118.0,516.0,2.0,0.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,LBBB,20.0,10.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,LAnFB,43.0,2.0,962.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,LQRSV,13.0,0.0,1023.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,NSIVCB,39.0,6.0,982.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,NSR,750.0,610.0,214.0,2.0,0.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,PAC,133.0,38.0,650.0,0.0,3.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,PVC,130.0,76.0,852.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,STach,59.0,34.0,995.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,SA,68.0,11.0,858.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,TAb,27.0,3.0,997.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,TInv,34.0,1.0,981.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,STD,122.0,8.0,712.0,1.0,0.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,"recordings, any label",,,,7.0,22.0
+cpsc_2018,2,1080,ma_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,5.0,22.0
+cpsc_2018,2,1080,ma_-6,output margin,AF,158.0,76.0,670.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,IAVB,30.0,0.0,733.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,RBBB,161.0,122.0,821.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,IRBBB,258.0,95.0,399.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,LBBB,20.0,15.0,1032.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,LAnFB,43.0,8.0,931.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,LQRSV,13.0,0.0,834.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,NSIVCB,39.0,1.0,803.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,NSR,750.0,603.0,125.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,PAC,133.0,13.0,321.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,output margin,PVC,130.0,74.0,757.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,output margin,SB,11.0,1.0,970.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,STach,59.0,28.0,939.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,SA,68.0,2.0,394.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,TAb,27.0,0.0,697.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,TInv,34.0,0.0,826.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,STD,122.0,1.0,477.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,output margin,"recordings, any label",,,,0.0,2.0
+cpsc_2018,2,1080,ma_-6,output margin,"recordings, any label but sinus rhythm",,,,0.0,2.0
+cpsc_2018,2,1080,ma_-6,repaired margin,AF,158.0,126.0,845.0,1.0,0.0
+cpsc_2018,2,1080,ma_-6,repaired margin,IAVB,30.0,9.0,998.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,repaired margin,RBBB,161.0,112.0,785.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,repaired margin,IRBBB,258.0,117.0,545.0,1.0,1.0
+cpsc_2018,2,1080,ma_-6,repaired margin,LBBB,20.0,19.0,1057.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,repaired margin,LAnFB,43.0,12.0,940.0,1.0,3.0
+cpsc_2018,2,1080,ma_-6,repaired margin,LQRSV,13.0,0.0,1019.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,repaired margin,NSIVCB,39.0,12.0,918.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,repaired margin,NSR,750.0,665.0,242.0,1.0,0.0
+cpsc_2018,2,1080,ma_-6,repaired margin,PAC,133.0,49.0,797.0,0.0,7.0
+cpsc_2018,2,1080,ma_-6,repaired margin,PVC,130.0,101.0,889.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,repaired margin,SB,11.0,2.0,1049.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,repaired margin,STach,59.0,45.0,998.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,repaired margin,SA,68.0,13.0,791.0,0.0,3.0
+cpsc_2018,2,1080,ma_-6,repaired margin,TAb,27.0,4.0,1006.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,repaired margin,TInv,34.0,5.0,955.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,repaired margin,STD,122.0,33.0,782.0,3.0,3.0
+cpsc_2018,2,1080,ma_-6,repaired margin,"recordings, any label",,,,7.0,16.0
+cpsc_2018,2,1080,ma_-6,repaired margin,"recordings, any label but sinus rhythm",,,,6.0,16.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",AF,158.0,124.0,743.0,5.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",IAVB,30.0,2.0,872.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",RBBB,161.0,147.0,854.0,1.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",IRBBB,258.0,161.0,517.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",LBBB,20.0,15.0,1047.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",LAnFB,43.0,13.0,971.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",LQRSV,13.0,0.0,943.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",NSIVCB,39.0,6.0,916.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",NSR,750.0,684.0,153.0,14.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",PAC,133.0,29.0,544.0,1.0,2.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",PVC,130.0,85.0,843.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",SB,11.0,3.0,1011.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",STach,59.0,33.0,961.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",SA,68.0,12.0,630.0,4.0,1.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",TAb,27.0,3.0,821.0,1.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",TInv,34.0,3.0,926.0,1.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind",STD,122.0,15.0,606.0,2.0,0.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind","recordings, any label",,,,28.0,4.0
+cpsc_2018,2,1080,ma_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,14.0,4.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",AF,158.0,139.0,875.0,1.0,0.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",IAVB,30.0,14.0,1032.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",RBBB,161.0,140.0,863.0,1.0,1.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",IRBBB,258.0,155.0,685.0,1.0,3.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",LBBB,20.0,20.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",LAnFB,43.0,19.0,1001.0,2.0,4.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",LQRSV,13.0,2.0,1048.0,0.0,2.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",NSIVCB,39.0,17.0,994.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",NSR,750.0,685.0,271.0,1.0,2.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",PAC,133.0,59.0,887.0,0.0,14.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",PVC,130.0,103.0,930.0,1.0,3.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",SB,11.0,5.0,1066.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",STach,59.0,46.0,1010.0,0.0,2.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",SA,68.0,17.0,937.0,0.0,4.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",TAb,27.0,6.0,1029.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",TInv,34.0,9.0,1014.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind",STD,122.0,43.0,880.0,3.0,6.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind","recordings, any label",,,,10.0,38.0
+cpsc_2018,2,1080,ma_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,9.0,36.0
+cpsc_2018,2,1080,ma_-6,no protection,AF,158.0,139.0,906.0,16.0,19.0
+cpsc_2018,2,1080,ma_-6,no protection,IAVB,30.0,11.0,1050.0,0.0,19.0
+cpsc_2018,2,1080,ma_-6,no protection,RBBB,161.0,156.0,911.0,8.0,5.0
+cpsc_2018,2,1080,ma_-6,no protection,IRBBB,258.0,249.0,784.0,38.0,9.0
+cpsc_2018,2,1080,ma_-6,no protection,LBBB,20.0,19.0,1060.0,0.0,1.0
+cpsc_2018,2,1080,ma_-6,no protection,LAnFB,43.0,32.0,1034.0,3.0,11.0
+cpsc_2018,2,1080,ma_-6,no protection,LQRSV,13.0,6.0,1062.0,5.0,7.0
+cpsc_2018,2,1080,ma_-6,no protection,NSIVCB,39.0,22.0,1032.0,9.0,17.0
+cpsc_2018,2,1080,ma_-6,no protection,NSR,750.0,718.0,300.0,30.0,32.0
+cpsc_2018,2,1080,ma_-6,no protection,PAC,133.0,109.0,856.0,91.0,24.0
+cpsc_2018,2,1080,ma_-6,no protection,PVC,130.0,120.0,925.0,25.0,10.0
+cpsc_2018,2,1080,ma_-6,no protection,SB,11.0,7.0,1069.0,0.0,4.0
+cpsc_2018,2,1080,ma_-6,no protection,STach,59.0,51.0,1014.0,7.0,8.0
+cpsc_2018,2,1080,ma_-6,no protection,SA,68.0,47.0,980.0,32.0,21.0
+cpsc_2018,2,1080,ma_-6,no protection,TAb,27.0,19.0,1032.0,21.0,8.0
+cpsc_2018,2,1080,ma_-6,no protection,TInv,34.0,27.0,1033.0,13.0,7.0
+cpsc_2018,2,1080,ma_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,ma_-6,no protection,STD,122.0,102.0,902.0,56.0,20.0
+cpsc_2018,2,1080,ma_-6,no protection,"recordings, any label",,,,284.0,189.0
+cpsc_2018,2,1080,ma_-6,no protection,"recordings, any label but sinus rhythm",,,,264.0,162.0
+cpsc_2018,2,1080,step_-6,certificate,AF,158.0,103.0,823.0,2.0,1.0
+cpsc_2018,2,1080,step_-6,certificate,IAVB,30.0,5.0,1005.0,0.0,2.0
+cpsc_2018,2,1080,step_-6,certificate,RBBB,161.0,131.0,850.0,1.0,1.0
+cpsc_2018,2,1080,step_-6,certificate,IRBBB,258.0,121.0,549.0,1.0,0.0
+cpsc_2018,2,1080,step_-6,certificate,LBBB,20.0,16.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,certificate,LAnFB,43.0,8.0,964.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,certificate,LQRSV,13.0,0.0,1025.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,certificate,NSIVCB,39.0,12.0,951.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,certificate,NSR,750.0,669.0,256.0,3.0,1.0
+cpsc_2018,2,1080,step_-6,certificate,PAC,133.0,39.0,780.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,certificate,PVC,130.0,90.0,857.0,2.0,1.0
+cpsc_2018,2,1080,step_-6,certificate,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,step_-6,certificate,STach,59.0,41.0,992.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,certificate,SA,68.0,16.0,856.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,certificate,TAb,27.0,2.0,1005.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,certificate,TInv,34.0,1.0,966.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,certificate,STD,122.0,18.0,737.0,1.0,0.0
+cpsc_2018,2,1080,step_-6,certificate,"recordings, any label",,,,10.0,20.0
+cpsc_2018,2,1080,step_-6,certificate,"recordings, any label but sinus rhythm",,,,7.0,19.0
+cpsc_2018,2,1080,step_-6,without evidence term,AF,158.0,84.0,800.0,1.0,1.0
+cpsc_2018,2,1080,step_-6,without evidence term,IAVB,30.0,1.0,1006.0,0.0,2.0
+cpsc_2018,2,1080,step_-6,without evidence term,RBBB,161.0,117.0,824.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,without evidence term,IRBBB,258.0,70.0,351.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,without evidence term,LBBB,20.0,15.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,without evidence term,LAnFB,43.0,4.0,882.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,without evidence term,LQRSV,13.0,0.0,1021.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,without evidence term,NSIVCB,39.0,9.0,942.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,without evidence term,NSR,750.0,665.0,246.0,3.0,2.0
+cpsc_2018,2,1080,step_-6,without evidence term,PAC,133.0,40.0,730.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,without evidence term,PVC,130.0,86.0,846.0,1.0,0.0
+cpsc_2018,2,1080,step_-6,without evidence term,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,step_-6,without evidence term,STach,59.0,38.0,988.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,without evidence term,SA,68.0,11.0,810.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,without evidence term,TAb,27.0,2.0,999.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,without evidence term,TInv,34.0,0.0,941.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,without evidence term,STD,122.0,11.0,674.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,without evidence term,"recordings, any label",,,,5.0,18.0
+cpsc_2018,2,1080,step_-6,without evidence term,"recordings, any label but sinus rhythm",,,,2.0,16.0
+cpsc_2018,2,1080,step_-6,one view per electrode,AF,158.0,63.0,831.0,1.0,3.0
+cpsc_2018,2,1080,step_-6,one view per electrode,IAVB,30.0,1.0,1020.0,0.0,3.0
+cpsc_2018,2,1080,step_-6,one view per electrode,RBBB,161.0,111.0,858.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,one view per electrode,IRBBB,258.0,108.0,513.0,1.0,0.0
+cpsc_2018,2,1080,step_-6,one view per electrode,LBBB,20.0,8.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,one view per electrode,LAnFB,43.0,6.0,947.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,one view per electrode,LQRSV,13.0,0.0,1040.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,one view per electrode,NSIVCB,39.0,5.0,967.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,one view per electrode,NSR,750.0,580.0,233.0,2.0,1.0
+cpsc_2018,2,1080,step_-6,one view per electrode,PAC,133.0,37.0,598.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,one view per electrode,PVC,130.0,81.0,738.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,one view per electrode,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,step_-6,one view per electrode,STach,59.0,30.0,988.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,one view per electrode,SA,68.0,9.0,847.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,one view per electrode,TAb,27.0,1.0,1009.0,0.0,2.0
+cpsc_2018,2,1080,step_-6,one view per electrode,TInv,34.0,2.0,963.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,one view per electrode,STD,122.0,20.0,678.0,1.0,1.0
+cpsc_2018,2,1080,step_-6,one view per electrode,"recordings, any label",,,,5.0,22.0
+cpsc_2018,2,1080,step_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,3.0,21.0
+cpsc_2018,2,1080,step_-6,output margin,AF,158.0,93.0,693.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,output margin,IAVB,30.0,0.0,759.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,output margin,RBBB,161.0,104.0,815.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,output margin,IRBBB,258.0,81.0,392.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,output margin,LBBB,20.0,13.0,1037.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,output margin,LAnFB,43.0,12.0,905.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,output margin,LQRSV,13.0,0.0,868.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,output margin,NSIVCB,39.0,2.0,767.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,output margin,NSR,750.0,554.0,121.0,4.0,0.0
+cpsc_2018,2,1080,step_-6,output margin,PAC,133.0,12.0,261.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,output margin,PVC,130.0,73.0,702.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,output margin,SB,11.0,1.0,981.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,output margin,STach,59.0,24.0,943.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,output margin,SA,68.0,1.0,368.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,output margin,TAb,27.0,0.0,701.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,output margin,TInv,34.0,0.0,803.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,output margin,STD,122.0,2.0,407.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,output margin,"recordings, any label",,,,4.0,6.0
+cpsc_2018,2,1080,step_-6,output margin,"recordings, any label but sinus rhythm",,,,0.0,6.0
+cpsc_2018,2,1080,step_-6,repaired margin,AF,158.0,125.0,839.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,repaired margin,IAVB,30.0,8.0,1000.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,repaired margin,RBBB,161.0,123.0,786.0,1.0,1.0
+cpsc_2018,2,1080,step_-6,repaired margin,IRBBB,258.0,111.0,519.0,1.0,3.0
+cpsc_2018,2,1080,step_-6,repaired margin,LBBB,20.0,19.0,1057.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,repaired margin,LAnFB,43.0,15.0,946.0,1.0,1.0
+cpsc_2018,2,1080,step_-6,repaired margin,LQRSV,13.0,1.0,1019.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,repaired margin,NSIVCB,39.0,14.0,932.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,repaired margin,NSR,750.0,678.0,238.0,2.0,0.0
+cpsc_2018,2,1080,step_-6,repaired margin,PAC,133.0,49.0,793.0,0.0,6.0
+cpsc_2018,2,1080,step_-6,repaired margin,PVC,130.0,98.0,892.0,1.0,0.0
+cpsc_2018,2,1080,step_-6,repaired margin,SB,11.0,2.0,1050.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,repaired margin,STach,59.0,44.0,998.0,0.0,2.0
+cpsc_2018,2,1080,step_-6,repaired margin,SA,68.0,8.0,790.0,0.0,2.0
+cpsc_2018,2,1080,step_-6,repaired margin,TAb,27.0,5.0,1000.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,repaired margin,TInv,34.0,8.0,949.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,repaired margin,STD,122.0,33.0,788.0,4.0,1.0
+cpsc_2018,2,1080,step_-6,repaired margin,"recordings, any label",,,,10.0,13.0
+cpsc_2018,2,1080,step_-6,repaired margin,"recordings, any label but sinus rhythm",,,,8.0,13.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",AF,158.0,128.0,766.0,6.0,1.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",IAVB,30.0,1.0,887.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",RBBB,161.0,147.0,851.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",IRBBB,258.0,153.0,506.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",LBBB,20.0,15.0,1046.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",LAnFB,43.0,16.0,966.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",LQRSV,13.0,0.0,965.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",NSIVCB,39.0,4.0,901.0,0.0,4.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",NSR,750.0,670.0,156.0,11.0,1.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",PAC,133.0,34.0,479.0,1.0,3.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",PVC,130.0,80.0,815.0,0.0,6.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",SB,11.0,2.0,1020.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",STach,59.0,27.0,968.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",SA,68.0,8.0,608.0,0.0,3.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",TAb,27.0,1.0,823.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",TInv,34.0,2.0,903.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind",STD,122.0,25.0,542.0,5.0,1.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind","recordings, any label",,,,22.0,20.0
+cpsc_2018,2,1080,step_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,11.0,19.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",AF,158.0,138.0,875.0,1.0,1.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",IAVB,30.0,11.0,1030.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",RBBB,161.0,141.0,866.0,1.0,1.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",IRBBB,258.0,149.0,696.0,1.0,4.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",LBBB,20.0,19.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",LAnFB,43.0,20.0,1002.0,1.0,2.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",LQRSV,13.0,2.0,1048.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",NSIVCB,39.0,16.0,992.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",NSR,750.0,701.0,266.0,3.0,0.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",PAC,133.0,59.0,889.0,0.0,11.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",PVC,130.0,99.0,928.0,1.0,2.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",SB,11.0,7.0,1065.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",STach,59.0,48.0,1008.0,0.0,3.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",SA,68.0,17.0,937.0,1.0,3.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",TAb,27.0,8.0,1035.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",TInv,34.0,11.0,1008.0,0.0,2.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind",STD,122.0,53.0,868.0,5.0,6.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind","recordings, any label",,,,13.0,26.0
+cpsc_2018,2,1080,step_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,10.0,26.0
+cpsc_2018,2,1080,step_-6,no protection,AF,158.0,140.0,908.0,14.0,18.0
+cpsc_2018,2,1080,step_-6,no protection,IAVB,30.0,9.0,1050.0,0.0,21.0
+cpsc_2018,2,1080,step_-6,no protection,RBBB,161.0,156.0,913.0,6.0,5.0
+cpsc_2018,2,1080,step_-6,no protection,IRBBB,258.0,248.0,783.0,39.0,10.0
+cpsc_2018,2,1080,step_-6,no protection,LBBB,20.0,16.0,1060.0,0.0,4.0
+cpsc_2018,2,1080,step_-6,no protection,LAnFB,43.0,32.0,1033.0,4.0,11.0
+cpsc_2018,2,1080,step_-6,no protection,LQRSV,13.0,5.0,1067.0,0.0,8.0
+cpsc_2018,2,1080,step_-6,no protection,NSIVCB,39.0,23.0,1031.0,10.0,16.0
+cpsc_2018,2,1080,step_-6,no protection,NSR,750.0,715.0,301.0,29.0,35.0
+cpsc_2018,2,1080,step_-6,no protection,PAC,133.0,113.0,828.0,119.0,20.0
+cpsc_2018,2,1080,step_-6,no protection,PVC,130.0,109.0,925.0,25.0,21.0
+cpsc_2018,2,1080,step_-6,no protection,SB,11.0,10.0,1069.0,0.0,1.0
+cpsc_2018,2,1080,step_-6,no protection,STach,59.0,43.0,1017.0,4.0,16.0
+cpsc_2018,2,1080,step_-6,no protection,SA,68.0,42.0,984.0,28.0,26.0
+cpsc_2018,2,1080,step_-6,no protection,TAb,27.0,18.0,1039.0,14.0,9.0
+cpsc_2018,2,1080,step_-6,no protection,TInv,34.0,27.0,1024.0,22.0,7.0
+cpsc_2018,2,1080,step_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,step_-6,no protection,STD,122.0,113.0,853.0,105.0,9.0
+cpsc_2018,2,1080,step_-6,no protection,"recordings, any label",,,,317.0,199.0
+cpsc_2018,2,1080,step_-6,no protection,"recordings, any label but sinus rhythm",,,,299.0,169.0
+cpsc_2018,2,1080,other_-6,certificate,AF,158.0,101.0,817.0,4.0,1.0
+cpsc_2018,2,1080,other_-6,certificate,IAVB,30.0,8.0,1006.0,1.0,2.0
+cpsc_2018,2,1080,other_-6,certificate,RBBB,161.0,134.0,838.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,certificate,IRBBB,258.0,125.0,600.0,1.0,2.0
+cpsc_2018,2,1080,other_-6,certificate,LBBB,20.0,16.0,1059.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,certificate,LAnFB,43.0,8.0,863.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,certificate,LQRSV,13.0,0.0,1023.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,certificate,NSIVCB,39.0,13.0,977.0,1.0,2.0
+cpsc_2018,2,1080,other_-6,certificate,NSR,750.0,662.0,260.0,2.0,1.0
+cpsc_2018,2,1080,other_-6,certificate,PAC,133.0,40.0,809.0,1.0,5.0
+cpsc_2018,2,1080,other_-6,certificate,PVC,130.0,88.0,872.0,1.0,1.0
+cpsc_2018,2,1080,other_-6,certificate,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,other_-6,certificate,STach,59.0,43.0,991.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,certificate,SA,68.0,17.0,917.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,certificate,TAb,27.0,2.0,1018.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,certificate,TInv,34.0,3.0,963.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,certificate,STD,122.0,24.0,771.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,certificate,"recordings, any label",,,,14.0,30.0
+cpsc_2018,2,1080,other_-6,certificate,"recordings, any label but sinus rhythm",,,,12.0,29.0
+cpsc_2018,2,1080,other_-6,without evidence term,AF,158.0,76.0,769.0,1.0,1.0
+cpsc_2018,2,1080,other_-6,without evidence term,IAVB,30.0,3.0,1011.0,0.0,3.0
+cpsc_2018,2,1080,other_-6,without evidence term,RBBB,161.0,115.0,803.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,without evidence term,IRBBB,258.0,62.0,358.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,without evidence term,LBBB,20.0,17.0,1059.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,without evidence term,LAnFB,43.0,6.0,772.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,without evidence term,LQRSV,13.0,0.0,1015.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,without evidence term,NSIVCB,39.0,10.0,973.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,without evidence term,NSR,750.0,625.0,248.0,1.0,1.0
+cpsc_2018,2,1080,other_-6,without evidence term,PAC,133.0,35.0,758.0,0.0,3.0
+cpsc_2018,2,1080,other_-6,without evidence term,PVC,130.0,84.0,842.0,1.0,1.0
+cpsc_2018,2,1080,other_-6,without evidence term,SB,11.0,0.0,1069.0,0.0,9.0
+cpsc_2018,2,1080,other_-6,without evidence term,STach,59.0,34.0,987.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,without evidence term,SA,68.0,8.0,895.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,without evidence term,TAb,27.0,0.0,1020.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,without evidence term,TInv,34.0,0.0,946.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,without evidence term,STD,122.0,7.0,744.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,without evidence term,"recordings, any label",,,,6.0,25.0
+cpsc_2018,2,1080,other_-6,without evidence term,"recordings, any label but sinus rhythm",,,,5.0,24.0
+cpsc_2018,2,1080,other_-6,one view per electrode,AF,158.0,29.0,724.0,1.0,1.0
+cpsc_2018,2,1080,other_-6,one view per electrode,IAVB,30.0,1.0,1020.0,0.0,3.0
+cpsc_2018,2,1080,other_-6,one view per electrode,RBBB,161.0,84.0,725.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,one view per electrode,IRBBB,258.0,65.0,471.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,one view per electrode,LBBB,20.0,4.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,one view per electrode,LAnFB,43.0,5.0,717.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,one view per electrode,LQRSV,13.0,0.0,1031.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,one view per electrode,NSIVCB,39.0,3.0,965.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,one view per electrode,NSR,750.0,270.0,226.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,one view per electrode,PAC,133.0,15.0,546.0,0.0,3.0
+cpsc_2018,2,1080,other_-6,one view per electrode,PVC,130.0,68.0,672.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,one view per electrode,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,other_-6,one view per electrode,STach,59.0,19.0,961.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,one view per electrode,SA,68.0,0.0,923.0,0.0,4.0
+cpsc_2018,2,1080,other_-6,one view per electrode,TAb,27.0,0.0,1023.0,0.0,3.0
+cpsc_2018,2,1080,other_-6,one view per electrode,TInv,34.0,0.0,933.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,one view per electrode,STD,122.0,7.0,702.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,one view per electrode,"recordings, any label",,,,3.0,30.0
+cpsc_2018,2,1080,other_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,2.0,30.0
+cpsc_2018,2,1080,other_-6,output margin,AF,158.0,36.0,518.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,output margin,IAVB,30.0,0.0,685.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,output margin,RBBB,161.0,82.0,775.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,output margin,IRBBB,258.0,56.0,346.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,output margin,LBBB,20.0,8.0,1040.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,output margin,LAnFB,43.0,6.0,811.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,output margin,LQRSV,13.0,0.0,908.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,output margin,NSIVCB,39.0,1.0,778.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,output margin,NSR,750.0,301.0,96.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,output margin,PAC,133.0,8.0,231.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,output margin,PVC,130.0,61.0,558.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,output margin,SB,11.0,0.0,1045.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,output margin,STach,59.0,15.0,856.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,output margin,SA,68.0,0.0,483.0,0.0,10.0
+cpsc_2018,2,1080,other_-6,output margin,TAb,27.0,0.0,795.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,output margin,TInv,34.0,0.0,774.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,output margin,STD,122.0,3.0,438.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,output margin,"recordings, any label",,,,0.0,23.0
+cpsc_2018,2,1080,other_-6,output margin,"recordings, any label but sinus rhythm",,,,0.0,23.0
+cpsc_2018,2,1080,other_-6,repaired margin,AF,158.0,126.0,851.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,repaired margin,IAVB,30.0,7.0,1004.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,repaired margin,RBBB,161.0,122.0,788.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,repaired margin,IRBBB,258.0,114.0,532.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,repaired margin,LBBB,20.0,18.0,1056.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,repaired margin,LAnFB,43.0,17.0,944.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,repaired margin,LQRSV,13.0,0.0,1018.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,repaired margin,NSIVCB,39.0,15.0,924.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,repaired margin,NSR,750.0,670.0,239.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,repaired margin,PAC,133.0,46.0,785.0,0.0,5.0
+cpsc_2018,2,1080,other_-6,repaired margin,PVC,130.0,100.0,892.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,repaired margin,SB,11.0,3.0,1051.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,repaired margin,STach,59.0,41.0,999.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,repaired margin,SA,68.0,10.0,793.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,repaired margin,TAb,27.0,4.0,1006.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,repaired margin,TInv,34.0,6.0,951.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,repaired margin,STD,122.0,33.0,781.0,1.0,1.0
+cpsc_2018,2,1080,other_-6,repaired margin,"recordings, any label",,,,6.0,11.0
+cpsc_2018,2,1080,other_-6,repaired margin,"recordings, any label but sinus rhythm",,,,5.0,11.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",AF,158.0,63.0,631.0,1.0,6.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",IAVB,30.0,1.0,868.0,0.0,5.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",RBBB,161.0,121.0,825.0,3.0,0.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",IRBBB,258.0,119.0,468.0,1.0,3.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",LBBB,20.0,10.0,1054.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",LAnFB,43.0,13.0,871.0,2.0,1.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",LQRSV,13.0,0.0,971.0,0.0,4.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",NSIVCB,39.0,5.0,908.0,0.0,5.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",NSR,750.0,457.0,144.0,4.0,5.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",PAC,133.0,15.0,431.0,3.0,7.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",PVC,130.0,78.0,704.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",SB,11.0,0.0,1063.0,0.0,5.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",STach,59.0,25.0,926.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",SA,68.0,2.0,729.0,0.0,15.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",TAb,27.0,0.0,910.0,0.0,5.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",TInv,34.0,1.0,880.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind",STD,122.0,18.0,584.0,5.0,1.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind","recordings, any label",,,,19.0,59.0
+cpsc_2018,2,1080,other_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,15.0,54.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",AF,158.0,139.0,875.0,3.0,0.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",IAVB,30.0,10.0,1033.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",RBBB,161.0,142.0,867.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",IRBBB,258.0,145.0,690.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",LBBB,20.0,19.0,1058.0,1.0,0.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",LAnFB,43.0,20.0,1004.0,1.0,3.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",LQRSV,13.0,1.0,1046.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",NSIVCB,39.0,17.0,993.0,1.0,2.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",NSR,750.0,700.0,275.0,2.0,3.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",PAC,133.0,55.0,887.0,0.0,13.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",PVC,130.0,103.0,932.0,1.0,5.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",SB,11.0,5.0,1066.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",STach,59.0,46.0,1010.0,0.0,2.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",SA,68.0,16.0,945.0,0.0,3.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",TAb,27.0,8.0,1037.0,1.0,1.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",TInv,34.0,11.0,1008.0,0.0,1.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind",STD,122.0,49.0,882.0,2.0,6.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind","recordings, any label",,,,13.0,36.0
+cpsc_2018,2,1080,other_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,11.0,33.0
+cpsc_2018,2,1080,other_-6,no protection,AF,158.0,87.0,915.0,7.0,71.0
+cpsc_2018,2,1080,other_-6,no protection,IAVB,30.0,4.0,1050.0,0.0,26.0
+cpsc_2018,2,1080,other_-6,no protection,RBBB,161.0,140.0,913.0,6.0,21.0
+cpsc_2018,2,1080,other_-6,no protection,IRBBB,258.0,222.0,784.0,38.0,36.0
+cpsc_2018,2,1080,other_-6,no protection,LBBB,20.0,13.0,1060.0,0.0,7.0
+cpsc_2018,2,1080,other_-6,no protection,LAnFB,43.0,28.0,1002.0,35.0,15.0
+cpsc_2018,2,1080,other_-6,no protection,LQRSV,13.0,2.0,1065.0,2.0,11.0
+cpsc_2018,2,1080,other_-6,no protection,NSIVCB,39.0,18.0,1034.0,7.0,21.0
+cpsc_2018,2,1080,other_-6,no protection,NSR,750.0,547.0,319.0,11.0,203.0
+cpsc_2018,2,1080,other_-6,no protection,PAC,133.0,90.0,788.0,159.0,43.0
+cpsc_2018,2,1080,other_-6,no protection,PVC,130.0,114.0,889.0,61.0,16.0
+cpsc_2018,2,1080,other_-6,no protection,SB,11.0,2.0,1069.0,0.0,9.0
+cpsc_2018,2,1080,other_-6,no protection,STach,59.0,42.0,1017.0,4.0,17.0
+cpsc_2018,2,1080,other_-6,no protection,SA,68.0,13.0,1000.0,12.0,55.0
+cpsc_2018,2,1080,other_-6,no protection,TAb,27.0,7.0,1046.0,7.0,20.0
+cpsc_2018,2,1080,other_-6,no protection,TInv,34.0,17.0,1016.0,30.0,17.0
+cpsc_2018,2,1080,other_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,other_-6,no protection,STD,122.0,84.0,886.0,72.0,38.0
+cpsc_2018,2,1080,other_-6,no protection,"recordings, any label",,,,314.0,480.0
+cpsc_2018,2,1080,other_-6,no protection,"recordings, any label but sinus rhythm",,,,309.0,342.0
+cpsc_2018,2,1080,tremor_-6,certificate,AF,158.0,98.0,847.0,6.0,2.0
+cpsc_2018,2,1080,tremor_-6,certificate,IAVB,30.0,9.0,1005.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,certificate,RBBB,161.0,133.0,843.0,1.0,0.0
+cpsc_2018,2,1080,tremor_-6,certificate,IRBBB,258.0,126.0,624.0,1.0,0.0
+cpsc_2018,2,1080,tremor_-6,certificate,LBBB,20.0,16.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,certificate,LAnFB,43.0,4.0,948.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,certificate,LQRSV,13.0,0.0,1028.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,certificate,NSIVCB,39.0,16.0,946.0,1.0,1.0
+cpsc_2018,2,1080,tremor_-6,certificate,NSR,750.0,681.0,262.0,3.0,2.0
+cpsc_2018,2,1080,tremor_-6,certificate,PAC,133.0,37.0,871.0,1.0,6.0
+cpsc_2018,2,1080,tremor_-6,certificate,PVC,130.0,88.0,866.0,0.0,3.0
+cpsc_2018,2,1080,tremor_-6,certificate,SB,11.0,0.0,1069.0,0.0,11.0
+cpsc_2018,2,1080,tremor_-6,certificate,STach,59.0,43.0,993.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,certificate,SA,68.0,12.0,934.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,certificate,TAb,27.0,3.0,1019.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,certificate,TInv,34.0,7.0,984.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,certificate,STD,122.0,22.0,814.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,certificate,"recordings, any label",,,,13.0,31.0
+cpsc_2018,2,1080,tremor_-6,certificate,"recordings, any label but sinus rhythm",,,,10.0,29.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,AF,158.0,73.0,802.0,2.0,2.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,IAVB,30.0,3.0,1001.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,RBBB,161.0,112.0,801.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,IRBBB,258.0,59.0,405.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,LBBB,20.0,15.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,LAnFB,43.0,3.0,833.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,LQRSV,13.0,0.0,1018.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,NSIVCB,39.0,12.0,864.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,NSR,750.0,648.0,246.0,1.0,1.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,PAC,133.0,26.0,845.0,0.0,6.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,PVC,130.0,84.0,828.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,SB,11.0,0.0,1069.0,0.0,11.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,STach,59.0,37.0,991.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,SA,68.0,6.0,913.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,TAb,27.0,0.0,1023.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,TInv,34.0,0.0,964.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,STD,122.0,7.0,804.0,0.0,3.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,"recordings, any label",,,,3.0,30.0
+cpsc_2018,2,1080,tremor_-6,without evidence term,"recordings, any label but sinus rhythm",,,,2.0,29.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,AF,158.0,18.0,799.0,1.0,4.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,IAVB,30.0,0.0,968.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,RBBB,161.0,83.0,700.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,IRBBB,258.0,55.0,463.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,LBBB,20.0,5.0,1058.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,LAnFB,43.0,1.0,855.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,LQRSV,13.0,0.0,1026.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,NSIVCB,39.0,9.0,526.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,NSR,750.0,295.0,182.0,1.0,1.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,PAC,133.0,9.0,715.0,0.0,3.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,PVC,130.0,64.0,637.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,SB,11.0,0.0,1069.0,0.0,11.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,STach,59.0,19.0,934.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,SA,68.0,1.0,914.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,TAb,27.0,0.0,1037.0,0.0,3.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,TInv,34.0,0.0,947.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,STD,122.0,5.0,747.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,"recordings, any label",,,,2.0,30.0
+cpsc_2018,2,1080,tremor_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,1.0,29.0
+cpsc_2018,2,1080,tremor_-6,output margin,AF,158.0,30.0,482.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,output margin,IAVB,30.0,0.0,392.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,output margin,RBBB,161.0,105.0,668.0,1.0,0.0
+cpsc_2018,2,1080,tremor_-6,output margin,IRBBB,258.0,53.0,326.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,output margin,LBBB,20.0,13.0,967.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,output margin,LAnFB,43.0,5.0,844.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,output margin,LQRSV,13.0,0.0,859.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,output margin,NSIVCB,39.0,3.0,472.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,output margin,NSR,750.0,438.0,76.0,3.0,1.0
+cpsc_2018,2,1080,tremor_-6,output margin,PAC,133.0,4.0,350.0,0.0,6.0
+cpsc_2018,2,1080,tremor_-6,output margin,PVC,130.0,64.0,574.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,output margin,SB,11.0,0.0,940.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,output margin,STach,59.0,15.0,881.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,output margin,SA,68.0,1.0,381.0,1.0,1.0
+cpsc_2018,2,1080,tremor_-6,output margin,TAb,27.0,0.0,826.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,output margin,TInv,34.0,0.0,753.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,output margin,STD,122.0,2.0,455.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,output margin,"recordings, any label",,,,5.0,15.0
+cpsc_2018,2,1080,tremor_-6,output margin,"recordings, any label but sinus rhythm",,,,2.0,15.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,AF,158.0,126.0,846.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,IAVB,30.0,6.0,998.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,RBBB,161.0,123.0,782.0,1.0,1.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,IRBBB,258.0,112.0,525.0,1.0,1.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,LBBB,20.0,19.0,1056.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,LAnFB,43.0,19.0,950.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,LQRSV,13.0,0.0,1024.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,NSIVCB,39.0,13.0,919.0,1.0,0.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,NSR,750.0,662.0,244.0,1.0,1.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,PAC,133.0,51.0,792.0,0.0,4.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,PVC,130.0,101.0,887.0,3.0,1.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,SB,11.0,3.0,1048.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,STach,59.0,41.0,995.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,SA,68.0,10.0,788.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,TAb,27.0,6.0,1005.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,TInv,34.0,8.0,955.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,STD,122.0,35.0,793.0,1.0,3.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,"recordings, any label",,,,8.0,14.0
+cpsc_2018,2,1080,tremor_-6,repaired margin,"recordings, any label but sinus rhythm",,,,7.0,13.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",AF,158.0,69.0,589.0,4.0,2.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",IAVB,30.0,1.0,625.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",RBBB,161.0,144.0,763.0,3.0,0.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",IRBBB,258.0,123.0,433.0,4.0,2.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",LBBB,20.0,16.0,1014.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",LAnFB,43.0,11.0,913.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",LQRSV,13.0,0.0,945.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",NSIVCB,39.0,8.0,621.0,5.0,0.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",NSR,750.0,612.0,113.0,16.0,1.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",PAC,133.0,14.0,583.0,0.0,16.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",PVC,130.0,83.0,719.0,4.0,2.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",SB,11.0,2.0,999.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",STach,59.0,23.0,936.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",SA,68.0,2.0,635.0,3.0,4.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",TAb,27.0,0.0,942.0,0.0,4.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",TInv,34.0,0.0,859.0,2.0,1.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind",STD,122.0,10.0,602.0,1.0,2.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind","recordings, any label",,,,41.0,34.0
+cpsc_2018,2,1080,tremor_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,26.0,34.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",AF,158.0,140.0,876.0,2.0,0.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",IAVB,30.0,10.0,1029.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",RBBB,161.0,142.0,860.0,1.0,1.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",IRBBB,258.0,149.0,693.0,1.0,4.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",LBBB,20.0,19.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",LAnFB,43.0,23.0,1001.0,1.0,2.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",LQRSV,13.0,1.0,1051.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",NSIVCB,39.0,17.0,979.0,2.0,0.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",NSR,750.0,696.0,268.0,1.0,3.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",PAC,133.0,57.0,896.0,0.0,10.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",PVC,130.0,104.0,927.0,3.0,3.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",SB,11.0,6.0,1067.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",STach,59.0,45.0,1007.0,0.0,1.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",SA,68.0,17.0,930.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",TAb,27.0,7.0,1034.0,0.0,3.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",TInv,34.0,11.0,1007.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind",STD,122.0,54.0,874.0,1.0,7.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind","recordings, any label",,,,12.0,34.0
+cpsc_2018,2,1080,tremor_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,11.0,31.0
+cpsc_2018,2,1080,tremor_-6,no protection,AF,158.0,90.0,911.0,11.0,68.0
+cpsc_2018,2,1080,tremor_-6,no protection,IAVB,30.0,3.0,1048.0,2.0,27.0
+cpsc_2018,2,1080,tremor_-6,no protection,RBBB,161.0,154.0,906.0,13.0,7.0
+cpsc_2018,2,1080,tremor_-6,no protection,IRBBB,258.0,217.0,752.0,70.0,41.0
+cpsc_2018,2,1080,tremor_-6,no protection,LBBB,20.0,18.0,1060.0,0.0,2.0
+cpsc_2018,2,1080,tremor_-6,no protection,LAnFB,43.0,26.0,1024.0,13.0,17.0
+cpsc_2018,2,1080,tremor_-6,no protection,LQRSV,13.0,5.0,1067.0,0.0,8.0
+cpsc_2018,2,1080,tremor_-6,no protection,NSIVCB,39.0,29.0,953.0,88.0,10.0
+cpsc_2018,2,1080,tremor_-6,no protection,NSR,750.0,671.0,293.0,37.0,79.0
+cpsc_2018,2,1080,tremor_-6,no protection,PAC,133.0,83.0,874.0,73.0,50.0
+cpsc_2018,2,1080,tremor_-6,no protection,PVC,130.0,118.0,888.0,62.0,12.0
+cpsc_2018,2,1080,tremor_-6,no protection,SB,11.0,6.0,1068.0,1.0,5.0
+cpsc_2018,2,1080,tremor_-6,no protection,STach,59.0,40.0,1014.0,7.0,19.0
+cpsc_2018,2,1080,tremor_-6,no protection,SA,68.0,19.0,993.0,19.0,49.0
+cpsc_2018,2,1080,tremor_-6,no protection,TAb,27.0,6.0,1052.0,1.0,21.0
+cpsc_2018,2,1080,tremor_-6,no protection,TInv,34.0,22.0,1003.0,43.0,12.0
+cpsc_2018,2,1080,tremor_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,tremor_-6,no protection,STD,122.0,74.0,905.0,53.0,48.0
+cpsc_2018,2,1080,tremor_-6,no protection,"recordings, any label",,,,334.0,378.0
+cpsc_2018,2,1080,tremor_-6,no protection,"recordings, any label but sinus rhythm",,,,309.0,318.0
+cpsc_2018,2,1080,white_-6,certificate,AF,158.0,107.0,841.0,5.0,2.0
+cpsc_2018,2,1080,white_-6,certificate,IAVB,30.0,8.0,1007.0,0.0,2.0
+cpsc_2018,2,1080,white_-6,certificate,RBBB,161.0,134.0,864.0,1.0,0.0
+cpsc_2018,2,1080,white_-6,certificate,IRBBB,258.0,150.0,593.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,certificate,LBBB,20.0,16.0,1059.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,certificate,LAnFB,43.0,9.0,958.0,1.0,0.0
+cpsc_2018,2,1080,white_-6,certificate,LQRSV,13.0,0.0,1027.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,certificate,NSIVCB,39.0,17.0,985.0,0.0,2.0
+cpsc_2018,2,1080,white_-6,certificate,NSR,750.0,692.0,251.0,3.0,1.0
+cpsc_2018,2,1080,white_-6,certificate,PAC,133.0,48.0,850.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,certificate,PVC,130.0,96.0,897.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,certificate,SB,11.0,0.0,1069.0,0.0,11.0
+cpsc_2018,2,1080,white_-6,certificate,STach,59.0,44.0,992.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,certificate,SA,68.0,21.0,928.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,certificate,TAb,27.0,4.0,1017.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,certificate,TInv,34.0,6.0,985.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,certificate,STD,122.0,23.0,816.0,2.0,1.0
+cpsc_2018,2,1080,white_-6,certificate,"recordings, any label",,,,12.0,26.0
+cpsc_2018,2,1080,white_-6,certificate,"recordings, any label but sinus rhythm",,,,9.0,25.0
+cpsc_2018,2,1080,white_-6,without evidence term,AF,158.0,74.0,800.0,1.0,3.0
+cpsc_2018,2,1080,white_-6,without evidence term,IAVB,30.0,2.0,1010.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,without evidence term,RBBB,161.0,112.0,819.0,1.0,1.0
+cpsc_2018,2,1080,white_-6,without evidence term,IRBBB,258.0,73.0,321.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,without evidence term,LBBB,20.0,15.0,1059.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,without evidence term,LAnFB,43.0,5.0,881.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,without evidence term,LQRSV,13.0,0.0,992.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,without evidence term,NSIVCB,39.0,9.0,960.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,without evidence term,NSR,750.0,656.0,224.0,1.0,1.0
+cpsc_2018,2,1080,white_-6,without evidence term,PAC,133.0,27.0,769.0,0.0,2.0
+cpsc_2018,2,1080,white_-6,without evidence term,PVC,130.0,88.0,863.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,without evidence term,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,white_-6,without evidence term,STach,59.0,39.0,984.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,without evidence term,SA,68.0,7.0,877.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,without evidence term,TAb,27.0,1.0,1012.0,0.0,2.0
+cpsc_2018,2,1080,white_-6,without evidence term,TInv,34.0,0.0,974.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,without evidence term,STD,122.0,6.0,753.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,without evidence term,"recordings, any label",,,,3.0,24.0
+cpsc_2018,2,1080,white_-6,without evidence term,"recordings, any label but sinus rhythm",,,,2.0,23.0
+cpsc_2018,2,1080,white_-6,one view per electrode,AF,158.0,25.0,836.0,0.0,3.0
+cpsc_2018,2,1080,white_-6,one view per electrode,IAVB,30.0,0.0,1018.0,0.0,4.0
+cpsc_2018,2,1080,white_-6,one view per electrode,RBBB,161.0,97.0,836.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,one view per electrode,IRBBB,258.0,101.0,459.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,one view per electrode,LBBB,20.0,9.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,one view per electrode,LAnFB,43.0,3.0,915.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,one view per electrode,LQRSV,13.0,0.0,1018.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,one view per electrode,NSIVCB,39.0,5.0,949.0,1.0,1.0
+cpsc_2018,2,1080,white_-6,one view per electrode,NSR,750.0,522.0,184.0,3.0,0.0
+cpsc_2018,2,1080,white_-6,one view per electrode,PAC,133.0,22.0,674.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,one view per electrode,PVC,130.0,83.0,843.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,one view per electrode,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,white_-6,one view per electrode,STach,59.0,26.0,978.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,one view per electrode,SA,68.0,1.0,919.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,one view per electrode,TAb,27.0,0.0,1005.0,0.0,2.0
+cpsc_2018,2,1080,white_-6,one view per electrode,TInv,34.0,2.0,994.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,one view per electrode,STD,122.0,6.0,759.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,one view per electrode,"recordings, any label",,,,3.0,22.0
+cpsc_2018,2,1080,white_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,1.0,22.0
+cpsc_2018,2,1080,white_-6,output margin,AF,158.0,50.0,560.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,output margin,IAVB,30.0,0.0,609.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,RBBB,161.0,125.0,787.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,IRBBB,258.0,83.0,354.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,LBBB,20.0,9.0,1030.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,LAnFB,43.0,9.0,920.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,LQRSV,13.0,0.0,791.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,NSIVCB,39.0,2.0,760.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,NSR,750.0,558.0,78.0,4.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,PAC,133.0,6.0,339.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,PVC,130.0,74.0,720.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,SB,11.0,0.0,969.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,STach,59.0,24.0,905.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,SA,68.0,0.0,403.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,output margin,TAb,27.0,0.0,702.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,TInv,34.0,0.0,831.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,STD,122.0,1.0,485.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,output margin,"recordings, any label",,,,4.0,2.0
+cpsc_2018,2,1080,white_-6,output margin,"recordings, any label but sinus rhythm",,,,0.0,2.0
+cpsc_2018,2,1080,white_-6,repaired margin,AF,158.0,126.0,841.0,1.0,0.0
+cpsc_2018,2,1080,white_-6,repaired margin,IAVB,30.0,8.0,998.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,repaired margin,RBBB,161.0,122.0,790.0,1.0,0.0
+cpsc_2018,2,1080,white_-6,repaired margin,IRBBB,258.0,111.0,528.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,repaired margin,LBBB,20.0,19.0,1056.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,repaired margin,LAnFB,43.0,17.0,941.0,1.0,0.0
+cpsc_2018,2,1080,white_-6,repaired margin,LQRSV,13.0,0.0,1015.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,repaired margin,NSIVCB,39.0,15.0,934.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,repaired margin,NSR,750.0,670.0,235.0,1.0,1.0
+cpsc_2018,2,1080,white_-6,repaired margin,PAC,133.0,47.0,798.0,0.0,8.0
+cpsc_2018,2,1080,white_-6,repaired margin,PVC,130.0,100.0,885.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,repaired margin,SB,11.0,3.0,1049.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,repaired margin,STach,59.0,45.0,1001.0,0.0,2.0
+cpsc_2018,2,1080,white_-6,repaired margin,SA,68.0,5.0,787.0,0.0,2.0
+cpsc_2018,2,1080,white_-6,repaired margin,TAb,27.0,6.0,1000.0,1.0,0.0
+cpsc_2018,2,1080,white_-6,repaired margin,TInv,34.0,8.0,963.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,repaired margin,STD,122.0,30.0,791.0,1.0,4.0
+cpsc_2018,2,1080,white_-6,repaired margin,"recordings, any label",,,,6.0,12.0
+cpsc_2018,2,1080,white_-6,repaired margin,"recordings, any label but sinus rhythm",,,,5.0,11.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",AF,158.0,97.0,659.0,2.0,1.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",IAVB,30.0,1.0,823.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",RBBB,161.0,149.0,827.0,6.0,0.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",IRBBB,258.0,149.0,480.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",LBBB,20.0,13.0,1046.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",LAnFB,43.0,15.0,966.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",LQRSV,13.0,0.0,919.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",NSIVCB,39.0,8.0,882.0,1.0,0.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",NSR,750.0,685.0,114.0,25.0,0.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",PAC,133.0,21.0,573.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",PVC,130.0,91.0,828.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",SB,11.0,2.0,1016.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",STach,59.0,32.0,947.0,2.0,0.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",SA,68.0,3.0,654.0,1.0,5.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",TAb,27.0,1.0,832.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",TInv,34.0,1.0,932.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind",STD,122.0,5.0,623.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind","recordings, any label",,,,34.0,10.0
+cpsc_2018,2,1080,white_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,10.0,10.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",AF,158.0,139.0,875.0,2.0,0.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",IAVB,30.0,13.0,1033.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",RBBB,161.0,142.0,867.0,1.0,0.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",IRBBB,258.0,145.0,697.0,0.0,2.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",LBBB,20.0,20.0,1058.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",LAnFB,43.0,22.0,996.0,2.0,2.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",LQRSV,13.0,2.0,1048.0,1.0,1.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",NSIVCB,39.0,19.0,993.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",NSR,750.0,694.0,267.0,2.0,2.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",PAC,133.0,58.0,896.0,1.0,12.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",PVC,130.0,103.0,935.0,0.0,2.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",SB,11.0,5.0,1067.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",STach,59.0,48.0,1010.0,0.0,2.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",SA,68.0,19.0,935.0,1.0,2.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",TAb,27.0,9.0,1030.0,1.0,0.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",TInv,34.0,12.0,1017.0,0.0,1.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind",STD,122.0,42.0,868.0,2.0,7.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind","recordings, any label",,,,12.0,26.0
+cpsc_2018,2,1080,white_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,10.0,24.0
+cpsc_2018,2,1080,white_-6,no protection,AF,158.0,114.0,906.0,16.0,44.0
+cpsc_2018,2,1080,white_-6,no protection,IAVB,30.0,4.0,1050.0,0.0,26.0
+cpsc_2018,2,1080,white_-6,no protection,RBBB,161.0,157.0,909.0,10.0,4.0
+cpsc_2018,2,1080,white_-6,no protection,IRBBB,258.0,245.0,771.0,51.0,13.0
+cpsc_2018,2,1080,white_-6,no protection,LBBB,20.0,15.0,1060.0,0.0,5.0
+cpsc_2018,2,1080,white_-6,no protection,LAnFB,43.0,29.0,1030.0,7.0,14.0
+cpsc_2018,2,1080,white_-6,no protection,LQRSV,13.0,6.0,1059.0,8.0,7.0
+cpsc_2018,2,1080,white_-6,no protection,NSIVCB,39.0,24.0,1023.0,18.0,15.0
+cpsc_2018,2,1080,white_-6,no protection,NSR,750.0,717.0,283.0,47.0,33.0
+cpsc_2018,2,1080,white_-6,no protection,PAC,133.0,108.0,871.0,76.0,25.0
+cpsc_2018,2,1080,white_-6,no protection,PVC,130.0,120.0,928.0,22.0,10.0
+cpsc_2018,2,1080,white_-6,no protection,SB,11.0,7.0,1069.0,0.0,4.0
+cpsc_2018,2,1080,white_-6,no protection,STach,59.0,49.0,1009.0,12.0,10.0
+cpsc_2018,2,1080,white_-6,no protection,SA,68.0,30.0,989.0,23.0,38.0
+cpsc_2018,2,1080,white_-6,no protection,TAb,27.0,17.0,1041.0,12.0,10.0
+cpsc_2018,2,1080,white_-6,no protection,TInv,34.0,19.0,1034.0,12.0,15.0
+cpsc_2018,2,1080,white_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,white_-6,no protection,STD,122.0,87.0,916.0,42.0,35.0
+cpsc_2018,2,1080,white_-6,no protection,"recordings, any label",,,,287.0,269.0
+cpsc_2018,2,1080,white_-6,no protection,"recordings, any label but sinus rhythm",,,,260.0,242.0
+cpsc_2018,2,1080,flat,certificate,AF,158.0,110.0,785.0,4.0,0.0
+cpsc_2018,2,1080,flat,certificate,IAVB,30.0,8.0,988.0,0.0,0.0
+cpsc_2018,2,1080,flat,certificate,RBBB,161.0,120.0,839.0,0.0,0.0
+cpsc_2018,2,1080,flat,certificate,IRBBB,258.0,114.0,421.0,5.0,0.0
+cpsc_2018,2,1080,flat,certificate,LBBB,20.0,15.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,flat,certificate,LAnFB,43.0,5.0,889.0,1.0,0.0
+cpsc_2018,2,1080,flat,certificate,LQRSV,13.0,0.0,944.0,0.0,0.0
+cpsc_2018,2,1080,flat,certificate,NSIVCB,39.0,15.0,941.0,1.0,0.0
+cpsc_2018,2,1080,flat,certificate,NSR,750.0,668.0,244.0,3.0,0.0
+cpsc_2018,2,1080,flat,certificate,PAC,133.0,42.0,811.0,0.0,5.0
+cpsc_2018,2,1080,flat,certificate,PVC,130.0,93.0,876.0,0.0,1.0
+cpsc_2018,2,1080,flat,certificate,SB,11.0,0.0,1069.0,0.0,7.0
+cpsc_2018,2,1080,flat,certificate,STach,59.0,42.0,987.0,0.0,2.0
+cpsc_2018,2,1080,flat,certificate,SA,68.0,10.0,879.0,0.0,2.0
+cpsc_2018,2,1080,flat,certificate,TAb,27.0,3.0,965.0,1.0,0.0
+cpsc_2018,2,1080,flat,certificate,TInv,34.0,3.0,923.0,0.0,1.0
+cpsc_2018,2,1080,flat,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,flat,certificate,STD,122.0,21.0,725.0,0.0,2.0
+cpsc_2018,2,1080,flat,certificate,"recordings, any label",,,,15.0,18.0
+cpsc_2018,2,1080,flat,certificate,"recordings, any label but sinus rhythm",,,,12.0,18.0
+cpsc_2018,2,1080,flat,without evidence term,AF,158.0,104.0,787.0,4.0,0.0
+cpsc_2018,2,1080,flat,without evidence term,IAVB,30.0,7.0,991.0,0.0,0.0
+cpsc_2018,2,1080,flat,without evidence term,RBBB,161.0,123.0,841.0,1.0,0.0
+cpsc_2018,2,1080,flat,without evidence term,IRBBB,258.0,98.0,412.0,2.0,0.0
+cpsc_2018,2,1080,flat,without evidence term,LBBB,20.0,15.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,flat,without evidence term,LAnFB,43.0,4.0,874.0,2.0,0.0
+cpsc_2018,2,1080,flat,without evidence term,LQRSV,13.0,0.0,952.0,0.0,0.0
+cpsc_2018,2,1080,flat,without evidence term,NSIVCB,39.0,14.0,945.0,1.0,0.0
+cpsc_2018,2,1080,flat,without evidence term,NSR,750.0,677.0,241.0,4.0,0.0
+cpsc_2018,2,1080,flat,without evidence term,PAC,133.0,40.0,810.0,0.0,5.0
+cpsc_2018,2,1080,flat,without evidence term,PVC,130.0,93.0,885.0,0.0,1.0
+cpsc_2018,2,1080,flat,without evidence term,SB,11.0,0.0,1069.0,0.0,7.0
+cpsc_2018,2,1080,flat,without evidence term,STach,59.0,41.0,990.0,0.0,1.0
+cpsc_2018,2,1080,flat,without evidence term,SA,68.0,8.0,866.0,0.0,2.0
+cpsc_2018,2,1080,flat,without evidence term,TAb,27.0,2.0,979.0,0.0,0.0
+cpsc_2018,2,1080,flat,without evidence term,TInv,34.0,3.0,939.0,0.0,0.0
+cpsc_2018,2,1080,flat,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,flat,without evidence term,STD,122.0,19.0,732.0,0.0,2.0
+cpsc_2018,2,1080,flat,without evidence term,"recordings, any label",,,,13.0,17.0
+cpsc_2018,2,1080,flat,without evidence term,"recordings, any label but sinus rhythm",,,,9.0,17.0
+cpsc_2018,2,1080,flat,one view per electrode,AF,158.0,105.0,820.0,4.0,0.0
+cpsc_2018,2,1080,flat,one view per electrode,IAVB,30.0,4.0,1007.0,0.0,1.0
+cpsc_2018,2,1080,flat,one view per electrode,RBBB,161.0,100.0,860.0,2.0,0.0
+cpsc_2018,2,1080,flat,one view per electrode,IRBBB,258.0,124.0,461.0,5.0,0.0
+cpsc_2018,2,1080,flat,one view per electrode,LBBB,20.0,14.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,flat,one view per electrode,LAnFB,43.0,6.0,929.0,1.0,2.0
+cpsc_2018,2,1080,flat,one view per electrode,LQRSV,13.0,0.0,946.0,0.0,0.0
+cpsc_2018,2,1080,flat,one view per electrode,NSIVCB,39.0,9.0,954.0,1.0,0.0
+cpsc_2018,2,1080,flat,one view per electrode,NSR,750.0,661.0,256.0,3.0,1.0
+cpsc_2018,2,1080,flat,one view per electrode,PAC,133.0,42.0,836.0,0.0,2.0
+cpsc_2018,2,1080,flat,one view per electrode,PVC,130.0,87.0,904.0,0.0,0.0
+cpsc_2018,2,1080,flat,one view per electrode,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,flat,one view per electrode,STach,59.0,42.0,991.0,0.0,0.0
+cpsc_2018,2,1080,flat,one view per electrode,SA,68.0,9.0,919.0,0.0,3.0
+cpsc_2018,2,1080,flat,one view per electrode,TAb,27.0,3.0,957.0,0.0,1.0
+cpsc_2018,2,1080,flat,one view per electrode,TInv,34.0,4.0,975.0,0.0,0.0
+cpsc_2018,2,1080,flat,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,flat,one view per electrode,STD,122.0,28.0,795.0,0.0,2.0
+cpsc_2018,2,1080,flat,one view per electrode,"recordings, any label",,,,16.0,21.0
+cpsc_2018,2,1080,flat,one view per electrode,"recordings, any label but sinus rhythm",,,,13.0,20.0
+cpsc_2018,2,1080,flat,output margin,AF,158.0,109.0,754.0,2.0,0.0
+cpsc_2018,2,1080,flat,output margin,IAVB,30.0,2.0,802.0,0.0,0.0
+cpsc_2018,2,1080,flat,output margin,RBBB,161.0,106.0,835.0,0.0,1.0
+cpsc_2018,2,1080,flat,output margin,IRBBB,258.0,95.0,395.0,18.0,0.0
+cpsc_2018,2,1080,flat,output margin,LBBB,20.0,15.0,1044.0,0.0,0.0
+cpsc_2018,2,1080,flat,output margin,LAnFB,43.0,13.0,916.0,1.0,1.0
+cpsc_2018,2,1080,flat,output margin,LQRSV,13.0,0.0,748.0,0.0,0.0
+cpsc_2018,2,1080,flat,output margin,NSIVCB,39.0,3.0,832.0,0.0,0.0
+cpsc_2018,2,1080,flat,output margin,NSR,750.0,605.0,163.0,1.0,0.0
+cpsc_2018,2,1080,flat,output margin,PAC,133.0,18.0,533.0,0.0,0.0
+cpsc_2018,2,1080,flat,output margin,PVC,130.0,80.0,829.0,0.0,0.0
+cpsc_2018,2,1080,flat,output margin,SB,11.0,0.0,977.0,0.0,0.0
+cpsc_2018,2,1080,flat,output margin,STach,59.0,26.0,959.0,0.0,0.0
+cpsc_2018,2,1080,flat,output margin,SA,68.0,3.0,514.0,0.0,1.0
+cpsc_2018,2,1080,flat,output margin,TAb,27.0,1.0,767.0,0.0,1.0
+cpsc_2018,2,1080,flat,output margin,TInv,34.0,2.0,880.0,0.0,0.0
+cpsc_2018,2,1080,flat,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,flat,output margin,STD,122.0,6.0,621.0,0.0,3.0
+cpsc_2018,2,1080,flat,output margin,"recordings, any label",,,,22.0,6.0
+cpsc_2018,2,1080,flat,output margin,"recordings, any label but sinus rhythm",,,,21.0,6.0
+cpsc_2018,2,1080,flat,repaired margin,AF,158.0,128.0,844.0,2.0,0.0
+cpsc_2018,2,1080,flat,repaired margin,IAVB,30.0,8.0,999.0,0.0,0.0
+cpsc_2018,2,1080,flat,repaired margin,RBBB,161.0,102.0,765.0,0.0,0.0
+cpsc_2018,2,1080,flat,repaired margin,IRBBB,258.0,125.0,462.0,19.0,0.0
+cpsc_2018,2,1080,flat,repaired margin,LBBB,20.0,18.0,1058.0,0.0,0.0
+cpsc_2018,2,1080,flat,repaired margin,LAnFB,43.0,16.0,933.0,1.0,1.0
+cpsc_2018,2,1080,flat,repaired margin,LQRSV,13.0,2.0,982.0,0.0,0.0
+cpsc_2018,2,1080,flat,repaired margin,NSIVCB,39.0,16.0,926.0,1.0,0.0
+cpsc_2018,2,1080,flat,repaired margin,NSR,750.0,666.0,236.0,2.0,1.0
+cpsc_2018,2,1080,flat,repaired margin,PAC,133.0,48.0,791.0,1.0,8.0
+cpsc_2018,2,1080,flat,repaired margin,PVC,130.0,100.0,891.0,0.0,2.0
+cpsc_2018,2,1080,flat,repaired margin,SB,11.0,4.0,1050.0,0.0,0.0
+cpsc_2018,2,1080,flat,repaired margin,STach,59.0,43.0,1003.0,1.0,2.0
+cpsc_2018,2,1080,flat,repaired margin,SA,68.0,5.0,810.0,0.0,2.0
+cpsc_2018,2,1080,flat,repaired margin,TAb,27.0,5.0,988.0,0.0,1.0
+cpsc_2018,2,1080,flat,repaired margin,TInv,34.0,8.0,940.0,0.0,1.0
+cpsc_2018,2,1080,flat,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,flat,repaired margin,STD,122.0,31.0,773.0,2.0,7.0
+cpsc_2018,2,1080,flat,repaired margin,"recordings, any label",,,,29.0,19.0
+cpsc_2018,2,1080,flat,repaired margin,"recordings, any label but sinus rhythm",,,,27.0,18.0
+cpsc_2018,2,1080,flat,"output margin, each kind",AF,158.0,140.0,798.0,4.0,0.0
+cpsc_2018,2,1080,flat,"output margin, each kind",IAVB,30.0,10.0,905.0,0.0,0.0
+cpsc_2018,2,1080,flat,"output margin, each kind",RBBB,161.0,130.0,864.0,2.0,5.0
+cpsc_2018,2,1080,flat,"output margin, each kind",IRBBB,258.0,152.0,483.0,53.0,0.0
+cpsc_2018,2,1080,flat,"output margin, each kind",LBBB,20.0,15.0,1051.0,0.0,0.0
+cpsc_2018,2,1080,flat,"output margin, each kind",LAnFB,43.0,17.0,959.0,2.0,1.0
+cpsc_2018,2,1080,flat,"output margin, each kind",LQRSV,13.0,0.0,854.0,0.0,0.0
+cpsc_2018,2,1080,flat,"output margin, each kind",NSIVCB,39.0,11.0,913.0,1.0,0.0
+cpsc_2018,2,1080,flat,"output margin, each kind",NSR,750.0,691.0,192.0,1.0,0.0
+cpsc_2018,2,1080,flat,"output margin, each kind",PAC,133.0,32.0,717.0,0.0,1.0
+cpsc_2018,2,1080,flat,"output margin, each kind",PVC,130.0,93.0,884.0,0.0,0.0
+cpsc_2018,2,1080,flat,"output margin, each kind",SB,11.0,5.0,1017.0,0.0,0.0
+cpsc_2018,2,1080,flat,"output margin, each kind",STach,59.0,37.0,982.0,0.0,0.0
+cpsc_2018,2,1080,flat,"output margin, each kind",SA,68.0,12.0,751.0,0.0,1.0
+cpsc_2018,2,1080,flat,"output margin, each kind",TAb,27.0,5.0,860.0,0.0,1.0
+cpsc_2018,2,1080,flat,"output margin, each kind",TInv,34.0,7.0,962.0,0.0,1.0
+cpsc_2018,2,1080,flat,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,flat,"output margin, each kind",STD,122.0,21.0,731.0,0.0,5.0
+cpsc_2018,2,1080,flat,"output margin, each kind","recordings, any label",,,,62.0,14.0
+cpsc_2018,2,1080,flat,"output margin, each kind","recordings, any label but sinus rhythm",,,,61.0,14.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",AF,158.0,139.0,874.0,2.0,1.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",IAVB,30.0,12.0,1029.0,1.0,1.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",RBBB,161.0,121.0,855.0,0.0,6.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",IRBBB,258.0,160.0,595.0,40.0,0.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",LBBB,20.0,19.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",LAnFB,43.0,18.0,998.0,2.0,2.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",LQRSV,13.0,3.0,1022.0,4.0,0.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",NSIVCB,39.0,18.0,989.0,2.0,2.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",NSR,750.0,698.0,267.0,3.0,1.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",PAC,133.0,59.0,885.0,2.0,18.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",PVC,130.0,101.0,930.0,0.0,3.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",SB,11.0,6.0,1066.0,0.0,0.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",STach,59.0,46.0,1010.0,1.0,2.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",SA,68.0,17.0,935.0,0.0,4.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",TAb,27.0,8.0,1025.0,0.0,1.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",TInv,34.0,11.0,1008.0,0.0,2.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind",STD,122.0,44.0,862.0,3.0,10.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind","recordings, any label",,,,57.0,41.0
+cpsc_2018,2,1080,flat,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,54.0,41.0
+cpsc_2018,2,1080,flat,no protection,AF,158.0,153.0,909.0,13.0,5.0
+cpsc_2018,2,1080,flat,no protection,IAVB,30.0,21.0,1045.0,5.0,9.0
+cpsc_2018,2,1080,flat,no protection,RBBB,161.0,141.0,911.0,8.0,20.0
+cpsc_2018,2,1080,flat,no protection,IRBBB,258.0,240.0,699.0,123.0,18.0
+cpsc_2018,2,1080,flat,no protection,LBBB,20.0,16.0,1060.0,0.0,4.0
+cpsc_2018,2,1080,flat,no protection,LAnFB,43.0,30.0,1026.0,11.0,13.0
+cpsc_2018,2,1080,flat,no protection,LQRSV,13.0,10.0,1047.0,20.0,3.0
+cpsc_2018,2,1080,flat,no protection,NSIVCB,39.0,31.0,1028.0,13.0,8.0
+cpsc_2018,2,1080,flat,no protection,NSR,750.0,733.0,317.0,13.0,17.0
+cpsc_2018,2,1080,flat,no protection,PAC,133.0,113.0,925.0,22.0,20.0
+cpsc_2018,2,1080,flat,no protection,PVC,130.0,127.0,942.0,8.0,3.0
+cpsc_2018,2,1080,flat,no protection,SB,11.0,10.0,1068.0,1.0,1.0
+cpsc_2018,2,1080,flat,no protection,STach,59.0,55.0,1019.0,2.0,4.0
+cpsc_2018,2,1080,flat,no protection,SA,68.0,55.0,1002.0,10.0,13.0
+cpsc_2018,2,1080,flat,no protection,TAb,27.0,22.0,1034.0,19.0,5.0
+cpsc_2018,2,1080,flat,no protection,TInv,34.0,26.0,1038.0,8.0,8.0
+cpsc_2018,2,1080,flat,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,flat,no protection,STD,122.0,99.0,926.0,32.0,23.0
+cpsc_2018,2,1080,flat,no protection,"recordings, any label",,,,276.0,156.0
+cpsc_2018,2,1080,flat,no protection,"recordings, any label but sinus rhythm",,,,267.0,144.0
+cpsc_2018,2,1080,em_0,certificate,AF,158.0,108.0,833.0,2.0,2.0
+cpsc_2018,2,1080,em_0,certificate,IAVB,30.0,5.0,998.0,0.0,1.0
+cpsc_2018,2,1080,em_0,certificate,RBBB,161.0,135.0,847.0,4.0,0.0
+cpsc_2018,2,1080,em_0,certificate,IRBBB,258.0,135.0,599.0,1.0,0.0
+cpsc_2018,2,1080,em_0,certificate,LBBB,20.0,17.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,em_0,certificate,LAnFB,43.0,8.0,939.0,0.0,0.0
+cpsc_2018,2,1080,em_0,certificate,LQRSV,13.0,0.0,1022.0,0.0,0.0
+cpsc_2018,2,1080,em_0,certificate,NSIVCB,39.0,12.0,953.0,0.0,0.0
+cpsc_2018,2,1080,em_0,certificate,NSR,750.0,689.0,253.0,2.0,0.0
+cpsc_2018,2,1080,em_0,certificate,PAC,133.0,44.0,826.0,1.0,3.0
+cpsc_2018,2,1080,em_0,certificate,PVC,130.0,90.0,873.0,0.0,1.0
+cpsc_2018,2,1080,em_0,certificate,SB,11.0,0.0,1069.0,0.0,9.0
+cpsc_2018,2,1080,em_0,certificate,STach,59.0,40.0,990.0,0.0,1.0
+cpsc_2018,2,1080,em_0,certificate,SA,68.0,22.0,909.0,0.0,1.0
+cpsc_2018,2,1080,em_0,certificate,TAb,27.0,4.0,1016.0,0.0,0.0
+cpsc_2018,2,1080,em_0,certificate,TInv,34.0,4.0,972.0,0.0,0.0
+cpsc_2018,2,1080,em_0,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_0,certificate,STD,122.0,26.0,795.0,0.0,2.0
+cpsc_2018,2,1080,em_0,certificate,"recordings, any label",,,,10.0,19.0
+cpsc_2018,2,1080,em_0,certificate,"recordings, any label but sinus rhythm",,,,8.0,19.0
+cpsc_2018,2,1080,em_0,without evidence term,AF,158.0,85.0,792.0,2.0,2.0
+cpsc_2018,2,1080,em_0,without evidence term,IAVB,30.0,2.0,1000.0,0.0,2.0
+cpsc_2018,2,1080,em_0,without evidence term,RBBB,161.0,121.0,815.0,1.0,0.0
+cpsc_2018,2,1080,em_0,without evidence term,IRBBB,258.0,82.0,371.0,0.0,0.0
+cpsc_2018,2,1080,em_0,without evidence term,LBBB,20.0,15.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,em_0,without evidence term,LAnFB,43.0,4.0,865.0,0.0,0.0
+cpsc_2018,2,1080,em_0,without evidence term,LQRSV,13.0,0.0,987.0,0.0,0.0
+cpsc_2018,2,1080,em_0,without evidence term,NSIVCB,39.0,10.0,913.0,0.0,0.0
+cpsc_2018,2,1080,em_0,without evidence term,NSR,750.0,671.0,230.0,1.0,0.0
+cpsc_2018,2,1080,em_0,without evidence term,PAC,133.0,36.0,758.0,1.0,0.0
+cpsc_2018,2,1080,em_0,without evidence term,PVC,130.0,89.0,856.0,0.0,1.0
+cpsc_2018,2,1080,em_0,without evidence term,SB,11.0,0.0,1069.0,0.0,9.0
+cpsc_2018,2,1080,em_0,without evidence term,STach,59.0,39.0,985.0,0.0,0.0
+cpsc_2018,2,1080,em_0,without evidence term,SA,68.0,9.0,864.0,0.0,1.0
+cpsc_2018,2,1080,em_0,without evidence term,TAb,27.0,2.0,1002.0,0.0,0.0
+cpsc_2018,2,1080,em_0,without evidence term,TInv,34.0,1.0,941.0,0.0,0.0
+cpsc_2018,2,1080,em_0,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_0,without evidence term,STD,122.0,10.0,737.0,0.0,1.0
+cpsc_2018,2,1080,em_0,without evidence term,"recordings, any label",,,,5.0,16.0
+cpsc_2018,2,1080,em_0,without evidence term,"recordings, any label but sinus rhythm",,,,4.0,16.0
+cpsc_2018,2,1080,em_0,one view per electrode,AF,158.0,55.0,825.0,1.0,3.0
+cpsc_2018,2,1080,em_0,one view per electrode,IAVB,30.0,0.0,1018.0,0.0,2.0
+cpsc_2018,2,1080,em_0,one view per electrode,RBBB,161.0,120.0,839.0,0.0,0.0
+cpsc_2018,2,1080,em_0,one view per electrode,IRBBB,258.0,113.0,581.0,0.0,0.0
+cpsc_2018,2,1080,em_0,one view per electrode,LBBB,20.0,12.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,em_0,one view per electrode,LAnFB,43.0,5.0,941.0,0.0,0.0
+cpsc_2018,2,1080,em_0,one view per electrode,LQRSV,13.0,0.0,1020.0,0.0,0.0
+cpsc_2018,2,1080,em_0,one view per electrode,NSIVCB,39.0,9.0,944.0,0.0,1.0
+cpsc_2018,2,1080,em_0,one view per electrode,NSR,750.0,604.0,228.0,1.0,0.0
+cpsc_2018,2,1080,em_0,one view per electrode,PAC,133.0,35.0,741.0,1.0,1.0
+cpsc_2018,2,1080,em_0,one view per electrode,PVC,130.0,86.0,861.0,0.0,0.0
+cpsc_2018,2,1080,em_0,one view per electrode,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,em_0,one view per electrode,STach,59.0,34.0,988.0,0.0,0.0
+cpsc_2018,2,1080,em_0,one view per electrode,SA,68.0,8.0,922.0,0.0,0.0
+cpsc_2018,2,1080,em_0,one view per electrode,TAb,27.0,6.0,1007.0,0.0,1.0
+cpsc_2018,2,1080,em_0,one view per electrode,TInv,34.0,4.0,970.0,0.0,0.0
+cpsc_2018,2,1080,em_0,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_0,one view per electrode,STD,122.0,14.0,761.0,1.0,0.0
+cpsc_2018,2,1080,em_0,one view per electrode,"recordings, any label",,,,4.0,18.0
+cpsc_2018,2,1080,em_0,one view per electrode,"recordings, any label but sinus rhythm",,,,3.0,18.0
+cpsc_2018,2,1080,em_0,output margin,AF,158.0,76.0,713.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,IAVB,30.0,0.0,711.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,RBBB,161.0,125.0,821.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,IRBBB,258.0,88.0,444.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,LBBB,20.0,14.0,1029.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,LAnFB,43.0,10.0,914.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,LQRSV,13.0,0.0,843.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,NSIVCB,39.0,1.0,768.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,NSR,750.0,602.0,121.0,2.0,0.0
+cpsc_2018,2,1080,em_0,output margin,PAC,133.0,17.0,414.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,PVC,130.0,76.0,786.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,SB,11.0,0.0,984.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,STach,59.0,26.0,937.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,SA,68.0,1.0,444.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,TAb,27.0,0.0,776.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,TInv,34.0,1.0,849.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,STD,122.0,5.0,538.0,0.0,0.0
+cpsc_2018,2,1080,em_0,output margin,"recordings, any label",,,,2.0,0.0
+cpsc_2018,2,1080,em_0,output margin,"recordings, any label but sinus rhythm",,,,0.0,0.0
+cpsc_2018,2,1080,em_0,repaired margin,AF,158.0,114.0,852.0,4.0,0.0
+cpsc_2018,2,1080,em_0,repaired margin,IAVB,30.0,8.0,1005.0,0.0,0.0
+cpsc_2018,2,1080,em_0,repaired margin,RBBB,161.0,115.0,786.0,1.0,0.0
+cpsc_2018,2,1080,em_0,repaired margin,IRBBB,258.0,112.0,539.0,0.0,0.0
+cpsc_2018,2,1080,em_0,repaired margin,LBBB,20.0,20.0,1056.0,0.0,0.0
+cpsc_2018,2,1080,em_0,repaired margin,LAnFB,43.0,16.0,944.0,0.0,2.0
+cpsc_2018,2,1080,em_0,repaired margin,LQRSV,13.0,0.0,1013.0,0.0,0.0
+cpsc_2018,2,1080,em_0,repaired margin,NSIVCB,39.0,16.0,926.0,0.0,0.0
+cpsc_2018,2,1080,em_0,repaired margin,NSR,750.0,677.0,234.0,1.0,1.0
+cpsc_2018,2,1080,em_0,repaired margin,PAC,133.0,46.0,784.0,0.0,7.0
+cpsc_2018,2,1080,em_0,repaired margin,PVC,130.0,98.0,886.0,1.0,1.0
+cpsc_2018,2,1080,em_0,repaired margin,SB,11.0,2.0,1052.0,0.0,0.0
+cpsc_2018,2,1080,em_0,repaired margin,STach,59.0,44.0,995.0,0.0,2.0
+cpsc_2018,2,1080,em_0,repaired margin,SA,68.0,9.0,778.0,0.0,2.0
+cpsc_2018,2,1080,em_0,repaired margin,TAb,27.0,7.0,1000.0,0.0,0.0
+cpsc_2018,2,1080,em_0,repaired margin,TInv,34.0,8.0,959.0,0.0,0.0
+cpsc_2018,2,1080,em_0,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_0,repaired margin,STD,122.0,35.0,781.0,0.0,3.0
+cpsc_2018,2,1080,em_0,repaired margin,"recordings, any label",,,,7.0,14.0
+cpsc_2018,2,1080,em_0,repaired margin,"recordings, any label but sinus rhythm",,,,6.0,13.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",AF,158.0,114.0,778.0,3.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",IAVB,30.0,0.0,868.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",RBBB,161.0,150.0,850.0,2.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",IRBBB,258.0,154.0,570.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",LBBB,20.0,18.0,1042.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",LAnFB,43.0,15.0,963.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",LQRSV,13.0,0.0,951.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",NSIVCB,39.0,11.0,888.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",NSR,750.0,703.0,162.0,9.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",PAC,133.0,25.0,626.0,0.0,1.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",PVC,130.0,88.0,856.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",SB,11.0,0.0,1027.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",STach,59.0,34.0,965.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",SA,68.0,8.0,682.0,0.0,1.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",TAb,27.0,5.0,876.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",TInv,34.0,5.0,922.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind",STD,122.0,16.0,667.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"output margin, each kind","recordings, any label",,,,14.0,2.0
+cpsc_2018,2,1080,em_0,"output margin, each kind","recordings, any label but sinus rhythm",,,,5.0,2.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",AF,158.0,133.0,878.0,4.0,0.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",IAVB,30.0,11.0,1033.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",RBBB,161.0,139.0,865.0,1.0,0.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",IRBBB,258.0,158.0,690.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",LBBB,20.0,20.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",LAnFB,43.0,20.0,1005.0,0.0,3.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",LQRSV,13.0,1.0,1049.0,1.0,1.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",NSIVCB,39.0,18.0,987.0,0.0,1.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",NSR,750.0,702.0,273.0,2.0,2.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",PAC,133.0,60.0,887.0,0.0,13.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",PVC,130.0,102.0,933.0,1.0,3.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",SB,11.0,6.0,1066.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",STach,59.0,46.0,1007.0,0.0,2.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",SA,68.0,20.0,945.0,0.0,4.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",TAb,27.0,9.0,1031.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",TInv,34.0,13.0,1014.0,0.0,1.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind",STD,122.0,51.0,861.0,0.0,8.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind","recordings, any label",,,,9.0,30.0
+cpsc_2018,2,1080,em_0,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,7.0,28.0
+cpsc_2018,2,1080,em_0,no protection,AF,158.0,134.0,909.0,13.0,24.0
+cpsc_2018,2,1080,em_0,no protection,IAVB,30.0,9.0,1050.0,0.0,21.0
+cpsc_2018,2,1080,em_0,no protection,RBBB,161.0,159.0,913.0,6.0,2.0
+cpsc_2018,2,1080,em_0,no protection,IRBBB,258.0,245.0,802.0,20.0,13.0
+cpsc_2018,2,1080,em_0,no protection,LBBB,20.0,19.0,1060.0,0.0,1.0
+cpsc_2018,2,1080,em_0,no protection,LAnFB,43.0,34.0,1028.0,9.0,9.0
+cpsc_2018,2,1080,em_0,no protection,LQRSV,13.0,10.0,1063.0,4.0,3.0
+cpsc_2018,2,1080,em_0,no protection,NSIVCB,39.0,26.0,1030.0,11.0,13.0
+cpsc_2018,2,1080,em_0,no protection,NSR,750.0,734.0,307.0,23.0,16.0
+cpsc_2018,2,1080,em_0,no protection,PAC,133.0,109.0,892.0,55.0,24.0
+cpsc_2018,2,1080,em_0,no protection,PVC,130.0,126.0,935.0,15.0,4.0
+cpsc_2018,2,1080,em_0,no protection,SB,11.0,10.0,1069.0,0.0,1.0
+cpsc_2018,2,1080,em_0,no protection,STach,59.0,56.0,1014.0,7.0,3.0
+cpsc_2018,2,1080,em_0,no protection,SA,68.0,42.0,994.0,18.0,26.0
+cpsc_2018,2,1080,em_0,no protection,TAb,27.0,20.0,1040.0,13.0,7.0
+cpsc_2018,2,1080,em_0,no protection,TInv,34.0,27.0,1034.0,12.0,7.0
+cpsc_2018,2,1080,em_0,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,em_0,no protection,STD,122.0,102.0,902.0,56.0,20.0
+cpsc_2018,2,1080,em_0,no protection,"recordings, any label",,,,217.0,167.0
+cpsc_2018,2,1080,em_0,no protection,"recordings, any label but sinus rhythm",,,,198.0,154.0
+cpsc_2018,2,1080,moved,certificate,AF,158.0,98.0,790.0,3.0,1.0
+cpsc_2018,2,1080,moved,certificate,IAVB,30.0,3.0,982.0,0.0,0.0
+cpsc_2018,2,1080,moved,certificate,RBBB,161.0,128.0,840.0,2.0,0.0
+cpsc_2018,2,1080,moved,certificate,IRBBB,258.0,88.0,431.0,0.0,0.0
+cpsc_2018,2,1080,moved,certificate,LBBB,20.0,16.0,1059.0,1.0,1.0
+cpsc_2018,2,1080,moved,certificate,LAnFB,43.0,4.0,885.0,0.0,0.0
+cpsc_2018,2,1080,moved,certificate,LQRSV,13.0,0.0,972.0,0.0,0.0
+cpsc_2018,2,1080,moved,certificate,NSIVCB,39.0,13.0,928.0,1.0,0.0
+cpsc_2018,2,1080,moved,certificate,NSR,750.0,676.0,245.0,3.0,0.0
+cpsc_2018,2,1080,moved,certificate,PAC,133.0,37.0,794.0,0.0,6.0
+cpsc_2018,2,1080,moved,certificate,PVC,130.0,93.0,878.0,1.0,0.0
+cpsc_2018,2,1080,moved,certificate,SB,11.0,0.0,1069.0,0.0,5.0
+cpsc_2018,2,1080,moved,certificate,STach,59.0,41.0,980.0,0.0,1.0
+cpsc_2018,2,1080,moved,certificate,SA,68.0,12.0,863.0,0.0,2.0
+cpsc_2018,2,1080,moved,certificate,TAb,27.0,3.0,975.0,0.0,0.0
+cpsc_2018,2,1080,moved,certificate,TInv,34.0,0.0,938.0,0.0,1.0
+cpsc_2018,2,1080,moved,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,moved,certificate,STD,122.0,15.0,715.0,0.0,0.0
+cpsc_2018,2,1080,moved,certificate,"recordings, any label",,,,11.0,15.0
+cpsc_2018,2,1080,moved,certificate,"recordings, any label but sinus rhythm",,,,8.0,15.0
+cpsc_2018,2,1080,moved,without evidence term,AF,158.0,99.0,788.0,4.0,0.0
+cpsc_2018,2,1080,moved,without evidence term,IAVB,30.0,5.0,989.0,0.0,1.0
+cpsc_2018,2,1080,moved,without evidence term,RBBB,161.0,127.0,847.0,3.0,0.0
+cpsc_2018,2,1080,moved,without evidence term,IRBBB,258.0,87.0,418.0,0.0,0.0
+cpsc_2018,2,1080,moved,without evidence term,LBBB,20.0,16.0,1059.0,1.0,1.0
+cpsc_2018,2,1080,moved,without evidence term,LAnFB,43.0,6.0,875.0,0.0,0.0
+cpsc_2018,2,1080,moved,without evidence term,LQRSV,13.0,0.0,980.0,0.0,0.0
+cpsc_2018,2,1080,moved,without evidence term,NSIVCB,39.0,14.0,932.0,2.0,0.0
+cpsc_2018,2,1080,moved,without evidence term,NSR,750.0,678.0,247.0,2.0,0.0
+cpsc_2018,2,1080,moved,without evidence term,PAC,133.0,40.0,808.0,0.0,4.0
+cpsc_2018,2,1080,moved,without evidence term,PVC,130.0,93.0,880.0,0.0,0.0
+cpsc_2018,2,1080,moved,without evidence term,SB,11.0,0.0,1069.0,0.0,8.0
+cpsc_2018,2,1080,moved,without evidence term,STach,59.0,42.0,985.0,0.0,1.0
+cpsc_2018,2,1080,moved,without evidence term,SA,68.0,13.0,856.0,0.0,2.0
+cpsc_2018,2,1080,moved,without evidence term,TAb,27.0,3.0,987.0,0.0,0.0
+cpsc_2018,2,1080,moved,without evidence term,TInv,34.0,0.0,941.0,0.0,0.0
+cpsc_2018,2,1080,moved,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,moved,without evidence term,STD,122.0,15.0,732.0,1.0,1.0
+cpsc_2018,2,1080,moved,without evidence term,"recordings, any label",,,,13.0,17.0
+cpsc_2018,2,1080,moved,without evidence term,"recordings, any label but sinus rhythm",,,,11.0,17.0
+cpsc_2018,2,1080,moved,one view per electrode,AF,158.0,112.0,834.0,3.0,0.0
+cpsc_2018,2,1080,moved,one view per electrode,IAVB,30.0,6.0,1009.0,0.0,1.0
+cpsc_2018,2,1080,moved,one view per electrode,RBBB,161.0,133.0,872.0,4.0,0.0
+cpsc_2018,2,1080,moved,one view per electrode,IRBBB,258.0,113.0,604.0,0.0,1.0
+cpsc_2018,2,1080,moved,one view per electrode,LBBB,20.0,15.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,moved,one view per electrode,LAnFB,43.0,5.0,951.0,0.0,1.0
+cpsc_2018,2,1080,moved,one view per electrode,LQRSV,13.0,0.0,1017.0,0.0,0.0
+cpsc_2018,2,1080,moved,one view per electrode,NSIVCB,39.0,14.0,966.0,2.0,0.0
+cpsc_2018,2,1080,moved,one view per electrode,NSR,750.0,686.0,261.0,1.0,0.0
+cpsc_2018,2,1080,moved,one view per electrode,PAC,133.0,38.0,830.0,0.0,0.0
+cpsc_2018,2,1080,moved,one view per electrode,PVC,130.0,94.0,899.0,0.0,0.0
+cpsc_2018,2,1080,moved,one view per electrode,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,moved,one view per electrode,STach,59.0,41.0,987.0,1.0,0.0
+cpsc_2018,2,1080,moved,one view per electrode,SA,68.0,23.0,921.0,0.0,0.0
+cpsc_2018,2,1080,moved,one view per electrode,TAb,27.0,5.0,993.0,0.0,2.0
+cpsc_2018,2,1080,moved,one view per electrode,TInv,34.0,5.0,986.0,0.0,1.0
+cpsc_2018,2,1080,moved,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,moved,one view per electrode,STD,122.0,25.0,799.0,1.0,0.0
+cpsc_2018,2,1080,moved,one view per electrode,"recordings, any label",,,,12.0,16.0
+cpsc_2018,2,1080,moved,one view per electrode,"recordings, any label but sinus rhythm",,,,11.0,16.0
+cpsc_2018,2,1080,moved,output margin,AF,158.0,107.0,796.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,IAVB,30.0,1.0,821.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,RBBB,161.0,122.0,852.0,1.0,1.0
+cpsc_2018,2,1080,moved,output margin,IRBBB,258.0,90.0,526.0,1.0,5.0
+cpsc_2018,2,1080,moved,output margin,LBBB,20.0,16.0,1041.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,LAnFB,43.0,10.0,929.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,LQRSV,13.0,0.0,833.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,NSIVCB,39.0,5.0,828.0,1.0,0.0
+cpsc_2018,2,1080,moved,output margin,NSR,750.0,624.0,172.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,PAC,133.0,18.0,532.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,PVC,130.0,80.0,827.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,SB,11.0,0.0,989.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,STach,59.0,25.0,961.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,SA,68.0,3.0,540.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,TAb,27.0,0.0,799.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,TInv,34.0,1.0,915.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,STD,122.0,5.0,644.0,0.0,0.0
+cpsc_2018,2,1080,moved,output margin,"recordings, any label",,,,3.0,6.0
+cpsc_2018,2,1080,moved,output margin,"recordings, any label but sinus rhythm",,,,3.0,6.0
+cpsc_2018,2,1080,moved,repaired margin,AF,158.0,122.0,857.0,1.0,0.0
+cpsc_2018,2,1080,moved,repaired margin,IAVB,30.0,7.0,1006.0,0.0,0.0
+cpsc_2018,2,1080,moved,repaired margin,RBBB,161.0,119.0,781.0,1.0,0.0
+cpsc_2018,2,1080,moved,repaired margin,IRBBB,258.0,108.0,539.0,2.0,5.0
+cpsc_2018,2,1080,moved,repaired margin,LBBB,20.0,18.0,1056.0,0.0,0.0
+cpsc_2018,2,1080,moved,repaired margin,LAnFB,43.0,17.0,934.0,0.0,1.0
+cpsc_2018,2,1080,moved,repaired margin,LQRSV,13.0,0.0,1028.0,0.0,0.0
+cpsc_2018,2,1080,moved,repaired margin,NSIVCB,39.0,16.0,910.0,2.0,1.0
+cpsc_2018,2,1080,moved,repaired margin,NSR,750.0,688.0,234.0,1.0,0.0
+cpsc_2018,2,1080,moved,repaired margin,PAC,133.0,55.0,757.0,2.0,8.0
+cpsc_2018,2,1080,moved,repaired margin,PVC,130.0,98.0,889.0,2.0,0.0
+cpsc_2018,2,1080,moved,repaired margin,SB,11.0,1.0,1054.0,0.0,0.0
+cpsc_2018,2,1080,moved,repaired margin,STach,59.0,45.0,996.0,0.0,2.0
+cpsc_2018,2,1080,moved,repaired margin,SA,68.0,9.0,780.0,0.0,2.0
+cpsc_2018,2,1080,moved,repaired margin,TAb,27.0,5.0,984.0,0.0,1.0
+cpsc_2018,2,1080,moved,repaired margin,TInv,34.0,8.0,945.0,0.0,0.0
+cpsc_2018,2,1080,moved,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,moved,repaired margin,STD,122.0,38.0,761.0,5.0,0.0
+cpsc_2018,2,1080,moved,repaired margin,"recordings, any label",,,,15.0,17.0
+cpsc_2018,2,1080,moved,repaired margin,"recordings, any label but sinus rhythm",,,,14.0,17.0
+cpsc_2018,2,1080,moved,"output margin, each kind",AF,158.0,141.0,826.0,1.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",IAVB,30.0,7.0,900.0,0.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",RBBB,161.0,145.0,876.0,3.0,2.0
+cpsc_2018,2,1080,moved,"output margin, each kind",IRBBB,258.0,141.0,616.0,1.0,7.0
+cpsc_2018,2,1080,moved,"output margin, each kind",LBBB,20.0,18.0,1052.0,0.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",LAnFB,43.0,20.0,970.0,0.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",LQRSV,13.0,0.0,933.0,0.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",NSIVCB,39.0,11.0,918.0,1.0,1.0
+cpsc_2018,2,1080,moved,"output margin, each kind",NSR,750.0,708.0,199.0,1.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",PAC,133.0,26.0,724.0,0.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",PVC,130.0,94.0,890.0,0.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",SB,11.0,1.0,1025.0,0.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",STach,59.0,38.0,977.0,0.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",SA,68.0,13.0,744.0,0.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",TAb,27.0,4.0,903.0,0.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",TInv,34.0,5.0,975.0,0.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind",STD,122.0,16.0,749.0,1.0,0.0
+cpsc_2018,2,1080,moved,"output margin, each kind","recordings, any label",,,,8.0,10.0
+cpsc_2018,2,1080,moved,"output margin, each kind","recordings, any label but sinus rhythm",,,,7.0,10.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",AF,158.0,137.0,888.0,1.0,0.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",IAVB,30.0,14.0,1032.0,0.0,0.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",RBBB,161.0,137.0,866.0,3.0,1.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",IRBBB,258.0,136.0,690.0,3.0,6.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",LBBB,20.0,18.0,1058.0,0.0,1.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",LAnFB,43.0,22.0,988.0,3.0,3.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",LQRSV,13.0,1.0,1053.0,1.0,0.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",NSIVCB,39.0,18.0,1001.0,3.0,1.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",NSR,750.0,714.0,265.0,3.0,1.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",PAC,133.0,66.0,861.0,5.0,13.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",PVC,130.0,103.0,927.0,2.0,1.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",SB,11.0,7.0,1067.0,0.0,0.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",STach,59.0,50.0,1005.0,1.0,2.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",SA,68.0,20.0,935.0,0.0,3.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",TAb,27.0,11.0,1027.0,1.0,1.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",TInv,34.0,11.0,1004.0,0.0,1.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind",STD,122.0,64.0,853.0,7.0,5.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind","recordings, any label",,,,31.0,32.0
+cpsc_2018,2,1080,moved,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,29.0,31.0
+cpsc_2018,2,1080,moved,no protection,AF,158.0,152.0,918.0,4.0,6.0
+cpsc_2018,2,1080,moved,no protection,IAVB,30.0,25.0,1050.0,0.0,5.0
+cpsc_2018,2,1080,moved,no protection,RBBB,161.0,153.0,913.0,6.0,8.0
+cpsc_2018,2,1080,moved,no protection,IRBBB,258.0,228.0,811.0,11.0,30.0
+cpsc_2018,2,1080,moved,no protection,LBBB,20.0,18.0,1060.0,0.0,2.0
+cpsc_2018,2,1080,moved,no protection,LAnFB,43.0,35.0,1034.0,3.0,8.0
+cpsc_2018,2,1080,moved,no protection,LQRSV,13.0,11.0,1066.0,1.0,2.0
+cpsc_2018,2,1080,moved,no protection,NSIVCB,39.0,34.0,1036.0,5.0,5.0
+cpsc_2018,2,1080,moved,no protection,NSR,750.0,739.0,324.0,6.0,11.0
+cpsc_2018,2,1080,moved,no protection,PAC,133.0,118.0,922.0,25.0,15.0
+cpsc_2018,2,1080,moved,no protection,PVC,130.0,126.0,946.0,4.0,4.0
+cpsc_2018,2,1080,moved,no protection,SB,11.0,11.0,1068.0,1.0,0.0
+cpsc_2018,2,1080,moved,no protection,STach,59.0,55.0,1019.0,2.0,4.0
+cpsc_2018,2,1080,moved,no protection,SA,68.0,63.0,1002.0,10.0,5.0
+cpsc_2018,2,1080,moved,no protection,TAb,27.0,22.0,1049.0,4.0,5.0
+cpsc_2018,2,1080,moved,no protection,TInv,34.0,29.0,1035.0,11.0,5.0
+cpsc_2018,2,1080,moved,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,moved,no protection,STD,122.0,111.0,941.0,17.0,11.0
+cpsc_2018,2,1080,moved,no protection,"recordings, any label",,,,98.0,116.0
+cpsc_2018,2,1080,moved,no protection,"recordings, any label but sinus rhythm",,,,92.0,107.0
+cpsc_2018,2,1080,wander_-6,certificate,AF,158.0,85.0,843.0,2.0,1.0
+cpsc_2018,2,1080,wander_-6,certificate,IAVB,30.0,5.0,1000.0,0.0,2.0
+cpsc_2018,2,1080,wander_-6,certificate,RBBB,161.0,126.0,827.0,1.0,0.0
+cpsc_2018,2,1080,wander_-6,certificate,IRBBB,258.0,107.0,455.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,certificate,LBBB,20.0,15.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,certificate,LAnFB,43.0,3.0,939.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,certificate,LQRSV,13.0,0.0,1017.0,0.0,2.0
+cpsc_2018,2,1080,wander_-6,certificate,NSIVCB,39.0,11.0,947.0,0.0,1.0
+cpsc_2018,2,1080,wander_-6,certificate,NSR,750.0,699.0,222.0,2.0,0.0
+cpsc_2018,2,1080,wander_-6,certificate,PAC,133.0,39.0,762.0,1.0,1.0
+cpsc_2018,2,1080,wander_-6,certificate,PVC,130.0,86.0,888.0,0.0,3.0
+cpsc_2018,2,1080,wander_-6,certificate,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,wander_-6,certificate,STach,59.0,39.0,989.0,0.0,2.0
+cpsc_2018,2,1080,wander_-6,certificate,SA,68.0,12.0,867.0,0.0,2.0
+cpsc_2018,2,1080,wander_-6,certificate,TAb,27.0,4.0,987.0,0.0,1.0
+cpsc_2018,2,1080,wander_-6,certificate,TInv,34.0,1.0,929.0,0.0,2.0
+cpsc_2018,2,1080,wander_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,certificate,STD,122.0,25.0,669.0,2.0,0.0
+cpsc_2018,2,1080,wander_-6,certificate,"recordings, any label",,,,8.0,26.0
+cpsc_2018,2,1080,wander_-6,certificate,"recordings, any label but sinus rhythm",,,,6.0,26.0
+cpsc_2018,2,1080,wander_-6,without evidence term,AF,158.0,75.0,832.0,1.0,3.0
+cpsc_2018,2,1080,wander_-6,without evidence term,IAVB,30.0,2.0,1006.0,0.0,1.0
+cpsc_2018,2,1080,wander_-6,without evidence term,RBBB,161.0,119.0,823.0,1.0,0.0
+cpsc_2018,2,1080,wander_-6,without evidence term,IRBBB,258.0,87.0,319.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,without evidence term,LBBB,20.0,15.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,without evidence term,LAnFB,43.0,2.0,907.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,without evidence term,LQRSV,13.0,0.0,1008.0,0.0,1.0
+cpsc_2018,2,1080,wander_-6,without evidence term,NSIVCB,39.0,10.0,945.0,0.0,1.0
+cpsc_2018,2,1080,wander_-6,without evidence term,NSR,750.0,697.0,211.0,4.0,0.0
+cpsc_2018,2,1080,wander_-6,without evidence term,PAC,133.0,37.0,753.0,2.0,1.0
+cpsc_2018,2,1080,wander_-6,without evidence term,PVC,130.0,82.0,878.0,0.0,2.0
+cpsc_2018,2,1080,wander_-6,without evidence term,SB,11.0,0.0,1069.0,0.0,9.0
+cpsc_2018,2,1080,wander_-6,without evidence term,STach,59.0,37.0,983.0,0.0,1.0
+cpsc_2018,2,1080,wander_-6,without evidence term,SA,68.0,10.0,850.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,without evidence term,TAb,27.0,4.0,985.0,0.0,2.0
+cpsc_2018,2,1080,wander_-6,without evidence term,TInv,34.0,1.0,924.0,0.0,1.0
+cpsc_2018,2,1080,wander_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,without evidence term,STD,122.0,20.0,645.0,3.0,1.0
+cpsc_2018,2,1080,wander_-6,without evidence term,"recordings, any label",,,,11.0,22.0
+cpsc_2018,2,1080,wander_-6,without evidence term,"recordings, any label but sinus rhythm",,,,7.0,22.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,AF,158.0,29.0,859.0,0.0,3.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,IAVB,30.0,1.0,1025.0,0.0,2.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,RBBB,161.0,102.0,841.0,1.0,0.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,IRBBB,258.0,124.0,360.0,2.0,0.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,LBBB,20.0,6.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,LAnFB,43.0,3.0,940.0,0.0,1.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,LQRSV,13.0,0.0,1025.0,0.0,2.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,NSIVCB,39.0,6.0,918.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,NSR,750.0,659.0,142.0,3.0,0.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,PAC,133.0,35.0,505.0,1.0,0.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,PVC,130.0,68.0,846.0,0.0,1.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,SB,11.0,0.0,1069.0,0.0,11.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,STach,59.0,22.0,985.0,0.0,1.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,SA,68.0,5.0,882.0,0.0,2.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,TAb,27.0,5.0,930.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,TInv,34.0,2.0,839.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,STD,122.0,29.0,417.0,4.0,2.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,"recordings, any label",,,,11.0,25.0
+cpsc_2018,2,1080,wander_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,8.0,25.0
+cpsc_2018,2,1080,wander_-6,output margin,AF,158.0,58.0,619.0,3.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,IAVB,30.0,0.0,700.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,RBBB,161.0,112.0,745.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,IRBBB,258.0,99.0,262.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,LBBB,20.0,13.0,1006.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,LAnFB,43.0,6.0,881.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,LQRSV,13.0,0.0,844.0,0.0,1.0
+cpsc_2018,2,1080,wander_-6,output margin,NSIVCB,39.0,3.0,731.0,1.0,4.0
+cpsc_2018,2,1080,wander_-6,output margin,NSR,750.0,620.0,79.0,8.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,PAC,133.0,14.0,210.0,3.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,PVC,130.0,65.0,719.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,SB,11.0,0.0,942.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,STach,59.0,21.0,908.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,SA,68.0,3.0,346.0,2.0,1.0
+cpsc_2018,2,1080,wander_-6,output margin,TAb,27.0,1.0,527.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,TInv,34.0,2.0,597.0,3.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,STD,122.0,20.0,282.0,17.0,0.0
+cpsc_2018,2,1080,wander_-6,output margin,"recordings, any label",,,,32.0,6.0
+cpsc_2018,2,1080,wander_-6,output margin,"recordings, any label but sinus rhythm",,,,24.0,6.0
+cpsc_2018,2,1080,wander_-6,repaired margin,AF,158.0,121.0,832.0,1.0,1.0
+cpsc_2018,2,1080,wander_-6,repaired margin,IAVB,30.0,6.0,1009.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,repaired margin,RBBB,161.0,108.0,759.0,1.0,0.0
+cpsc_2018,2,1080,wander_-6,repaired margin,IRBBB,258.0,114.0,507.0,2.0,1.0
+cpsc_2018,2,1080,wander_-6,repaired margin,LBBB,20.0,18.0,1056.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,repaired margin,LAnFB,43.0,16.0,931.0,1.0,3.0
+cpsc_2018,2,1080,wander_-6,repaired margin,LQRSV,13.0,0.0,1020.0,0.0,2.0
+cpsc_2018,2,1080,wander_-6,repaired margin,NSIVCB,39.0,14.0,920.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,repaired margin,NSR,750.0,666.0,229.0,3.0,0.0
+cpsc_2018,2,1080,wander_-6,repaired margin,PAC,133.0,53.0,718.0,32.0,6.0
+cpsc_2018,2,1080,wander_-6,repaired margin,PVC,130.0,97.0,885.0,0.0,2.0
+cpsc_2018,2,1080,wander_-6,repaired margin,SB,11.0,3.0,1049.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,repaired margin,STach,59.0,44.0,991.0,0.0,1.0
+cpsc_2018,2,1080,wander_-6,repaired margin,SA,68.0,7.0,761.0,1.0,1.0
+cpsc_2018,2,1080,wander_-6,repaired margin,TAb,27.0,3.0,969.0,2.0,0.0
+cpsc_2018,2,1080,wander_-6,repaired margin,TInv,34.0,10.0,872.0,14.0,0.0
+cpsc_2018,2,1080,wander_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,repaired margin,STD,122.0,46.0,695.0,42.0,2.0
+cpsc_2018,2,1080,wander_-6,repaired margin,"recordings, any label",,,,67.0,17.0
+cpsc_2018,2,1080,wander_-6,repaired margin,"recordings, any label but sinus rhythm",,,,65.0,17.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",AF,158.0,98.0,722.0,7.0,1.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",IAVB,30.0,1.0,878.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",RBBB,161.0,148.0,801.0,2.0,0.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",IRBBB,258.0,182.0,363.0,4.0,0.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",LBBB,20.0,16.0,1030.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",LAnFB,43.0,17.0,941.0,2.0,2.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",LQRSV,13.0,0.0,941.0,0.0,2.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",NSIVCB,39.0,8.0,859.0,2.0,8.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",NSR,750.0,698.0,105.0,32.0,0.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",PAC,133.0,30.0,425.0,10.0,4.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",PVC,130.0,76.0,814.0,1.0,2.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",SB,11.0,4.0,991.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",STach,59.0,28.0,945.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",SA,68.0,7.0,603.0,3.0,2.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",TAb,27.0,8.0,676.0,3.0,0.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",TInv,34.0,8.0,714.0,12.0,0.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind",STD,122.0,49.0,405.0,41.0,2.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind","recordings, any label",,,,96.0,23.0
+cpsc_2018,2,1080,wander_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,68.0,23.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",AF,158.0,136.0,871.0,2.0,1.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",IAVB,30.0,12.0,1036.0,0.0,1.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",RBBB,161.0,135.0,852.0,1.0,0.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",IRBBB,258.0,158.0,685.0,2.0,5.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",LBBB,20.0,18.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",LAnFB,43.0,22.0,999.0,2.0,4.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",LQRSV,13.0,0.0,1050.0,0.0,5.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",NSIVCB,39.0,15.0,995.0,1.0,0.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",NSR,750.0,694.0,260.0,4.0,3.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",PAC,133.0,60.0,813.0,39.0,7.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",PVC,130.0,100.0,927.0,1.0,6.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",SB,11.0,7.0,1067.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",STach,59.0,45.0,1002.0,2.0,2.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",SA,68.0,15.0,939.0,1.0,2.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",TAb,27.0,5.0,1009.0,2.0,0.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",TInv,34.0,12.0,954.0,18.0,1.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind",STD,122.0,62.0,788.0,59.0,5.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind","recordings, any label",,,,86.0,37.0
+cpsc_2018,2,1080,wander_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,85.0,34.0
+cpsc_2018,2,1080,wander_-6,no protection,AF,158.0,117.0,904.0,18.0,41.0
+cpsc_2018,2,1080,wander_-6,no protection,IAVB,30.0,6.0,1049.0,1.0,24.0
+cpsc_2018,2,1080,wander_-6,no protection,RBBB,161.0,154.0,908.0,11.0,7.0
+cpsc_2018,2,1080,wander_-6,no protection,IRBBB,258.0,255.0,723.0,99.0,3.0
+cpsc_2018,2,1080,wander_-6,no protection,LBBB,20.0,17.0,1060.0,0.0,3.0
+cpsc_2018,2,1080,wander_-6,no protection,LAnFB,43.0,33.0,1027.0,10.0,10.0
+cpsc_2018,2,1080,wander_-6,no protection,LQRSV,13.0,4.0,1060.0,7.0,9.0
+cpsc_2018,2,1080,wander_-6,no protection,NSIVCB,39.0,20.0,1015.0,26.0,19.0
+cpsc_2018,2,1080,wander_-6,no protection,NSR,750.0,728.0,275.0,55.0,22.0
+cpsc_2018,2,1080,wander_-6,no protection,PAC,133.0,113.0,778.0,169.0,20.0
+cpsc_2018,2,1080,wander_-6,no protection,PVC,130.0,118.0,915.0,35.0,12.0
+cpsc_2018,2,1080,wander_-6,no protection,SB,11.0,6.0,1067.0,2.0,5.0
+cpsc_2018,2,1080,wander_-6,no protection,STach,59.0,48.0,1016.0,5.0,11.0
+cpsc_2018,2,1080,wander_-6,no protection,SA,68.0,33.0,983.0,29.0,35.0
+cpsc_2018,2,1080,wander_-6,no protection,TAb,27.0,23.0,974.0,79.0,4.0
+cpsc_2018,2,1080,wander_-6,no protection,TInv,34.0,26.0,933.0,113.0,8.0
+cpsc_2018,2,1080,wander_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-6,no protection,STD,122.0,108.0,711.0,247.0,14.0
+cpsc_2018,2,1080,wander_-6,no protection,"recordings, any label",,,,547.0,203.0
+cpsc_2018,2,1080,wander_-6,no protection,"recordings, any label but sinus rhythm",,,,527.0,187.0
+cpsc_2018,2,1080,wander_-12,certificate,AF,158.0,83.0,866.0,3.0,3.0
+cpsc_2018,2,1080,wander_-12,certificate,IAVB,30.0,7.0,1005.0,0.0,1.0
+cpsc_2018,2,1080,wander_-12,certificate,RBBB,161.0,119.0,808.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,certificate,IRBBB,258.0,99.0,441.0,1.0,0.0
+cpsc_2018,2,1080,wander_-12,certificate,LBBB,20.0,14.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,certificate,LAnFB,43.0,4.0,966.0,1.0,1.0
+cpsc_2018,2,1080,wander_-12,certificate,LQRSV,13.0,0.0,1027.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,certificate,NSIVCB,39.0,11.0,941.0,0.0,2.0
+cpsc_2018,2,1080,wander_-12,certificate,NSR,750.0,700.0,221.0,3.0,1.0
+cpsc_2018,2,1080,wander_-12,certificate,PAC,133.0,45.0,768.0,1.0,2.0
+cpsc_2018,2,1080,wander_-12,certificate,PVC,130.0,88.0,895.0,1.0,2.0
+cpsc_2018,2,1080,wander_-12,certificate,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,wander_-12,certificate,STach,59.0,39.0,991.0,0.0,4.0
+cpsc_2018,2,1080,wander_-12,certificate,SA,68.0,9.0,875.0,0.0,2.0
+cpsc_2018,2,1080,wander_-12,certificate,TAb,27.0,2.0,1004.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,certificate,TInv,34.0,3.0,949.0,0.0,3.0
+cpsc_2018,2,1080,wander_-12,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,certificate,STD,122.0,14.0,697.0,1.0,1.0
+cpsc_2018,2,1080,wander_-12,certificate,"recordings, any label",,,,11.0,27.0
+cpsc_2018,2,1080,wander_-12,certificate,"recordings, any label but sinus rhythm",,,,8.0,26.0
+cpsc_2018,2,1080,wander_-12,without evidence term,AF,158.0,79.0,861.0,1.0,4.0
+cpsc_2018,2,1080,wander_-12,without evidence term,IAVB,30.0,2.0,1010.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,without evidence term,RBBB,161.0,107.0,797.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,without evidence term,IRBBB,258.0,70.0,293.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,without evidence term,LBBB,20.0,13.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,without evidence term,LAnFB,43.0,2.0,909.0,0.0,1.0
+cpsc_2018,2,1080,wander_-12,without evidence term,LQRSV,13.0,0.0,1025.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,without evidence term,NSIVCB,39.0,10.0,944.0,0.0,2.0
+cpsc_2018,2,1080,wander_-12,without evidence term,NSR,750.0,696.0,209.0,6.0,0.0
+cpsc_2018,2,1080,wander_-12,without evidence term,PAC,133.0,37.0,734.0,1.0,2.0
+cpsc_2018,2,1080,wander_-12,without evidence term,PVC,130.0,80.0,890.0,0.0,2.0
+cpsc_2018,2,1080,wander_-12,without evidence term,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,wander_-12,without evidence term,STach,59.0,36.0,989.0,0.0,2.0
+cpsc_2018,2,1080,wander_-12,without evidence term,SA,68.0,7.0,848.0,0.0,1.0
+cpsc_2018,2,1080,wander_-12,without evidence term,TAb,27.0,1.0,997.0,0.0,1.0
+cpsc_2018,2,1080,wander_-12,without evidence term,TInv,34.0,0.0,936.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,without evidence term,STD,122.0,11.0,651.0,1.0,0.0
+cpsc_2018,2,1080,wander_-12,without evidence term,"recordings, any label",,,,9.0,24.0
+cpsc_2018,2,1080,wander_-12,without evidence term,"recordings, any label but sinus rhythm",,,,3.0,24.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,AF,158.0,4.0,876.0,1.0,4.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,IAVB,30.0,0.0,1023.0,0.0,5.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,RBBB,161.0,51.0,757.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,IRBBB,258.0,76.0,200.0,4.0,0.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,LBBB,20.0,3.0,1058.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,LAnFB,43.0,1.0,919.0,0.0,1.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,LQRSV,13.0,0.0,1032.0,0.0,1.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,NSIVCB,39.0,2.0,730.0,0.0,1.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,NSR,750.0,545.0,78.0,5.0,0.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,PAC,133.0,15.0,284.0,0.0,1.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,PVC,130.0,26.0,787.0,0.0,2.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,STach,59.0,5.0,973.0,0.0,3.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,SA,68.0,0.0,828.0,0.0,1.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,TAb,27.0,1.0,922.0,0.0,1.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,TInv,34.0,2.0,659.0,0.0,1.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,STD,122.0,10.0,254.0,4.0,1.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,"recordings, any label",,,,14.0,30.0
+cpsc_2018,2,1080,wander_-12,one view per electrode,"recordings, any label but sinus rhythm",,,,9.0,30.0
+cpsc_2018,2,1080,wander_-12,output margin,AF,158.0,17.0,467.0,2.0,6.0
+cpsc_2018,2,1080,wander_-12,output margin,IAVB,30.0,0.0,436.0,0.0,1.0
+cpsc_2018,2,1080,wander_-12,output margin,RBBB,161.0,66.0,467.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,output margin,IRBBB,258.0,66.0,123.0,1.0,0.0
+cpsc_2018,2,1080,wander_-12,output margin,LBBB,20.0,5.0,818.0,0.0,2.0
+cpsc_2018,2,1080,wander_-12,output margin,LAnFB,43.0,6.0,710.0,1.0,3.0
+cpsc_2018,2,1080,wander_-12,output margin,LQRSV,13.0,0.0,784.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,output margin,NSIVCB,39.0,1.0,525.0,4.0,5.0
+cpsc_2018,2,1080,wander_-12,output margin,NSR,750.0,490.0,30.0,20.0,0.0
+cpsc_2018,2,1080,wander_-12,output margin,PAC,133.0,5.0,101.0,0.0,3.0
+cpsc_2018,2,1080,wander_-12,output margin,PVC,130.0,31.0,549.0,0.0,6.0
+cpsc_2018,2,1080,wander_-12,output margin,SB,11.0,0.0,766.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,output margin,STach,59.0,6.0,770.0,2.0,0.0
+cpsc_2018,2,1080,wander_-12,output margin,SA,68.0,0.0,207.0,1.0,2.0
+cpsc_2018,2,1080,wander_-12,output margin,TAb,27.0,1.0,229.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,output margin,TInv,34.0,2.0,282.0,4.0,1.0
+cpsc_2018,2,1080,wander_-12,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,output margin,STD,122.0,15.0,126.0,22.0,0.0
+cpsc_2018,2,1080,wander_-12,output margin,"recordings, any label",,,,56.0,25.0
+cpsc_2018,2,1080,wander_-12,output margin,"recordings, any label but sinus rhythm",,,,36.0,25.0
+cpsc_2018,2,1080,wander_-12,repaired margin,AF,158.0,107.0,815.0,0.0,1.0
+cpsc_2018,2,1080,wander_-12,repaired margin,IAVB,30.0,3.0,1004.0,0.0,6.0
+cpsc_2018,2,1080,wander_-12,repaired margin,RBBB,161.0,113.0,708.0,1.0,0.0
+cpsc_2018,2,1080,wander_-12,repaired margin,IRBBB,258.0,105.0,482.0,2.0,2.0
+cpsc_2018,2,1080,wander_-12,repaired margin,LBBB,20.0,16.0,1054.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,repaired margin,LAnFB,43.0,13.0,910.0,1.0,1.0
+cpsc_2018,2,1080,wander_-12,repaired margin,LQRSV,13.0,1.0,1019.0,0.0,2.0
+cpsc_2018,2,1080,wander_-12,repaired margin,NSIVCB,39.0,12.0,877.0,1.0,0.0
+cpsc_2018,2,1080,wander_-12,repaired margin,NSR,750.0,656.0,210.0,1.0,1.0
+cpsc_2018,2,1080,wander_-12,repaired margin,PAC,133.0,56.0,713.0,38.0,6.0
+cpsc_2018,2,1080,wander_-12,repaired margin,PVC,130.0,90.0,888.0,1.0,2.0
+cpsc_2018,2,1080,wander_-12,repaired margin,SB,11.0,3.0,1046.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,repaired margin,STach,59.0,41.0,978.0,1.0,3.0
+cpsc_2018,2,1080,wander_-12,repaired margin,SA,68.0,8.0,721.0,0.0,3.0
+cpsc_2018,2,1080,wander_-12,repaired margin,TAb,27.0,2.0,932.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,repaired margin,TInv,34.0,5.0,853.0,20.0,0.0
+cpsc_2018,2,1080,wander_-12,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,repaired margin,STD,122.0,42.0,703.0,83.0,4.0
+cpsc_2018,2,1080,wander_-12,repaired margin,"recordings, any label",,,,103.0,26.0
+cpsc_2018,2,1080,wander_-12,repaired margin,"recordings, any label but sinus rhythm",,,,102.0,25.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",AF,158.0,35.0,599.0,2.0,9.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",IAVB,30.0,1.0,716.0,0.0,2.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",RBBB,161.0,118.0,580.0,2.0,0.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",IRBBB,258.0,159.0,208.0,21.0,0.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",LBBB,20.0,9.0,942.0,0.0,2.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",LAnFB,43.0,13.0,834.0,1.0,3.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",LQRSV,13.0,0.0,910.0,0.0,2.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",NSIVCB,39.0,6.0,686.0,11.0,8.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",NSR,750.0,639.0,50.0,62.0,0.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",PAC,133.0,13.0,233.0,6.0,8.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",PVC,130.0,51.0,696.0,1.0,11.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",SB,11.0,1.0,922.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",STach,59.0,12.0,872.0,3.0,0.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",SA,68.0,1.0,445.0,2.0,6.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",TAb,27.0,3.0,383.0,4.0,0.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",TInv,34.0,8.0,418.0,21.0,2.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind",STD,122.0,44.0,203.0,109.0,0.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind","recordings, any label",,,,215.0,46.0
+cpsc_2018,2,1080,wander_-12,"output margin, each kind","recordings, any label but sinus rhythm",,,,164.0,46.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",AF,158.0,117.0,870.0,0.0,3.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",IAVB,30.0,12.0,1033.0,0.0,6.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",RBBB,161.0,134.0,807.0,1.0,1.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",IRBBB,258.0,146.0,658.0,3.0,6.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",LBBB,20.0,18.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",LAnFB,43.0,15.0,988.0,1.0,3.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",LQRSV,13.0,2.0,1047.0,2.0,3.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",NSIVCB,39.0,15.0,961.0,1.0,1.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",NSR,750.0,684.0,242.0,5.0,2.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",PAC,133.0,65.0,795.0,53.0,10.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",PVC,130.0,95.0,929.0,1.0,8.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",SB,11.0,3.0,1062.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",STach,59.0,46.0,1000.0,3.0,3.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",SA,68.0,14.0,914.0,0.0,5.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",TAb,27.0,4.0,1002.0,1.0,1.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",TInv,34.0,11.0,904.0,40.0,2.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind",STD,122.0,58.0,781.0,92.0,5.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind","recordings, any label",,,,119.0,48.0
+cpsc_2018,2,1080,wander_-12,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,117.0,46.0
+cpsc_2018,2,1080,wander_-12,no protection,AF,158.0,53.0,917.0,5.0,105.0
+cpsc_2018,2,1080,wander_-12,no protection,IAVB,30.0,1.0,1050.0,0.0,29.0
+cpsc_2018,2,1080,wander_-12,no protection,RBBB,161.0,140.0,906.0,13.0,21.0
+cpsc_2018,2,1080,wander_-12,no protection,IRBBB,258.0,243.0,598.0,224.0,15.0
+cpsc_2018,2,1080,wander_-12,no protection,LBBB,20.0,12.0,1059.0,1.0,8.0
+cpsc_2018,2,1080,wander_-12,no protection,LAnFB,43.0,22.0,1024.0,13.0,21.0
+cpsc_2018,2,1080,wander_-12,no protection,LQRSV,13.0,3.0,1061.0,6.0,10.0
+cpsc_2018,2,1080,wander_-12,no protection,NSIVCB,39.0,17.0,964.0,77.0,22.0
+cpsc_2018,2,1080,wander_-12,no protection,NSR,750.0,691.0,223.0,107.0,59.0
+cpsc_2018,2,1080,wander_-12,no protection,PAC,133.0,98.0,609.0,338.0,35.0
+cpsc_2018,2,1080,wander_-12,no protection,PVC,130.0,91.0,886.0,64.0,39.0
+cpsc_2018,2,1080,wander_-12,no protection,SB,11.0,5.0,1060.0,9.0,6.0
+cpsc_2018,2,1080,wander_-12,no protection,STach,59.0,32.0,1010.0,11.0,27.0
+cpsc_2018,2,1080,wander_-12,no protection,SA,68.0,18.0,991.0,21.0,50.0
+cpsc_2018,2,1080,wander_-12,no protection,TAb,27.0,17.0,934.0,119.0,10.0
+cpsc_2018,2,1080,wander_-12,no protection,TInv,34.0,24.0,798.0,248.0,10.0
+cpsc_2018,2,1080,wander_-12,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,wander_-12,no protection,STD,122.0,104.0,518.0,440.0,18.0
+cpsc_2018,2,1080,wander_-12,no protection,"recordings, any label",,,,765.0,376.0
+cpsc_2018,2,1080,wander_-12,no protection,"recordings, any label but sinus rhythm",,,,753.0,343.0
+cpsc_2018,2,1080,pulse_12,certificate,AF,158.0,100.0,790.0,2.0,0.0
+cpsc_2018,2,1080,pulse_12,certificate,IAVB,30.0,6.0,986.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,certificate,RBBB,161.0,127.0,843.0,1.0,0.0
+cpsc_2018,2,1080,pulse_12,certificate,IRBBB,258.0,109.0,492.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,certificate,LBBB,20.0,17.0,1059.0,1.0,0.0
+cpsc_2018,2,1080,pulse_12,certificate,LAnFB,43.0,5.0,896.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,certificate,LQRSV,13.0,0.0,973.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,certificate,NSIVCB,39.0,16.0,917.0,1.0,0.0
+cpsc_2018,2,1080,pulse_12,certificate,NSR,750.0,660.0,249.0,2.0,0.0
+cpsc_2018,2,1080,pulse_12,certificate,PAC,133.0,41.0,810.0,1.0,4.0
+cpsc_2018,2,1080,pulse_12,certificate,PVC,130.0,90.0,886.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,certificate,SB,11.0,0.0,1069.0,0.0,7.0
+cpsc_2018,2,1080,pulse_12,certificate,STach,59.0,38.0,984.0,0.0,2.0
+cpsc_2018,2,1080,pulse_12,certificate,SA,68.0,10.0,856.0,0.0,2.0
+cpsc_2018,2,1080,pulse_12,certificate,TAb,27.0,3.0,978.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,certificate,TInv,34.0,4.0,945.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,certificate,STD,122.0,17.0,719.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,certificate,"recordings, any label",,,,8.0,17.0
+cpsc_2018,2,1080,pulse_12,certificate,"recordings, any label but sinus rhythm",,,,6.0,17.0
+cpsc_2018,2,1080,pulse_12,without evidence term,AF,158.0,102.0,778.0,2.0,0.0
+cpsc_2018,2,1080,pulse_12,without evidence term,IAVB,30.0,4.0,986.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,without evidence term,RBBB,161.0,127.0,845.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,without evidence term,IRBBB,258.0,93.0,422.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,without evidence term,LBBB,20.0,17.0,1059.0,1.0,0.0
+cpsc_2018,2,1080,pulse_12,without evidence term,LAnFB,43.0,4.0,880.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,without evidence term,LQRSV,13.0,0.0,975.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,without evidence term,NSIVCB,39.0,15.0,921.0,1.0,0.0
+cpsc_2018,2,1080,pulse_12,without evidence term,NSR,750.0,668.0,244.0,3.0,0.0
+cpsc_2018,2,1080,pulse_12,without evidence term,PAC,133.0,41.0,817.0,1.0,2.0
+cpsc_2018,2,1080,pulse_12,without evidence term,PVC,130.0,91.0,884.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,without evidence term,SB,11.0,0.0,1069.0,0.0,9.0
+cpsc_2018,2,1080,pulse_12,without evidence term,STach,59.0,39.0,986.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,without evidence term,SA,68.0,15.0,852.0,0.0,2.0
+cpsc_2018,2,1080,pulse_12,without evidence term,TAb,27.0,1.0,986.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,without evidence term,TInv,34.0,4.0,941.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,without evidence term,STD,122.0,17.0,729.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,without evidence term,"recordings, any label",,,,8.0,16.0
+cpsc_2018,2,1080,pulse_12,without evidence term,"recordings, any label but sinus rhythm",,,,5.0,16.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,AF,158.0,106.0,830.0,1.0,0.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,IAVB,30.0,6.0,997.0,1.0,2.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,RBBB,161.0,129.0,868.0,1.0,0.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,IRBBB,258.0,126.0,621.0,1.0,0.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,LBBB,20.0,16.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,LAnFB,43.0,5.0,963.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,LQRSV,13.0,0.0,1011.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,NSIVCB,39.0,14.0,952.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,NSR,750.0,661.0,256.0,2.0,0.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,PAC,133.0,39.0,843.0,1.0,1.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,PVC,130.0,92.0,905.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,STach,59.0,37.0,990.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,SA,68.0,18.0,917.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,TAb,27.0,2.0,1005.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,TInv,34.0,7.0,973.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,STD,122.0,27.0,802.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,"recordings, any label",,,,7.0,15.0
+cpsc_2018,2,1080,pulse_12,one view per electrode,"recordings, any label but sinus rhythm",,,,5.0,15.0
+cpsc_2018,2,1080,pulse_12,output margin,AF,158.0,101.0,780.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,IAVB,30.0,1.0,796.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,RBBB,161.0,126.0,840.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,IRBBB,258.0,97.0,523.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,LBBB,20.0,17.0,1042.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,LAnFB,43.0,14.0,935.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,LQRSV,13.0,0.0,820.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,NSIVCB,39.0,7.0,808.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,NSR,750.0,616.0,161.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,PAC,133.0,16.0,516.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,PVC,130.0,79.0,839.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,SB,11.0,0.0,980.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,STach,59.0,28.0,958.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,SA,68.0,3.0,518.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,TAb,27.0,0.0,824.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,TInv,34.0,3.0,906.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,STD,122.0,4.0,634.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,"recordings, any label",,,,0.0,0.0
+cpsc_2018,2,1080,pulse_12,output margin,"recordings, any label but sinus rhythm",,,,0.0,0.0
+cpsc_2018,2,1080,pulse_12,repaired margin,AF,158.0,121.0,856.0,1.0,1.0
+cpsc_2018,2,1080,pulse_12,repaired margin,IAVB,30.0,8.0,996.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,repaired margin,RBBB,161.0,124.0,784.0,1.0,0.0
+cpsc_2018,2,1080,pulse_12,repaired margin,IRBBB,258.0,114.0,543.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,repaired margin,LBBB,20.0,18.0,1056.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,repaired margin,LAnFB,43.0,16.0,944.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,repaired margin,LQRSV,13.0,0.0,1018.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,repaired margin,NSIVCB,39.0,15.0,908.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,repaired margin,NSR,750.0,681.0,233.0,6.0,0.0
+cpsc_2018,2,1080,pulse_12,repaired margin,PAC,133.0,55.0,776.0,1.0,8.0
+cpsc_2018,2,1080,pulse_12,repaired margin,PVC,130.0,97.0,896.0,1.0,1.0
+cpsc_2018,2,1080,pulse_12,repaired margin,SB,11.0,3.0,1049.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,repaired margin,STach,59.0,46.0,995.0,1.0,2.0
+cpsc_2018,2,1080,pulse_12,repaired margin,SA,68.0,6.0,778.0,0.0,2.0
+cpsc_2018,2,1080,pulse_12,repaired margin,TAb,27.0,4.0,994.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,repaired margin,TInv,34.0,10.0,941.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,repaired margin,STD,122.0,39.0,773.0,1.0,4.0
+cpsc_2018,2,1080,pulse_12,repaired margin,"recordings, any label",,,,12.0,13.0
+cpsc_2018,2,1080,pulse_12,repaired margin,"recordings, any label but sinus rhythm",,,,6.0,13.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",AF,158.0,136.0,818.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",IAVB,30.0,8.0,884.0,1.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",RBBB,161.0,152.0,868.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",IRBBB,258.0,159.0,615.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",LBBB,20.0,19.0,1049.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",LAnFB,43.0,17.0,977.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",LQRSV,13.0,0.0,922.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",NSIVCB,39.0,13.0,913.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",NSR,750.0,699.0,190.0,3.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",PAC,133.0,33.0,736.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",PVC,130.0,93.0,897.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",SB,11.0,4.0,1018.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",STach,59.0,34.0,976.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",SA,68.0,13.0,736.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",TAb,27.0,2.0,904.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",TInv,34.0,9.0,967.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind",STD,122.0,18.0,744.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind","recordings, any label",,,,4.0,1.0
+cpsc_2018,2,1080,pulse_12,"output margin, each kind","recordings, any label but sinus rhythm",,,,1.0,1.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",AF,158.0,136.0,881.0,1.0,1.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",IAVB,30.0,13.0,1030.0,2.0,0.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",RBBB,161.0,142.0,853.0,1.0,0.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",IRBBB,258.0,151.0,707.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",LBBB,20.0,20.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",LAnFB,43.0,19.0,1003.0,0.0,1.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",LQRSV,13.0,0.0,1053.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",NSIVCB,39.0,20.0,983.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",NSR,750.0,705.0,263.0,6.0,3.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",PAC,133.0,63.0,881.0,1.0,12.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",PVC,130.0,102.0,936.0,1.0,2.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",SB,11.0,5.0,1063.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",STach,59.0,48.0,1007.0,1.0,2.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",SA,68.0,18.0,931.0,0.0,2.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",TAb,27.0,7.0,1030.0,1.0,2.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",TInv,34.0,12.0,1007.0,1.0,2.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind",STD,122.0,50.0,855.0,1.0,6.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind","recordings, any label",,,,16.0,26.0
+cpsc_2018,2,1080,pulse_12,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,10.0,23.0
+cpsc_2018,2,1080,pulse_12,no protection,AF,158.0,152.0,915.0,7.0,6.0
+cpsc_2018,2,1080,pulse_12,no protection,IAVB,30.0,27.0,1048.0,2.0,3.0
+cpsc_2018,2,1080,pulse_12,no protection,RBBB,161.0,159.0,916.0,3.0,2.0
+cpsc_2018,2,1080,pulse_12,no protection,IRBBB,258.0,249.0,816.0,6.0,9.0
+cpsc_2018,2,1080,pulse_12,no protection,LBBB,20.0,20.0,1060.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,no protection,LAnFB,43.0,39.0,1033.0,4.0,4.0
+cpsc_2018,2,1080,pulse_12,no protection,LQRSV,13.0,13.0,1065.0,2.0,0.0
+cpsc_2018,2,1080,pulse_12,no protection,NSIVCB,39.0,37.0,1031.0,10.0,2.0
+cpsc_2018,2,1080,pulse_12,no protection,NSR,750.0,737.0,320.0,10.0,13.0
+cpsc_2018,2,1080,pulse_12,no protection,PAC,133.0,122.0,927.0,20.0,11.0
+cpsc_2018,2,1080,pulse_12,no protection,PVC,130.0,127.0,948.0,2.0,3.0
+cpsc_2018,2,1080,pulse_12,no protection,SB,11.0,11.0,1067.0,2.0,0.0
+cpsc_2018,2,1080,pulse_12,no protection,STach,59.0,54.0,1021.0,0.0,5.0
+cpsc_2018,2,1080,pulse_12,no protection,SA,68.0,60.0,1005.0,7.0,8.0
+cpsc_2018,2,1080,pulse_12,no protection,TAb,27.0,21.0,1044.0,9.0,6.0
+cpsc_2018,2,1080,pulse_12,no protection,TInv,34.0,32.0,1040.0,6.0,2.0
+cpsc_2018,2,1080,pulse_12,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_12,no protection,STD,122.0,111.0,945.0,13.0,11.0
+cpsc_2018,2,1080,pulse_12,no protection,"recordings, any label",,,,93.0,77.0
+cpsc_2018,2,1080,pulse_12,no protection,"recordings, any label but sinus rhythm",,,,83.0,65.0
+cpsc_2018,2,1080,pulse_0,certificate,AF,158.0,99.0,827.0,1.0,0.0
+cpsc_2018,2,1080,pulse_0,certificate,IAVB,30.0,5.0,997.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,certificate,RBBB,161.0,131.0,858.0,1.0,1.0
+cpsc_2018,2,1080,pulse_0,certificate,IRBBB,258.0,121.0,565.0,1.0,2.0
+cpsc_2018,2,1080,pulse_0,certificate,LBBB,20.0,17.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,certificate,LAnFB,43.0,4.0,938.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,certificate,LQRSV,13.0,0.0,1003.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,certificate,NSIVCB,39.0,14.0,931.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,certificate,NSR,750.0,683.0,243.0,2.0,0.0
+cpsc_2018,2,1080,pulse_0,certificate,PAC,133.0,44.0,805.0,1.0,1.0
+cpsc_2018,2,1080,pulse_0,certificate,PVC,130.0,92.0,870.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,certificate,SB,11.0,0.0,1069.0,0.0,8.0
+cpsc_2018,2,1080,pulse_0,certificate,STach,59.0,42.0,990.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,certificate,SA,68.0,17.0,891.0,0.0,2.0
+cpsc_2018,2,1080,pulse_0,certificate,TAb,27.0,4.0,1001.0,0.0,2.0
+cpsc_2018,2,1080,pulse_0,certificate,TInv,34.0,3.0,948.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,certificate,STD,122.0,23.0,731.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,certificate,"recordings, any label",,,,6.0,18.0
+cpsc_2018,2,1080,pulse_0,certificate,"recordings, any label but sinus rhythm",,,,4.0,18.0
+cpsc_2018,2,1080,pulse_0,without evidence term,AF,158.0,82.0,802.0,1.0,1.0
+cpsc_2018,2,1080,pulse_0,without evidence term,IAVB,30.0,3.0,990.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,without evidence term,RBBB,161.0,126.0,839.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,without evidence term,IRBBB,258.0,82.0,432.0,1.0,2.0
+cpsc_2018,2,1080,pulse_0,without evidence term,LBBB,20.0,17.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,without evidence term,LAnFB,43.0,5.0,898.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,without evidence term,LQRSV,13.0,0.0,997.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,without evidence term,NSIVCB,39.0,12.0,917.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,without evidence term,NSR,750.0,678.0,235.0,1.0,0.0
+cpsc_2018,2,1080,pulse_0,without evidence term,PAC,133.0,37.0,783.0,1.0,1.0
+cpsc_2018,2,1080,pulse_0,without evidence term,PVC,130.0,89.0,863.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,without evidence term,SB,11.0,0.0,1069.0,0.0,9.0
+cpsc_2018,2,1080,pulse_0,without evidence term,STach,59.0,40.0,990.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,without evidence term,SA,68.0,14.0,853.0,0.0,2.0
+cpsc_2018,2,1080,pulse_0,without evidence term,TAb,27.0,1.0,999.0,0.0,2.0
+cpsc_2018,2,1080,pulse_0,without evidence term,TInv,34.0,3.0,930.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,without evidence term,STD,122.0,21.0,714.0,1.0,0.0
+cpsc_2018,2,1080,pulse_0,without evidence term,"recordings, any label",,,,5.0,19.0
+cpsc_2018,2,1080,pulse_0,without evidence term,"recordings, any label but sinus rhythm",,,,4.0,19.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,AF,158.0,55.0,809.0,1.0,0.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,IAVB,30.0,2.0,979.0,0.0,2.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,RBBB,161.0,126.0,858.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,IRBBB,258.0,109.0,595.0,2.0,1.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,LBBB,20.0,12.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,LAnFB,43.0,5.0,940.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,LQRSV,13.0,0.0,1007.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,NSIVCB,39.0,11.0,892.0,1.0,0.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,NSR,750.0,602.0,219.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,PAC,133.0,35.0,719.0,1.0,1.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,PVC,130.0,87.0,856.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,STach,59.0,30.0,981.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,SA,68.0,9.0,909.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,TAb,27.0,2.0,982.0,0.0,2.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,TInv,34.0,4.0,896.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,STD,122.0,25.0,696.0,1.0,1.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,"recordings, any label",,,,6.0,20.0
+cpsc_2018,2,1080,pulse_0,one view per electrode,"recordings, any label but sinus rhythm",,,,6.0,20.0
+cpsc_2018,2,1080,pulse_0,output margin,AF,158.0,82.0,712.0,1.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,IAVB,30.0,2.0,711.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,RBBB,161.0,127.0,826.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,IRBBB,258.0,92.0,499.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,LBBB,20.0,15.0,1031.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,LAnFB,43.0,13.0,918.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,LQRSV,13.0,0.0,834.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,NSIVCB,39.0,4.0,729.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,NSR,750.0,615.0,126.0,1.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,PAC,133.0,16.0,382.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,PVC,130.0,75.0,794.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,SB,11.0,0.0,955.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,STach,59.0,25.0,917.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,SA,68.0,2.0,507.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,output margin,TAb,27.0,0.0,775.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,output margin,TInv,34.0,2.0,770.0,2.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,STD,122.0,5.0,512.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,output margin,"recordings, any label",,,,4.0,2.0
+cpsc_2018,2,1080,pulse_0,output margin,"recordings, any label but sinus rhythm",,,,3.0,2.0
+cpsc_2018,2,1080,pulse_0,repaired margin,AF,158.0,123.0,841.0,3.0,0.0
+cpsc_2018,2,1080,pulse_0,repaired margin,IAVB,30.0,8.0,996.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,repaired margin,RBBB,161.0,121.0,781.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,repaired margin,IRBBB,258.0,110.0,536.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,repaired margin,LBBB,20.0,19.0,1056.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,repaired margin,LAnFB,43.0,17.0,953.0,0.0,2.0
+cpsc_2018,2,1080,pulse_0,repaired margin,LQRSV,13.0,1.0,1009.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,repaired margin,NSIVCB,39.0,14.0,908.0,1.0,0.0
+cpsc_2018,2,1080,pulse_0,repaired margin,NSR,750.0,671.0,240.0,2.0,0.0
+cpsc_2018,2,1080,pulse_0,repaired margin,PAC,133.0,45.0,781.0,0.0,7.0
+cpsc_2018,2,1080,pulse_0,repaired margin,PVC,130.0,97.0,888.0,2.0,2.0
+cpsc_2018,2,1080,pulse_0,repaired margin,SB,11.0,4.0,1051.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,repaired margin,STach,59.0,46.0,995.0,1.0,2.0
+cpsc_2018,2,1080,pulse_0,repaired margin,SA,68.0,6.0,785.0,0.0,2.0
+cpsc_2018,2,1080,pulse_0,repaired margin,TAb,27.0,5.0,993.0,1.0,0.0
+cpsc_2018,2,1080,pulse_0,repaired margin,TInv,34.0,7.0,947.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,repaired margin,STD,122.0,37.0,764.0,1.0,3.0
+cpsc_2018,2,1080,pulse_0,repaired margin,"recordings, any label",,,,11.0,15.0
+cpsc_2018,2,1080,pulse_0,repaired margin,"recordings, any label but sinus rhythm",,,,9.0,15.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",AF,158.0,117.0,768.0,5.0,0.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",IAVB,30.0,7.0,848.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",RBBB,161.0,149.0,857.0,1.0,0.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",IRBBB,258.0,156.0,609.0,5.0,0.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",LBBB,20.0,19.0,1042.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",LAnFB,43.0,21.0,971.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",LQRSV,13.0,0.0,924.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",NSIVCB,39.0,11.0,856.0,1.0,0.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",NSR,750.0,698.0,162.0,12.0,0.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",PAC,133.0,24.0,584.0,1.0,2.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",PVC,130.0,86.0,861.0,1.0,1.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",SB,11.0,3.0,1000.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",STach,59.0,32.0,957.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",SA,68.0,8.0,713.0,1.0,2.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",TAb,27.0,4.0,873.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",TInv,34.0,8.0,858.0,4.0,0.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind",STD,122.0,34.0,639.0,6.0,1.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind","recordings, any label",,,,37.0,9.0
+cpsc_2018,2,1080,pulse_0,"output margin, each kind","recordings, any label but sinus rhythm",,,,25.0,9.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",AF,158.0,133.0,871.0,5.0,0.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",IAVB,30.0,13.0,1028.0,0.0,2.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",RBBB,161.0,144.0,862.0,0.0,2.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",IRBBB,258.0,143.0,697.0,1.0,5.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",LBBB,20.0,20.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",LAnFB,43.0,22.0,1004.0,0.0,4.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",LQRSV,13.0,2.0,1042.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",NSIVCB,39.0,18.0,980.0,2.0,1.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",NSR,750.0,698.0,268.0,3.0,2.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",PAC,133.0,61.0,879.0,0.0,12.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",PVC,130.0,101.0,930.0,2.0,4.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",SB,11.0,4.0,1064.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",STach,59.0,46.0,1005.0,1.0,5.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",SA,68.0,17.0,938.0,0.0,5.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",TAb,27.0,6.0,1025.0,1.0,2.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",TInv,34.0,10.0,1002.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind",STD,122.0,54.0,862.0,2.0,7.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind","recordings, any label",,,,17.0,43.0
+cpsc_2018,2,1080,pulse_0,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,14.0,41.0
+cpsc_2018,2,1080,pulse_0,no protection,AF,158.0,138.0,910.0,12.0,20.0
+cpsc_2018,2,1080,pulse_0,no protection,IAVB,30.0,17.0,1046.0,4.0,13.0
+cpsc_2018,2,1080,pulse_0,no protection,RBBB,161.0,157.0,911.0,8.0,4.0
+cpsc_2018,2,1080,pulse_0,no protection,IRBBB,258.0,239.0,800.0,22.0,19.0
+cpsc_2018,2,1080,pulse_0,no protection,LBBB,20.0,19.0,1060.0,0.0,1.0
+cpsc_2018,2,1080,pulse_0,no protection,LAnFB,43.0,33.0,1030.0,7.0,10.0
+cpsc_2018,2,1080,pulse_0,no protection,LQRSV,13.0,10.0,1062.0,5.0,3.0
+cpsc_2018,2,1080,pulse_0,no protection,NSIVCB,39.0,32.0,1008.0,33.0,7.0
+cpsc_2018,2,1080,pulse_0,no protection,NSR,750.0,729.0,309.0,21.0,21.0
+cpsc_2018,2,1080,pulse_0,no protection,PAC,133.0,102.0,885.0,62.0,31.0
+cpsc_2018,2,1080,pulse_0,no protection,PVC,130.0,118.0,927.0,23.0,12.0
+cpsc_2018,2,1080,pulse_0,no protection,SB,11.0,11.0,1065.0,4.0,0.0
+cpsc_2018,2,1080,pulse_0,no protection,STach,59.0,50.0,1013.0,8.0,9.0
+cpsc_2018,2,1080,pulse_0,no protection,SA,68.0,44.0,993.0,19.0,24.0
+cpsc_2018,2,1080,pulse_0,no protection,TAb,27.0,16.0,1035.0,18.0,11.0
+cpsc_2018,2,1080,pulse_0,no protection,TInv,34.0,29.0,990.0,56.0,5.0
+cpsc_2018,2,1080,pulse_0,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,pulse_0,no protection,STD,122.0,102.0,868.0,90.0,20.0
+cpsc_2018,2,1080,pulse_0,no protection,"recordings, any label",,,,298.0,181.0
+cpsc_2018,2,1080,pulse_0,no protection,"recordings, any label but sinus rhythm",,,,285.0,164.0
+cpsc_2018,2,1080,gaps,certificate,AF,158.0,104.0,790.0,3.0,0.0
+cpsc_2018,2,1080,gaps,certificate,IAVB,30.0,5.0,980.0,0.0,0.0
+cpsc_2018,2,1080,gaps,certificate,RBBB,161.0,124.0,842.0,1.0,0.0
+cpsc_2018,2,1080,gaps,certificate,IRBBB,258.0,103.0,454.0,1.0,1.0
+cpsc_2018,2,1080,gaps,certificate,LBBB,20.0,17.0,1059.0,1.0,0.0
+cpsc_2018,2,1080,gaps,certificate,LAnFB,43.0,3.0,896.0,0.0,0.0
+cpsc_2018,2,1080,gaps,certificate,LQRSV,13.0,0.0,970.0,0.0,0.0
+cpsc_2018,2,1080,gaps,certificate,NSIVCB,39.0,14.0,946.0,0.0,0.0
+cpsc_2018,2,1080,gaps,certificate,NSR,750.0,679.0,246.0,2.0,0.0
+cpsc_2018,2,1080,gaps,certificate,PAC,133.0,39.0,811.0,1.0,6.0
+cpsc_2018,2,1080,gaps,certificate,PVC,130.0,90.0,880.0,1.0,2.0
+cpsc_2018,2,1080,gaps,certificate,SB,11.0,0.0,1069.0,0.0,6.0
+cpsc_2018,2,1080,gaps,certificate,STach,59.0,42.0,984.0,0.0,2.0
+cpsc_2018,2,1080,gaps,certificate,SA,68.0,9.0,861.0,0.0,2.0
+cpsc_2018,2,1080,gaps,certificate,TAb,27.0,1.0,968.0,0.0,0.0
+cpsc_2018,2,1080,gaps,certificate,TInv,34.0,0.0,940.0,0.0,1.0
+cpsc_2018,2,1080,gaps,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,gaps,certificate,STD,122.0,12.0,734.0,0.0,0.0
+cpsc_2018,2,1080,gaps,certificate,"recordings, any label",,,,10.0,18.0
+cpsc_2018,2,1080,gaps,certificate,"recordings, any label but sinus rhythm",,,,8.0,18.0
+cpsc_2018,2,1080,gaps,without evidence term,AF,158.0,104.0,783.0,3.0,0.0
+cpsc_2018,2,1080,gaps,without evidence term,IAVB,30.0,6.0,985.0,0.0,0.0
+cpsc_2018,2,1080,gaps,without evidence term,RBBB,161.0,124.0,847.0,0.0,0.0
+cpsc_2018,2,1080,gaps,without evidence term,IRBBB,258.0,88.0,408.0,0.0,1.0
+cpsc_2018,2,1080,gaps,without evidence term,LBBB,20.0,17.0,1059.0,1.0,0.0
+cpsc_2018,2,1080,gaps,without evidence term,LAnFB,43.0,3.0,889.0,0.0,0.0
+cpsc_2018,2,1080,gaps,without evidence term,LQRSV,13.0,0.0,978.0,0.0,0.0
+cpsc_2018,2,1080,gaps,without evidence term,NSIVCB,39.0,14.0,953.0,0.0,0.0
+cpsc_2018,2,1080,gaps,without evidence term,NSR,750.0,678.0,242.0,2.0,0.0
+cpsc_2018,2,1080,gaps,without evidence term,PAC,133.0,39.0,820.0,1.0,3.0
+cpsc_2018,2,1080,gaps,without evidence term,PVC,130.0,89.0,882.0,0.0,1.0
+cpsc_2018,2,1080,gaps,without evidence term,SB,11.0,0.0,1069.0,0.0,8.0
+cpsc_2018,2,1080,gaps,without evidence term,STach,59.0,41.0,987.0,0.0,2.0
+cpsc_2018,2,1080,gaps,without evidence term,SA,68.0,12.0,852.0,0.0,2.0
+cpsc_2018,2,1080,gaps,without evidence term,TAb,27.0,1.0,984.0,0.0,0.0
+cpsc_2018,2,1080,gaps,without evidence term,TInv,34.0,0.0,947.0,0.0,0.0
+cpsc_2018,2,1080,gaps,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,gaps,without evidence term,STD,122.0,10.0,747.0,0.0,0.0
+cpsc_2018,2,1080,gaps,without evidence term,"recordings, any label",,,,7.0,16.0
+cpsc_2018,2,1080,gaps,without evidence term,"recordings, any label but sinus rhythm",,,,5.0,16.0
+cpsc_2018,2,1080,gaps,one view per electrode,AF,158.0,118.0,826.0,4.0,0.0
+cpsc_2018,2,1080,gaps,one view per electrode,IAVB,30.0,6.0,1004.0,0.0,1.0
+cpsc_2018,2,1080,gaps,one view per electrode,RBBB,161.0,129.0,871.0,0.0,0.0
+cpsc_2018,2,1080,gaps,one view per electrode,IRBBB,258.0,125.0,580.0,1.0,0.0
+cpsc_2018,2,1080,gaps,one view per electrode,LBBB,20.0,16.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,gaps,one view per electrode,LAnFB,43.0,4.0,958.0,0.0,0.0
+cpsc_2018,2,1080,gaps,one view per electrode,LQRSV,13.0,0.0,1018.0,0.0,0.0
+cpsc_2018,2,1080,gaps,one view per electrode,NSIVCB,39.0,10.0,981.0,0.0,0.0
+cpsc_2018,2,1080,gaps,one view per electrode,NSR,750.0,683.0,255.0,1.0,0.0
+cpsc_2018,2,1080,gaps,one view per electrode,PAC,133.0,41.0,846.0,1.0,2.0
+cpsc_2018,2,1080,gaps,one view per electrode,PVC,130.0,91.0,905.0,0.0,0.0
+cpsc_2018,2,1080,gaps,one view per electrode,SB,11.0,0.0,1069.0,0.0,11.0
+cpsc_2018,2,1080,gaps,one view per electrode,STach,59.0,40.0,993.0,0.0,1.0
+cpsc_2018,2,1080,gaps,one view per electrode,SA,68.0,17.0,922.0,0.0,1.0
+cpsc_2018,2,1080,gaps,one view per electrode,TAb,27.0,4.0,1003.0,0.0,1.0
+cpsc_2018,2,1080,gaps,one view per electrode,TInv,34.0,4.0,986.0,0.0,0.0
+cpsc_2018,2,1080,gaps,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,gaps,one view per electrode,STD,122.0,23.0,822.0,0.0,2.0
+cpsc_2018,2,1080,gaps,one view per electrode,"recordings, any label",,,,7.0,19.0
+cpsc_2018,2,1080,gaps,one view per electrode,"recordings, any label but sinus rhythm",,,,6.0,19.0
+cpsc_2018,2,1080,gaps,output margin,AF,158.0,110.0,790.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,IAVB,30.0,1.0,814.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,RBBB,161.0,116.0,849.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,IRBBB,258.0,101.0,467.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,LBBB,20.0,16.0,1043.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,LAnFB,43.0,11.0,936.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,LQRSV,13.0,0.0,809.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,NSIVCB,39.0,4.0,844.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,NSR,750.0,624.0,165.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,PAC,133.0,14.0,541.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,PVC,130.0,80.0,825.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,SB,11.0,0.0,983.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,STach,59.0,27.0,968.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,SA,68.0,1.0,522.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,TAb,27.0,0.0,816.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,TInv,34.0,0.0,924.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,STD,122.0,2.0,647.0,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,"recordings, any label",,,,0.0,0.0
+cpsc_2018,2,1080,gaps,output margin,"recordings, any label but sinus rhythm",,,,0.0,0.0
+cpsc_2018,2,1080,gaps,repaired margin,AF,158.0,121.0,855.0,1.0,0.0
+cpsc_2018,2,1080,gaps,repaired margin,IAVB,30.0,9.0,999.0,1.0,0.0
+cpsc_2018,2,1080,gaps,repaired margin,RBBB,161.0,113.0,790.0,1.0,0.0
+cpsc_2018,2,1080,gaps,repaired margin,IRBBB,258.0,120.0,508.0,0.0,1.0
+cpsc_2018,2,1080,gaps,repaired margin,LBBB,20.0,19.0,1057.0,0.0,0.0
+cpsc_2018,2,1080,gaps,repaired margin,LAnFB,43.0,15.0,945.0,0.0,1.0
+cpsc_2018,2,1080,gaps,repaired margin,LQRSV,13.0,0.0,1024.0,0.0,0.0
+cpsc_2018,2,1080,gaps,repaired margin,NSIVCB,39.0,15.0,932.0,0.0,0.0
+cpsc_2018,2,1080,gaps,repaired margin,NSR,750.0,684.0,232.0,1.0,0.0
+cpsc_2018,2,1080,gaps,repaired margin,PAC,133.0,47.0,790.0,0.0,6.0
+cpsc_2018,2,1080,gaps,repaired margin,PVC,130.0,100.0,894.0,1.0,1.0
+cpsc_2018,2,1080,gaps,repaired margin,SB,11.0,2.0,1052.0,0.0,0.0
+cpsc_2018,2,1080,gaps,repaired margin,STach,59.0,46.0,998.0,0.0,2.0
+cpsc_2018,2,1080,gaps,repaired margin,SA,68.0,8.0,784.0,0.0,2.0
+cpsc_2018,2,1080,gaps,repaired margin,TAb,27.0,5.0,995.0,0.0,0.0
+cpsc_2018,2,1080,gaps,repaired margin,TInv,34.0,6.0,951.0,0.0,0.0
+cpsc_2018,2,1080,gaps,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,gaps,repaired margin,STD,122.0,37.0,791.0,1.0,2.0
+cpsc_2018,2,1080,gaps,repaired margin,"recordings, any label",,,,6.0,10.0
+cpsc_2018,2,1080,gaps,repaired margin,"recordings, any label but sinus rhythm",,,,5.0,10.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",AF,158.0,144.0,826.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",IAVB,30.0,9.0,905.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",RBBB,161.0,142.0,872.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",IRBBB,258.0,172.0,571.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",LBBB,20.0,19.0,1052.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",LAnFB,43.0,17.0,981.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",LQRSV,13.0,0.0,908.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",NSIVCB,39.0,10.0,932.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",NSR,750.0,706.0,193.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",PAC,133.0,33.0,745.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",PVC,130.0,93.0,894.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",SB,11.0,3.0,1018.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",STach,59.0,35.0,982.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",SA,68.0,11.0,741.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",TAb,27.0,4.0,901.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",TInv,34.0,5.0,974.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"output margin, each kind",STD,122.0,13.0,757.0,0.0,1.0
+cpsc_2018,2,1080,gaps,"output margin, each kind","recordings, any label",,,,0.0,1.0
+cpsc_2018,2,1080,gaps,"output margin, each kind","recordings, any label but sinus rhythm",,,,0.0,1.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",AF,158.0,143.0,881.0,2.0,0.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",IAVB,30.0,14.0,1030.0,1.0,0.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",RBBB,161.0,131.0,866.0,1.0,0.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",IRBBB,258.0,158.0,670.0,2.0,2.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",LBBB,20.0,19.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",LAnFB,43.0,22.0,999.0,0.0,1.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",LQRSV,13.0,2.0,1051.0,0.0,1.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",NSIVCB,39.0,18.0,999.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",NSR,750.0,711.0,262.0,2.0,1.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",PAC,133.0,56.0,883.0,0.0,15.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",PVC,130.0,101.0,933.0,1.0,3.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",SB,11.0,6.0,1066.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",STach,59.0,48.0,1007.0,0.0,2.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",SA,68.0,13.0,947.0,0.0,2.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",TAb,27.0,9.0,1027.0,1.0,0.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",TInv,34.0,10.0,1011.0,1.0,1.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind",STD,122.0,53.0,867.0,2.0,8.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind","recordings, any label",,,,12.0,28.0
+cpsc_2018,2,1080,gaps,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,10.0,27.0
+cpsc_2018,2,1080,gaps,no protection,AF,158.0,156.0,920.0,2.0,2.0
+cpsc_2018,2,1080,gaps,no protection,IAVB,30.0,28.0,1048.0,2.0,2.0
+cpsc_2018,2,1080,gaps,no protection,RBBB,161.0,155.0,918.0,1.0,6.0
+cpsc_2018,2,1080,gaps,no protection,IRBBB,258.0,247.0,810.0,12.0,11.0
+cpsc_2018,2,1080,gaps,no protection,LBBB,20.0,19.0,1060.0,0.0,1.0
+cpsc_2018,2,1080,gaps,no protection,LAnFB,43.0,42.0,1035.0,2.0,1.0
+cpsc_2018,2,1080,gaps,no protection,LQRSV,13.0,11.0,1064.0,3.0,2.0
+cpsc_2018,2,1080,gaps,no protection,NSIVCB,39.0,29.0,1037.0,4.0,10.0
+cpsc_2018,2,1080,gaps,no protection,NSR,750.0,739.0,324.0,6.0,11.0
+cpsc_2018,2,1080,gaps,no protection,PAC,133.0,127.0,935.0,12.0,6.0
+cpsc_2018,2,1080,gaps,no protection,PVC,130.0,128.0,947.0,3.0,2.0
+cpsc_2018,2,1080,gaps,no protection,SB,11.0,11.0,1069.0,0.0,0.0
+cpsc_2018,2,1080,gaps,no protection,STach,59.0,55.0,1020.0,1.0,4.0
+cpsc_2018,2,1080,gaps,no protection,SA,68.0,61.0,1002.0,10.0,7.0
+cpsc_2018,2,1080,gaps,no protection,TAb,27.0,25.0,1046.0,7.0,2.0
+cpsc_2018,2,1080,gaps,no protection,TInv,34.0,33.0,1041.0,5.0,1.0
+cpsc_2018,2,1080,gaps,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,gaps,no protection,STD,122.0,114.0,946.0,12.0,8.0
+cpsc_2018,2,1080,gaps,no protection,"recordings, any label",,,,79.0,72.0
+cpsc_2018,2,1080,gaps,no protection,"recordings, any label but sinus rhythm",,,,74.0,62.0
+cpsc_2018,2,1080,touch,certificate,AF,158.0,99.0,794.0,5.0,0.0
+cpsc_2018,2,1080,touch,certificate,IAVB,30.0,6.0,978.0,0.0,1.0
+cpsc_2018,2,1080,touch,certificate,RBBB,161.0,128.0,838.0,1.0,0.0
+cpsc_2018,2,1080,touch,certificate,IRBBB,258.0,100.0,431.0,0.0,1.0
+cpsc_2018,2,1080,touch,certificate,LBBB,20.0,17.0,1059.0,1.0,0.0
+cpsc_2018,2,1080,touch,certificate,LAnFB,43.0,5.0,877.0,0.0,0.0
+cpsc_2018,2,1080,touch,certificate,LQRSV,13.0,0.0,976.0,0.0,1.0
+cpsc_2018,2,1080,touch,certificate,NSIVCB,39.0,12.0,929.0,0.0,0.0
+cpsc_2018,2,1080,touch,certificate,NSR,750.0,677.0,243.0,2.0,0.0
+cpsc_2018,2,1080,touch,certificate,PAC,133.0,40.0,798.0,0.0,5.0
+cpsc_2018,2,1080,touch,certificate,PVC,130.0,90.0,877.0,0.0,1.0
+cpsc_2018,2,1080,touch,certificate,SB,11.0,0.0,1069.0,0.0,6.0
+cpsc_2018,2,1080,touch,certificate,STach,59.0,41.0,985.0,0.0,2.0
+cpsc_2018,2,1080,touch,certificate,SA,68.0,12.0,857.0,0.0,2.0
+cpsc_2018,2,1080,touch,certificate,TAb,27.0,1.0,980.0,0.0,0.0
+cpsc_2018,2,1080,touch,certificate,TInv,34.0,0.0,929.0,0.0,1.0
+cpsc_2018,2,1080,touch,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,touch,certificate,STD,122.0,12.0,708.0,0.0,0.0
+cpsc_2018,2,1080,touch,certificate,"recordings, any label",,,,9.0,18.0
+cpsc_2018,2,1080,touch,certificate,"recordings, any label but sinus rhythm",,,,7.0,18.0
+cpsc_2018,2,1080,touch,without evidence term,AF,158.0,105.0,784.0,5.0,0.0
+cpsc_2018,2,1080,touch,without evidence term,IAVB,30.0,7.0,986.0,0.0,0.0
+cpsc_2018,2,1080,touch,without evidence term,RBBB,161.0,126.0,839.0,0.0,0.0
+cpsc_2018,2,1080,touch,without evidence term,IRBBB,258.0,91.0,428.0,0.0,1.0
+cpsc_2018,2,1080,touch,without evidence term,LBBB,20.0,17.0,1059.0,1.0,0.0
+cpsc_2018,2,1080,touch,without evidence term,LAnFB,43.0,5.0,868.0,0.0,0.0
+cpsc_2018,2,1080,touch,without evidence term,LQRSV,13.0,0.0,982.0,0.0,0.0
+cpsc_2018,2,1080,touch,without evidence term,NSIVCB,39.0,11.0,935.0,0.0,0.0
+cpsc_2018,2,1080,touch,without evidence term,NSR,750.0,684.0,238.0,3.0,0.0
+cpsc_2018,2,1080,touch,without evidence term,PAC,133.0,41.0,813.0,0.0,3.0
+cpsc_2018,2,1080,touch,without evidence term,PVC,130.0,90.0,876.0,0.0,1.0
+cpsc_2018,2,1080,touch,without evidence term,SB,11.0,0.0,1069.0,0.0,8.0
+cpsc_2018,2,1080,touch,without evidence term,STach,59.0,41.0,988.0,0.0,1.0
+cpsc_2018,2,1080,touch,without evidence term,SA,68.0,16.0,847.0,0.0,1.0
+cpsc_2018,2,1080,touch,without evidence term,TAb,27.0,2.0,987.0,0.0,0.0
+cpsc_2018,2,1080,touch,without evidence term,TInv,34.0,0.0,939.0,0.0,0.0
+cpsc_2018,2,1080,touch,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,touch,without evidence term,STD,122.0,12.0,727.0,0.0,0.0
+cpsc_2018,2,1080,touch,without evidence term,"recordings, any label",,,,9.0,15.0
+cpsc_2018,2,1080,touch,without evidence term,"recordings, any label but sinus rhythm",,,,6.0,15.0
+cpsc_2018,2,1080,touch,one view per electrode,AF,158.0,110.0,837.0,3.0,0.0
+cpsc_2018,2,1080,touch,one view per electrode,IAVB,30.0,6.0,1003.0,0.0,1.0
+cpsc_2018,2,1080,touch,one view per electrode,RBBB,161.0,128.0,863.0,1.0,0.0
+cpsc_2018,2,1080,touch,one view per electrode,IRBBB,258.0,118.0,584.0,0.0,1.0
+cpsc_2018,2,1080,touch,one view per electrode,LBBB,20.0,16.0,1059.0,0.0,0.0
+cpsc_2018,2,1080,touch,one view per electrode,LAnFB,43.0,7.0,939.0,0.0,0.0
+cpsc_2018,2,1080,touch,one view per electrode,LQRSV,13.0,0.0,1015.0,0.0,0.0
+cpsc_2018,2,1080,touch,one view per electrode,NSIVCB,39.0,13.0,958.0,0.0,0.0
+cpsc_2018,2,1080,touch,one view per electrode,NSR,750.0,678.0,256.0,1.0,0.0
+cpsc_2018,2,1080,touch,one view per electrode,PAC,133.0,40.0,835.0,0.0,0.0
+cpsc_2018,2,1080,touch,one view per electrode,PVC,130.0,89.0,893.0,0.0,0.0
+cpsc_2018,2,1080,touch,one view per electrode,SB,11.0,0.0,1069.0,0.0,10.0
+cpsc_2018,2,1080,touch,one view per electrode,STach,59.0,41.0,989.0,0.0,0.0
+cpsc_2018,2,1080,touch,one view per electrode,SA,68.0,24.0,917.0,0.0,0.0
+cpsc_2018,2,1080,touch,one view per electrode,TAb,27.0,2.0,1007.0,0.0,1.0
+cpsc_2018,2,1080,touch,one view per electrode,TInv,34.0,4.0,982.0,0.0,1.0
+cpsc_2018,2,1080,touch,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,touch,one view per electrode,STD,122.0,22.0,789.0,0.0,0.0
+cpsc_2018,2,1080,touch,one view per electrode,"recordings, any label",,,,5.0,13.0
+cpsc_2018,2,1080,touch,one view per electrode,"recordings, any label but sinus rhythm",,,,4.0,13.0
+cpsc_2018,2,1080,touch,output margin,AF,158.0,108.0,786.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,IAVB,30.0,2.0,821.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,RBBB,161.0,121.0,841.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,IRBBB,258.0,104.0,493.0,1.0,0.0
+cpsc_2018,2,1080,touch,output margin,LBBB,20.0,17.0,1040.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,LAnFB,43.0,15.0,927.0,3.0,1.0
+cpsc_2018,2,1080,touch,output margin,LQRSV,13.0,0.0,847.0,0.0,1.0
+cpsc_2018,2,1080,touch,output margin,NSIVCB,39.0,5.0,841.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,NSR,750.0,622.0,165.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,PAC,133.0,19.0,540.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,PVC,130.0,80.0,830.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,SB,11.0,0.0,989.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,STach,59.0,27.0,961.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,SA,68.0,2.0,523.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,TAb,27.0,0.0,810.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,TInv,34.0,0.0,909.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,STD,122.0,4.0,638.0,0.0,0.0
+cpsc_2018,2,1080,touch,output margin,"recordings, any label",,,,4.0,2.0
+cpsc_2018,2,1080,touch,output margin,"recordings, any label but sinus rhythm",,,,4.0,2.0
+cpsc_2018,2,1080,touch,repaired margin,AF,158.0,123.0,859.0,2.0,0.0
+cpsc_2018,2,1080,touch,repaired margin,IAVB,30.0,9.0,1000.0,0.0,0.0
+cpsc_2018,2,1080,touch,repaired margin,RBBB,161.0,119.0,771.0,1.0,1.0
+cpsc_2018,2,1080,touch,repaired margin,IRBBB,258.0,119.0,512.0,1.0,0.0
+cpsc_2018,2,1080,touch,repaired margin,LBBB,20.0,18.0,1056.0,0.0,0.0
+cpsc_2018,2,1080,touch,repaired margin,LAnFB,43.0,19.0,937.0,2.0,1.0
+cpsc_2018,2,1080,touch,repaired margin,LQRSV,13.0,0.0,1021.0,1.0,3.0
+cpsc_2018,2,1080,touch,repaired margin,NSIVCB,39.0,15.0,921.0,0.0,0.0
+cpsc_2018,2,1080,touch,repaired margin,NSR,750.0,681.0,233.0,1.0,0.0
+cpsc_2018,2,1080,touch,repaired margin,PAC,133.0,57.0,774.0,0.0,8.0
+cpsc_2018,2,1080,touch,repaired margin,PVC,130.0,96.0,885.0,1.0,2.0
+cpsc_2018,2,1080,touch,repaired margin,SB,11.0,3.0,1051.0,0.0,0.0
+cpsc_2018,2,1080,touch,repaired margin,STach,59.0,45.0,997.0,0.0,2.0
+cpsc_2018,2,1080,touch,repaired margin,SA,68.0,6.0,777.0,0.0,2.0
+cpsc_2018,2,1080,touch,repaired margin,TAb,27.0,8.0,999.0,0.0,1.0
+cpsc_2018,2,1080,touch,repaired margin,TInv,34.0,8.0,950.0,0.0,0.0
+cpsc_2018,2,1080,touch,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,touch,repaired margin,STD,122.0,37.0,768.0,4.0,1.0
+cpsc_2018,2,1080,touch,repaired margin,"recordings, any label",,,,13.0,16.0
+cpsc_2018,2,1080,touch,repaired margin,"recordings, any label but sinus rhythm",,,,12.0,16.0
+cpsc_2018,2,1080,touch,"output margin, each kind",AF,158.0,141.0,829.0,1.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",IAVB,30.0,10.0,905.0,0.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",RBBB,161.0,147.0,861.0,0.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",IRBBB,258.0,166.0,597.0,5.0,1.0
+cpsc_2018,2,1080,touch,"output margin, each kind",LBBB,20.0,19.0,1052.0,1.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",LAnFB,43.0,19.0,972.0,3.0,2.0
+cpsc_2018,2,1080,touch,"output margin, each kind",LQRSV,13.0,0.0,941.0,0.0,1.0
+cpsc_2018,2,1080,touch,"output margin, each kind",NSIVCB,39.0,11.0,924.0,0.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",NSR,750.0,702.0,192.0,0.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",PAC,133.0,37.0,745.0,0.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",PVC,130.0,90.0,888.0,0.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",SB,11.0,4.0,1021.0,0.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",STach,59.0,36.0,980.0,0.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",SA,68.0,13.0,730.0,0.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",TAb,27.0,1.0,903.0,0.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",TInv,34.0,5.0,963.0,1.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind",STD,122.0,16.0,741.0,1.0,0.0
+cpsc_2018,2,1080,touch,"output margin, each kind","recordings, any label",,,,11.0,4.0
+cpsc_2018,2,1080,touch,"output margin, each kind","recordings, any label but sinus rhythm",,,,11.0,4.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",AF,158.0,140.0,886.0,4.0,0.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",IAVB,30.0,14.0,1030.0,0.0,1.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",RBBB,161.0,144.0,856.0,1.0,1.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",IRBBB,258.0,153.0,686.0,4.0,3.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",LBBB,20.0,20.0,1057.0,0.0,0.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",LAnFB,43.0,21.0,994.0,3.0,3.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",LQRSV,13.0,0.0,1047.0,1.0,3.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",NSIVCB,39.0,18.0,983.0,1.0,0.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",NSR,750.0,707.0,264.0,1.0,3.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",PAC,133.0,69.0,884.0,1.0,11.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",PVC,130.0,102.0,927.0,1.0,2.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",SB,11.0,7.0,1066.0,0.0,0.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",STach,59.0,48.0,1009.0,0.0,2.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",SA,68.0,20.0,936.0,0.0,3.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",TAb,27.0,12.0,1036.0,0.0,2.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",TInv,34.0,11.0,1005.0,1.0,1.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind",STD,122.0,54.0,856.0,8.0,4.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind","recordings, any label",,,,24.0,32.0
+cpsc_2018,2,1080,touch,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,23.0,29.0
+cpsc_2018,2,1080,touch,no protection,AF,158.0,152.0,920.0,2.0,6.0
+cpsc_2018,2,1080,touch,no protection,IAVB,30.0,24.0,1050.0,0.0,6.0
+cpsc_2018,2,1080,touch,no protection,RBBB,161.0,158.0,916.0,3.0,3.0
+cpsc_2018,2,1080,touch,no protection,IRBBB,258.0,245.0,796.0,26.0,13.0
+cpsc_2018,2,1080,touch,no protection,LBBB,20.0,20.0,1059.0,1.0,0.0
+cpsc_2018,2,1080,touch,no protection,LAnFB,43.0,36.0,1028.0,9.0,7.0
+cpsc_2018,2,1080,touch,no protection,LQRSV,13.0,9.0,1064.0,3.0,4.0
+cpsc_2018,2,1080,touch,no protection,NSIVCB,39.0,29.0,1033.0,8.0,10.0
+cpsc_2018,2,1080,touch,no protection,NSR,750.0,747.0,322.0,8.0,3.0
+cpsc_2018,2,1080,touch,no protection,PAC,133.0,124.0,939.0,8.0,9.0
+cpsc_2018,2,1080,touch,no protection,PVC,130.0,127.0,947.0,3.0,3.0
+cpsc_2018,2,1080,touch,no protection,SB,11.0,11.0,1068.0,1.0,0.0
+cpsc_2018,2,1080,touch,no protection,STach,59.0,57.0,1020.0,1.0,2.0
+cpsc_2018,2,1080,touch,no protection,SA,68.0,60.0,1001.0,11.0,8.0
+cpsc_2018,2,1080,touch,no protection,TAb,27.0,21.0,1049.0,4.0,6.0
+cpsc_2018,2,1080,touch,no protection,TInv,34.0,27.0,1041.0,5.0,7.0
+cpsc_2018,2,1080,touch,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+cpsc_2018,2,1080,touch,no protection,STD,122.0,112.0,934.0,24.0,10.0
+cpsc_2018,2,1080,touch,no protection,"recordings, any label",,,,102.0,91.0
+cpsc_2018,2,1080,touch,no protection,"recordings, any label but sinus rhythm",,,,95.0,89.0

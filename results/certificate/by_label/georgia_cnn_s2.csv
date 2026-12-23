@@ -1,0 +1,2419 @@
+data,seed,recordings,artefact,rule,label,positive,right_positive,right_negative,wrong_positive,wrong_negative
+georgia,2,1080,any waveform,certificate,AF,66.0,9.777777777777779,791.4444444444445,3.4444444444444446,0.2222222222222222
+georgia,2,1080,any waveform,certificate,IAVB,25.0,0.1111111111111111,935.1111111111111,0.3333333333333333,1.1111111111111112
+georgia,2,1080,any waveform,certificate,RBBB,53.0,25.88888888888889,990.0,2.0,6.666666666666667
+georgia,2,1080,any waveform,certificate,IRBBB,215.0,33.0,287.77777777777777,5.444444444444445,11.777777777777779
+georgia,2,1080,any waveform,certificate,LBBB,21.0,3.0,1048.3333333333333,0.2222222222222222,0.0
+georgia,2,1080,any waveform,certificate,LAnFB,84.0,5.222222222222222,418.44444444444446,4.555555555555555,9.222222222222221
+georgia,2,1080,any waveform,certificate,LQRSV,31.0,0.4444444444444444,818.8888888888889,2.4444444444444446,4.666666666666667
+georgia,2,1080,any waveform,certificate,NSIVCB,52.0,4.111111111111111,787.4444444444445,0.7777777777777778,1.6666666666666667
+georgia,2,1080,any waveform,certificate,NSR,787.0,660.4444444444445,175.33333333333334,7.222222222222222,2.3333333333333335
+georgia,2,1080,any waveform,certificate,PAC,81.0,8.666666666666666,583.6666666666666,4.0,2.6666666666666665
+georgia,2,1080,any waveform,certificate,PVC,50.0,20.22222222222222,903.6666666666666,1.5555555555555556,3.5555555555555554
+georgia,2,1080,any waveform,certificate,SB,30.0,13.88888888888889,957.6666666666666,4.333333333333333,0.4444444444444444
+georgia,2,1080,any waveform,certificate,STach,116.0,65.88888888888889,882.4444444444445,2.4444444444444446,0.6666666666666666
+georgia,2,1080,any waveform,certificate,SA,28.0,0.5555555555555556,886.1111111111111,2.888888888888889,4.111111111111111
+georgia,2,1080,any waveform,certificate,TAb,63.0,0.6666666666666666,687.2222222222222,0.8888888888888888,5.777777777777778
+georgia,2,1080,any waveform,certificate,TInv,111.0,7.111111111111111,694.4444444444445,2.0,11.333333333333334
+georgia,2,1080,any waveform,certificate,PR,2.0,0.0,1067.2222222222222,0.0,1.8888888888888888
+georgia,2,1080,any waveform,certificate,STD,131.0,3.5555555555555554,539.5555555555555,1.8888888888888888,6.333333333333333
+georgia,2,1080,em_-6,certificate,AF,66.0,32.0,949.0,2.0,1.0
+georgia,2,1080,em_-6,certificate,IAVB,25.0,2.0,1023.0,1.0,3.0
+georgia,2,1080,em_-6,certificate,RBBB,53.0,39.0,1013.0,0.0,3.0
+georgia,2,1080,em_-6,certificate,IRBBB,215.0,93.0,663.0,0.0,2.0
+georgia,2,1080,em_-6,certificate,LBBB,21.0,8.0,1054.0,0.0,0.0
+georgia,2,1080,em_-6,certificate,LAnFB,84.0,25.0,806.0,0.0,2.0
+georgia,2,1080,em_-6,certificate,LQRSV,31.0,3.0,993.0,0.0,3.0
+georgia,2,1080,em_-6,certificate,NSIVCB,52.0,20.0,957.0,0.0,0.0
+georgia,2,1080,em_-6,certificate,NSR,787.0,739.0,220.0,3.0,3.0
+georgia,2,1080,em_-6,certificate,PAC,81.0,29.0,826.0,1.0,1.0
+georgia,2,1080,em_-6,certificate,PVC,50.0,31.0,975.0,0.0,1.0
+georgia,2,1080,em_-6,certificate,SB,30.0,21.0,1014.0,1.0,0.0
+georgia,2,1080,em_-6,certificate,STach,116.0,89.0,923.0,1.0,0.0
+georgia,2,1080,em_-6,certificate,SA,28.0,11.0,1021.0,1.0,3.0
+georgia,2,1080,em_-6,certificate,TAb,63.0,8.0,940.0,0.0,5.0
+georgia,2,1080,em_-6,certificate,TInv,111.0,30.0,880.0,1.0,9.0
+georgia,2,1080,em_-6,certificate,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,em_-6,certificate,STD,131.0,24.0,818.0,0.0,4.0
+georgia,2,1080,em_-6,certificate,"recordings, any label",,,,11.0,38.0
+georgia,2,1080,em_-6,certificate,"recordings, any label but sinus rhythm",,,,8.0,35.0
+georgia,2,1080,em_-6,without evidence term,AF,66.0,12.0,914.0,1.0,1.0
+georgia,2,1080,em_-6,without evidence term,IAVB,25.0,0.0,1016.0,0.0,3.0
+georgia,2,1080,em_-6,without evidence term,RBBB,53.0,35.0,1010.0,0.0,3.0
+georgia,2,1080,em_-6,without evidence term,IRBBB,215.0,53.0,452.0,0.0,0.0
+georgia,2,1080,em_-6,without evidence term,LBBB,21.0,4.0,1052.0,0.0,0.0
+georgia,2,1080,em_-6,without evidence term,LAnFB,84.0,10.0,632.0,0.0,1.0
+georgia,2,1080,em_-6,without evidence term,LQRSV,31.0,2.0,961.0,0.0,5.0
+georgia,2,1080,em_-6,without evidence term,NSIVCB,52.0,9.0,905.0,0.0,0.0
+georgia,2,1080,em_-6,without evidence term,NSR,787.0,710.0,200.0,4.0,1.0
+georgia,2,1080,em_-6,without evidence term,PAC,81.0,18.0,700.0,1.0,0.0
+georgia,2,1080,em_-6,without evidence term,PVC,50.0,28.0,947.0,0.0,0.0
+georgia,2,1080,em_-6,without evidence term,SB,30.0,14.0,1014.0,1.0,0.0
+georgia,2,1080,em_-6,without evidence term,STach,116.0,77.0,909.0,1.0,0.0
+georgia,2,1080,em_-6,without evidence term,SA,28.0,3.0,1004.0,0.0,2.0
+georgia,2,1080,em_-6,without evidence term,TAb,63.0,0.0,920.0,0.0,4.0
+georgia,2,1080,em_-6,without evidence term,TInv,111.0,13.0,828.0,0.0,8.0
+georgia,2,1080,em_-6,without evidence term,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,em_-6,without evidence term,STD,131.0,7.0,703.0,0.0,1.0
+georgia,2,1080,em_-6,without evidence term,"recordings, any label",,,,8.0,29.0
+georgia,2,1080,em_-6,without evidence term,"recordings, any label but sinus rhythm",,,,4.0,28.0
+georgia,2,1080,em_-6,one view per electrode,AF,66.0,4.0,952.0,0.0,0.0
+georgia,2,1080,em_-6,one view per electrode,IAVB,25.0,0.0,1025.0,0.0,2.0
+georgia,2,1080,em_-6,one view per electrode,RBBB,53.0,25.0,990.0,0.0,2.0
+georgia,2,1080,em_-6,one view per electrode,IRBBB,215.0,69.0,515.0,0.0,0.0
+georgia,2,1080,em_-6,one view per electrode,LBBB,21.0,3.0,1058.0,0.0,0.0
+georgia,2,1080,em_-6,one view per electrode,LAnFB,84.0,14.0,780.0,0.0,1.0
+georgia,2,1080,em_-6,one view per electrode,LQRSV,31.0,2.0,965.0,0.0,3.0
+georgia,2,1080,em_-6,one view per electrode,NSIVCB,52.0,6.0,887.0,0.0,0.0
+georgia,2,1080,em_-6,one view per electrode,NSR,787.0,555.0,168.0,1.0,0.0
+georgia,2,1080,em_-6,one view per electrode,PAC,81.0,18.0,515.0,1.0,0.0
+georgia,2,1080,em_-6,one view per electrode,PVC,50.0,24.0,794.0,0.0,1.0
+georgia,2,1080,em_-6,one view per electrode,SB,30.0,1.0,1012.0,0.0,0.0
+georgia,2,1080,em_-6,one view per electrode,STach,116.0,47.0,924.0,1.0,0.0
+georgia,2,1080,em_-6,one view per electrode,SA,28.0,2.0,980.0,0.0,2.0
+georgia,2,1080,em_-6,one view per electrode,TAb,63.0,1.0,928.0,0.0,4.0
+georgia,2,1080,em_-6,one view per electrode,TInv,111.0,10.0,794.0,1.0,4.0
+georgia,2,1080,em_-6,one view per electrode,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,em_-6,one view per electrode,STD,131.0,8.0,656.0,0.0,0.0
+georgia,2,1080,em_-6,one view per electrode,"recordings, any label",,,,4.0,21.0
+georgia,2,1080,em_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,3.0,21.0
+georgia,2,1080,em_-6,output margin,AF,66.0,12.0,751.0,0.0,0.0
+georgia,2,1080,em_-6,output margin,IAVB,25.0,1.0,776.0,0.0,0.0
+georgia,2,1080,em_-6,output margin,RBBB,53.0,32.0,970.0,0.0,0.0
+georgia,2,1080,em_-6,output margin,IRBBB,215.0,51.0,348.0,0.0,0.0
+georgia,2,1080,em_-6,output margin,LBBB,21.0,7.0,1040.0,0.0,0.0
+georgia,2,1080,em_-6,output margin,LAnFB,84.0,37.0,834.0,0.0,1.0
+georgia,2,1080,em_-6,output margin,LQRSV,31.0,0.0,762.0,0.0,3.0
+georgia,2,1080,em_-6,output margin,NSIVCB,52.0,4.0,609.0,0.0,1.0
+georgia,2,1080,em_-6,output margin,NSR,787.0,592.0,69.0,3.0,0.0
+georgia,2,1080,em_-6,output margin,PAC,81.0,4.0,183.0,0.0,0.0
+georgia,2,1080,em_-6,output margin,PVC,50.0,15.0,775.0,0.0,0.0
+georgia,2,1080,em_-6,output margin,SB,30.0,4.0,917.0,0.0,0.0
+georgia,2,1080,em_-6,output margin,STach,116.0,71.0,873.0,0.0,0.0
+georgia,2,1080,em_-6,output margin,SA,28.0,1.0,643.0,0.0,1.0
+georgia,2,1080,em_-6,output margin,TAb,63.0,0.0,511.0,0.0,0.0
+georgia,2,1080,em_-6,output margin,TInv,111.0,6.0,564.0,0.0,1.0
+georgia,2,1080,em_-6,output margin,PR,2.0,0.0,1063.0,0.0,0.0
+georgia,2,1080,em_-6,output margin,STD,131.0,2.0,363.0,0.0,0.0
+georgia,2,1080,em_-6,output margin,"recordings, any label",,,,3.0,6.0
+georgia,2,1080,em_-6,output margin,"recordings, any label but sinus rhythm",,,,0.0,6.0
+georgia,2,1080,em_-6,repaired margin,AF,66.0,43.0,981.0,0.0,0.0
+georgia,2,1080,em_-6,repaired margin,IAVB,25.0,9.0,1023.0,0.0,2.0
+georgia,2,1080,em_-6,repaired margin,RBBB,53.0,41.0,1014.0,0.0,0.0
+georgia,2,1080,em_-6,repaired margin,IRBBB,215.0,78.0,645.0,0.0,3.0
+georgia,2,1080,em_-6,repaired margin,LBBB,21.0,11.0,1054.0,0.0,0.0
+georgia,2,1080,em_-6,repaired margin,LAnFB,84.0,37.0,888.0,2.0,3.0
+georgia,2,1080,em_-6,repaired margin,LQRSV,31.0,3.0,953.0,0.0,0.0
+georgia,2,1080,em_-6,repaired margin,NSIVCB,52.0,12.0,934.0,0.0,0.0
+georgia,2,1080,em_-6,repaired margin,NSR,787.0,728.0,227.0,1.0,1.0
+georgia,2,1080,em_-6,repaired margin,PAC,81.0,32.0,814.0,0.0,0.0
+georgia,2,1080,em_-6,repaired margin,PVC,50.0,28.0,998.0,0.0,1.0
+georgia,2,1080,em_-6,repaired margin,SB,30.0,16.0,1023.0,0.0,0.0
+georgia,2,1080,em_-6,repaired margin,STach,116.0,99.0,941.0,1.0,0.0
+georgia,2,1080,em_-6,repaired margin,SA,28.0,5.0,966.0,1.0,0.0
+georgia,2,1080,em_-6,repaired margin,TAb,63.0,14.0,909.0,0.0,1.0
+georgia,2,1080,em_-6,repaired margin,TInv,111.0,14.0,805.0,0.0,1.0
+georgia,2,1080,em_-6,repaired margin,PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,em_-6,repaired margin,STD,131.0,28.0,789.0,0.0,2.0
+georgia,2,1080,em_-6,repaired margin,"recordings, any label",,,,5.0,13.0
+georgia,2,1080,em_-6,repaired margin,"recordings, any label but sinus rhythm",,,,4.0,12.0
+georgia,2,1080,em_-6,"output margin, each kind",AF,66.0,24.0,859.0,1.0,2.0
+georgia,2,1080,em_-6,"output margin, each kind",IAVB,25.0,2.0,914.0,0.0,2.0
+georgia,2,1080,em_-6,"output margin, each kind",RBBB,53.0,41.0,989.0,0.0,0.0
+georgia,2,1080,em_-6,"output margin, each kind",IRBBB,215.0,82.0,519.0,1.0,1.0
+georgia,2,1080,em_-6,"output margin, each kind",LBBB,21.0,10.0,1051.0,0.0,0.0
+georgia,2,1080,em_-6,"output margin, each kind",LAnFB,84.0,47.0,886.0,0.0,2.0
+georgia,2,1080,em_-6,"output margin, each kind",LQRSV,31.0,0.0,892.0,0.0,5.0
+georgia,2,1080,em_-6,"output margin, each kind",NSIVCB,52.0,8.0,790.0,0.0,3.0
+georgia,2,1080,em_-6,"output margin, each kind",NSR,787.0,680.0,110.0,11.0,1.0
+georgia,2,1080,em_-6,"output margin, each kind",PAC,81.0,9.0,454.0,2.0,2.0
+georgia,2,1080,em_-6,"output margin, each kind",PVC,50.0,19.0,907.0,0.0,2.0
+georgia,2,1080,em_-6,"output margin, each kind",SB,30.0,6.0,959.0,0.0,1.0
+georgia,2,1080,em_-6,"output margin, each kind",STach,116.0,84.0,899.0,1.0,0.0
+georgia,2,1080,em_-6,"output margin, each kind",SA,28.0,2.0,858.0,1.0,4.0
+georgia,2,1080,em_-6,"output margin, each kind",TAb,63.0,3.0,726.0,0.0,3.0
+georgia,2,1080,em_-6,"output margin, each kind",TInv,111.0,16.0,712.0,3.0,2.0
+georgia,2,1080,em_-6,"output margin, each kind",PR,2.0,0.0,1071.0,0.0,0.0
+georgia,2,1080,em_-6,"output margin, each kind",STD,131.0,11.0,537.0,0.0,1.0
+georgia,2,1080,em_-6,"output margin, each kind","recordings, any label",,,,20.0,27.0
+georgia,2,1080,em_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,9.0,26.0
+georgia,2,1080,em_-6,"repaired margin, each kind",AF,66.0,49.0,994.0,0.0,0.0
+georgia,2,1080,em_-6,"repaired margin, each kind",IAVB,25.0,11.0,1033.0,0.0,2.0
+georgia,2,1080,em_-6,"repaired margin, each kind",RBBB,53.0,43.0,1015.0,0.0,0.0
+georgia,2,1080,em_-6,"repaired margin, each kind",IRBBB,215.0,98.0,740.0,0.0,7.0
+georgia,2,1080,em_-6,"repaired margin, each kind",LBBB,21.0,13.0,1054.0,0.0,0.0
+georgia,2,1080,em_-6,"repaired margin, each kind",LAnFB,84.0,46.0,929.0,2.0,4.0
+georgia,2,1080,em_-6,"repaired margin, each kind",LQRSV,31.0,3.0,994.0,0.0,1.0
+georgia,2,1080,em_-6,"repaired margin, each kind",NSIVCB,52.0,15.0,977.0,0.0,1.0
+georgia,2,1080,em_-6,"repaired margin, each kind",NSR,787.0,748.0,249.0,1.0,1.0
+georgia,2,1080,em_-6,"repaired margin, each kind",PAC,81.0,39.0,892.0,0.0,0.0
+georgia,2,1080,em_-6,"repaired margin, each kind",PVC,50.0,29.0,1018.0,0.0,1.0
+georgia,2,1080,em_-6,"repaired margin, each kind",SB,30.0,17.0,1036.0,0.0,0.0
+georgia,2,1080,em_-6,"repaired margin, each kind",STach,116.0,104.0,945.0,1.0,1.0
+georgia,2,1080,em_-6,"repaired margin, each kind",SA,28.0,9.0,1010.0,1.0,1.0
+georgia,2,1080,em_-6,"repaired margin, each kind",TAb,63.0,19.0,963.0,0.0,1.0
+georgia,2,1080,em_-6,"repaired margin, each kind",TInv,111.0,22.0,877.0,0.0,3.0
+georgia,2,1080,em_-6,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,em_-6,"repaired margin, each kind",STD,131.0,36.0,861.0,0.0,4.0
+georgia,2,1080,em_-6,"repaired margin, each kind","recordings, any label",,,,5.0,25.0
+georgia,2,1080,em_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,4.0,24.0
+georgia,2,1080,em_-6,no protection,AF,66.0,47.0,1008.0,6.0,19.0
+georgia,2,1080,em_-6,no protection,IAVB,25.0,6.0,1055.0,0.0,19.0
+georgia,2,1080,em_-6,no protection,RBBB,53.0,49.0,1024.0,3.0,4.0
+georgia,2,1080,em_-6,no protection,IRBBB,215.0,196.0,803.0,62.0,19.0
+georgia,2,1080,em_-6,no protection,LBBB,21.0,16.0,1059.0,0.0,5.0
+georgia,2,1080,em_-6,no protection,LAnFB,84.0,74.0,992.0,4.0,10.0
+georgia,2,1080,em_-6,no protection,LQRSV,31.0,10.0,1045.0,4.0,21.0
+georgia,2,1080,em_-6,no protection,NSIVCB,52.0,24.0,1012.0,16.0,28.0
+georgia,2,1080,em_-6,no protection,NSR,787.0,757.0,256.0,37.0,30.0
+georgia,2,1080,em_-6,no protection,PAC,81.0,66.0,896.0,103.0,15.0
+georgia,2,1080,em_-6,no protection,PVC,50.0,39.0,1003.0,27.0,11.0
+georgia,2,1080,em_-6,no protection,SB,30.0,16.0,1044.0,6.0,14.0
+georgia,2,1080,em_-6,no protection,STach,116.0,101.0,958.0,6.0,15.0
+georgia,2,1080,em_-6,no protection,SA,28.0,10.0,1044.0,8.0,18.0
+georgia,2,1080,em_-6,no protection,TAb,63.0,35.0,995.0,22.0,28.0
+georgia,2,1080,em_-6,no protection,TInv,111.0,91.0,909.0,60.0,20.0
+georgia,2,1080,em_-6,no protection,PR,2.0,1.0,1078.0,0.0,1.0
+georgia,2,1080,em_-6,no protection,STD,131.0,100.0,850.0,99.0,31.0
+georgia,2,1080,em_-6,no protection,"recordings, any label",,,,363.0,241.0
+georgia,2,1080,em_-6,no protection,"recordings, any label but sinus rhythm",,,,334.0,220.0
+georgia,2,1080,ma_-6,certificate,AF,66.0,38.0,956.0,1.0,0.0
+georgia,2,1080,ma_-6,certificate,IAVB,25.0,6.0,1026.0,0.0,0.0
+georgia,2,1080,ma_-6,certificate,RBBB,53.0,38.0,1015.0,0.0,2.0
+georgia,2,1080,ma_-6,certificate,IRBBB,215.0,110.0,662.0,0.0,2.0
+georgia,2,1080,ma_-6,certificate,LBBB,21.0,10.0,1056.0,0.0,0.0
+georgia,2,1080,ma_-6,certificate,LAnFB,84.0,30.0,876.0,0.0,2.0
+georgia,2,1080,ma_-6,certificate,LQRSV,31.0,4.0,986.0,0.0,2.0
+georgia,2,1080,ma_-6,certificate,NSIVCB,52.0,21.0,970.0,1.0,0.0
+georgia,2,1080,ma_-6,certificate,NSR,787.0,755.0,231.0,4.0,0.0
+georgia,2,1080,ma_-6,certificate,PAC,81.0,34.0,829.0,1.0,0.0
+georgia,2,1080,ma_-6,certificate,PVC,50.0,32.0,1003.0,0.0,4.0
+georgia,2,1080,ma_-6,certificate,SB,30.0,22.0,1012.0,2.0,0.0
+georgia,2,1080,ma_-6,certificate,STach,116.0,91.0,926.0,1.0,0.0
+georgia,2,1080,ma_-6,certificate,SA,28.0,9.0,1019.0,2.0,1.0
+georgia,2,1080,ma_-6,certificate,TAb,63.0,14.0,926.0,0.0,2.0
+georgia,2,1080,ma_-6,certificate,TInv,111.0,31.0,886.0,1.0,4.0
+georgia,2,1080,ma_-6,certificate,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,ma_-6,certificate,STD,131.0,30.0,794.0,0.0,4.0
+georgia,2,1080,ma_-6,certificate,"recordings, any label",,,,13.0,23.0
+georgia,2,1080,ma_-6,certificate,"recordings, any label but sinus rhythm",,,,9.0,23.0
+georgia,2,1080,ma_-6,without evidence term,AF,66.0,13.0,908.0,1.0,0.0
+georgia,2,1080,ma_-6,without evidence term,IAVB,25.0,0.0,1020.0,0.0,0.0
+georgia,2,1080,ma_-6,without evidence term,RBBB,53.0,33.0,1012.0,0.0,2.0
+georgia,2,1080,ma_-6,without evidence term,IRBBB,215.0,84.0,443.0,0.0,0.0
+georgia,2,1080,ma_-6,without evidence term,LBBB,21.0,3.0,1052.0,0.0,0.0
+georgia,2,1080,ma_-6,without evidence term,LAnFB,84.0,11.0,753.0,0.0,3.0
+georgia,2,1080,ma_-6,without evidence term,LQRSV,31.0,2.0,945.0,0.0,1.0
+georgia,2,1080,ma_-6,without evidence term,NSIVCB,52.0,9.0,936.0,0.0,0.0
+georgia,2,1080,ma_-6,without evidence term,NSR,787.0,718.0,202.0,2.0,0.0
+georgia,2,1080,ma_-6,without evidence term,PAC,81.0,26.0,682.0,1.0,0.0
+georgia,2,1080,ma_-6,without evidence term,PVC,50.0,27.0,963.0,0.0,2.0
+georgia,2,1080,ma_-6,without evidence term,SB,30.0,19.0,1001.0,0.0,0.0
+georgia,2,1080,ma_-6,without evidence term,STach,116.0,78.0,906.0,0.0,0.0
+georgia,2,1080,ma_-6,without evidence term,SA,28.0,5.0,974.0,1.0,1.0
+georgia,2,1080,ma_-6,without evidence term,TAb,63.0,2.0,834.0,0.0,2.0
+georgia,2,1080,ma_-6,without evidence term,TInv,111.0,15.0,813.0,0.0,2.0
+georgia,2,1080,ma_-6,without evidence term,PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,ma_-6,without evidence term,STD,131.0,11.0,637.0,0.0,0.0
+georgia,2,1080,ma_-6,without evidence term,"recordings, any label",,,,5.0,14.0
+georgia,2,1080,ma_-6,without evidence term,"recordings, any label but sinus rhythm",,,,3.0,14.0
+georgia,2,1080,ma_-6,one view per electrode,AF,66.0,11.0,957.0,1.0,0.0
+georgia,2,1080,ma_-6,one view per electrode,IAVB,25.0,0.0,1029.0,0.0,1.0
+georgia,2,1080,ma_-6,one view per electrode,RBBB,53.0,28.0,1015.0,0.0,3.0
+georgia,2,1080,ma_-6,one view per electrode,IRBBB,215.0,102.0,544.0,0.0,1.0
+georgia,2,1080,ma_-6,one view per electrode,LBBB,21.0,3.0,1057.0,0.0,0.0
+georgia,2,1080,ma_-6,one view per electrode,LAnFB,84.0,21.0,847.0,0.0,0.0
+georgia,2,1080,ma_-6,one view per electrode,LQRSV,31.0,3.0,979.0,0.0,2.0
+georgia,2,1080,ma_-6,one view per electrode,NSIVCB,52.0,9.0,951.0,0.0,0.0
+georgia,2,1080,ma_-6,one view per electrode,NSR,787.0,687.0,201.0,2.0,0.0
+georgia,2,1080,ma_-6,one view per electrode,PAC,81.0,30.0,597.0,2.0,0.0
+georgia,2,1080,ma_-6,one view per electrode,PVC,50.0,27.0,942.0,0.0,0.0
+georgia,2,1080,ma_-6,one view per electrode,SB,30.0,12.0,990.0,1.0,0.0
+georgia,2,1080,ma_-6,one view per electrode,STach,116.0,70.0,925.0,0.0,0.0
+georgia,2,1080,ma_-6,one view per electrode,SA,28.0,5.0,949.0,0.0,0.0
+georgia,2,1080,ma_-6,one view per electrode,TAb,63.0,5.0,874.0,0.0,1.0
+georgia,2,1080,ma_-6,one view per electrode,TInv,111.0,17.0,835.0,0.0,1.0
+georgia,2,1080,ma_-6,one view per electrode,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,ma_-6,one view per electrode,STD,131.0,16.0,673.0,0.0,0.0
+georgia,2,1080,ma_-6,one view per electrode,"recordings, any label",,,,6.0,11.0
+georgia,2,1080,ma_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,4.0,11.0
+georgia,2,1080,ma_-6,output margin,AF,66.0,21.0,814.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,IAVB,25.0,2.0,845.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,RBBB,53.0,39.0,994.0,1.0,0.0
+georgia,2,1080,ma_-6,output margin,IRBBB,215.0,76.0,425.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,LBBB,21.0,9.0,1049.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,LAnFB,84.0,50.0,874.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,LQRSV,31.0,0.0,724.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,NSIVCB,52.0,3.0,753.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,NSR,787.0,613.0,103.0,1.0,0.0
+georgia,2,1080,ma_-6,output margin,PAC,81.0,7.0,254.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,PVC,50.0,24.0,887.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,SB,30.0,17.0,898.0,1.0,0.0
+georgia,2,1080,ma_-6,output margin,STach,116.0,79.0,899.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,SA,28.0,1.0,674.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,TAb,63.0,2.0,510.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,TInv,111.0,11.0,674.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,PR,2.0,0.0,1067.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,STD,131.0,8.0,459.0,0.0,0.0
+georgia,2,1080,ma_-6,output margin,"recordings, any label",,,,3.0,0.0
+georgia,2,1080,ma_-6,output margin,"recordings, any label but sinus rhythm",,,,2.0,0.0
+georgia,2,1080,ma_-6,repaired margin,AF,66.0,40.0,977.0,0.0,0.0
+georgia,2,1080,ma_-6,repaired margin,IAVB,25.0,9.0,1024.0,0.0,0.0
+georgia,2,1080,ma_-6,repaired margin,RBBB,53.0,41.0,1011.0,0.0,0.0
+georgia,2,1080,ma_-6,repaired margin,IRBBB,215.0,82.0,650.0,0.0,4.0
+georgia,2,1080,ma_-6,repaired margin,LBBB,21.0,13.0,1053.0,0.0,0.0
+georgia,2,1080,ma_-6,repaired margin,LAnFB,84.0,43.0,893.0,1.0,1.0
+georgia,2,1080,ma_-6,repaired margin,LQRSV,31.0,3.0,957.0,0.0,0.0
+georgia,2,1080,ma_-6,repaired margin,NSIVCB,52.0,10.0,931.0,0.0,0.0
+georgia,2,1080,ma_-6,repaired margin,NSR,787.0,736.0,229.0,0.0,0.0
+georgia,2,1080,ma_-6,repaired margin,PAC,81.0,38.0,816.0,0.0,0.0
+georgia,2,1080,ma_-6,repaired margin,PVC,50.0,27.0,994.0,0.0,1.0
+georgia,2,1080,ma_-6,repaired margin,SB,30.0,16.0,1024.0,0.0,0.0
+georgia,2,1080,ma_-6,repaired margin,STach,116.0,101.0,942.0,0.0,0.0
+georgia,2,1080,ma_-6,repaired margin,SA,28.0,4.0,958.0,0.0,0.0
+georgia,2,1080,ma_-6,repaired margin,TAb,63.0,14.0,910.0,1.0,1.0
+georgia,2,1080,ma_-6,repaired margin,TInv,111.0,13.0,804.0,0.0,1.0
+georgia,2,1080,ma_-6,repaired margin,PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,ma_-6,repaired margin,STD,131.0,21.0,777.0,0.0,2.0
+georgia,2,1080,ma_-6,repaired margin,"recordings, any label",,,,2.0,9.0
+georgia,2,1080,ma_-6,repaired margin,"recordings, any label but sinus rhythm",,,,2.0,9.0
+georgia,2,1080,ma_-6,"output margin, each kind",AF,66.0,35.0,904.0,0.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",IAVB,25.0,4.0,925.0,0.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",RBBB,53.0,44.0,1006.0,1.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",IRBBB,215.0,106.0,577.0,0.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",LBBB,21.0,10.0,1054.0,0.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",LAnFB,84.0,58.0,912.0,0.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",LQRSV,31.0,2.0,868.0,0.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",NSIVCB,52.0,7.0,876.0,0.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",NSR,787.0,703.0,144.0,5.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",PAC,81.0,14.0,522.0,1.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",PVC,50.0,26.0,974.0,0.0,1.0
+georgia,2,1080,ma_-6,"output margin, each kind",SB,30.0,20.0,948.0,1.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",STach,116.0,95.0,913.0,1.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",SA,28.0,2.0,869.0,1.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",TAb,63.0,5.0,681.0,0.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",TInv,111.0,25.0,776.0,0.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",PR,2.0,0.0,1073.0,0.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind",STD,131.0,24.0,601.0,0.0,0.0
+georgia,2,1080,ma_-6,"output margin, each kind","recordings, any label",,,,10.0,1.0
+georgia,2,1080,ma_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,5.0,1.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",AF,66.0,45.0,993.0,0.0,1.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",IAVB,25.0,13.0,1037.0,0.0,0.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",RBBB,53.0,42.0,1014.0,0.0,1.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",IRBBB,215.0,101.0,748.0,0.0,7.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",LBBB,21.0,14.0,1056.0,0.0,0.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",LAnFB,84.0,50.0,929.0,2.0,2.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",LQRSV,31.0,5.0,1003.0,0.0,0.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",NSIVCB,52.0,17.0,984.0,0.0,0.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",NSR,787.0,750.0,248.0,0.0,0.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",PAC,81.0,44.0,895.0,0.0,0.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",PVC,50.0,29.0,1019.0,0.0,1.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",SB,30.0,16.0,1032.0,1.0,0.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",STach,116.0,106.0,946.0,2.0,0.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",SA,28.0,7.0,1005.0,0.0,1.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",TAb,63.0,22.0,962.0,1.0,1.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",TInv,111.0,20.0,875.0,0.0,3.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,ma_-6,"repaired margin, each kind",STD,131.0,34.0,851.0,0.0,5.0
+georgia,2,1080,ma_-6,"repaired margin, each kind","recordings, any label",,,,6.0,20.0
+georgia,2,1080,ma_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,6.0,20.0
+georgia,2,1080,ma_-6,no protection,AF,66.0,55.0,1005.0,9.0,11.0
+georgia,2,1080,ma_-6,no protection,IAVB,25.0,11.0,1055.0,0.0,14.0
+georgia,2,1080,ma_-6,no protection,RBBB,53.0,50.0,1025.0,2.0,3.0
+georgia,2,1080,ma_-6,no protection,IRBBB,215.0,207.0,830.0,35.0,8.0
+georgia,2,1080,ma_-6,no protection,LBBB,21.0,15.0,1059.0,0.0,6.0
+georgia,2,1080,ma_-6,no protection,LAnFB,84.0,76.0,986.0,10.0,8.0
+georgia,2,1080,ma_-6,no protection,LQRSV,31.0,17.0,1046.0,3.0,14.0
+georgia,2,1080,ma_-6,no protection,NSIVCB,52.0,29.0,1019.0,9.0,23.0
+georgia,2,1080,ma_-6,no protection,NSR,787.0,760.0,274.0,19.0,27.0
+georgia,2,1080,ma_-6,no protection,PAC,81.0,74.0,916.0,83.0,7.0
+georgia,2,1080,ma_-6,no protection,PVC,50.0,45.0,1018.0,12.0,5.0
+georgia,2,1080,ma_-6,no protection,SB,30.0,28.0,1038.0,12.0,2.0
+georgia,2,1080,ma_-6,no protection,STach,116.0,107.0,958.0,6.0,9.0
+georgia,2,1080,ma_-6,no protection,SA,28.0,21.0,1040.0,12.0,7.0
+georgia,2,1080,ma_-6,no protection,TAb,63.0,47.0,972.0,45.0,16.0
+georgia,2,1080,ma_-6,no protection,TInv,111.0,99.0,922.0,47.0,12.0
+georgia,2,1080,ma_-6,no protection,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,ma_-6,no protection,STD,131.0,123.0,874.0,75.0,8.0
+georgia,2,1080,ma_-6,no protection,"recordings, any label",,,,298.0,155.0
+georgia,2,1080,ma_-6,no protection,"recordings, any label but sinus rhythm",,,,288.0,139.0
+georgia,2,1080,step_-6,certificate,AF,66.0,30.0,949.0,2.0,0.0
+georgia,2,1080,step_-6,certificate,IAVB,25.0,2.0,1025.0,0.0,1.0
+georgia,2,1080,step_-6,certificate,RBBB,53.0,36.0,1015.0,0.0,3.0
+georgia,2,1080,step_-6,certificate,IRBBB,215.0,99.0,623.0,0.0,3.0
+georgia,2,1080,step_-6,certificate,LBBB,21.0,9.0,1054.0,0.0,0.0
+georgia,2,1080,step_-6,certificate,LAnFB,84.0,27.0,859.0,0.0,1.0
+georgia,2,1080,step_-6,certificate,LQRSV,31.0,0.0,991.0,0.0,4.0
+georgia,2,1080,step_-6,certificate,NSIVCB,52.0,14.0,960.0,0.0,0.0
+georgia,2,1080,step_-6,certificate,NSR,787.0,734.0,222.0,2.0,1.0
+georgia,2,1080,step_-6,certificate,PAC,81.0,33.0,773.0,1.0,0.0
+georgia,2,1080,step_-6,certificate,PVC,50.0,31.0,972.0,0.0,2.0
+georgia,2,1080,step_-6,certificate,SB,30.0,20.0,1012.0,1.0,0.0
+georgia,2,1080,step_-6,certificate,STach,116.0,79.0,923.0,1.0,0.0
+georgia,2,1080,step_-6,certificate,SA,28.0,9.0,1001.0,1.0,3.0
+georgia,2,1080,step_-6,certificate,TAb,63.0,4.0,927.0,0.0,4.0
+georgia,2,1080,step_-6,certificate,TInv,111.0,22.0,855.0,0.0,5.0
+georgia,2,1080,step_-6,certificate,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,step_-6,certificate,STD,131.0,21.0,750.0,0.0,0.0
+georgia,2,1080,step_-6,certificate,"recordings, any label",,,,8.0,29.0
+georgia,2,1080,step_-6,certificate,"recordings, any label but sinus rhythm",,,,6.0,28.0
+georgia,2,1080,step_-6,without evidence term,AF,66.0,13.0,912.0,1.0,0.0
+georgia,2,1080,step_-6,without evidence term,IAVB,25.0,1.0,1021.0,0.0,1.0
+georgia,2,1080,step_-6,without evidence term,RBBB,53.0,34.0,1014.0,0.0,3.0
+georgia,2,1080,step_-6,without evidence term,IRBBB,215.0,71.0,453.0,0.0,1.0
+georgia,2,1080,step_-6,without evidence term,LBBB,21.0,4.0,1052.0,0.0,0.0
+georgia,2,1080,step_-6,without evidence term,LAnFB,84.0,9.0,739.0,0.0,0.0
+georgia,2,1080,step_-6,without evidence term,LQRSV,31.0,0.0,978.0,0.0,5.0
+georgia,2,1080,step_-6,without evidence term,NSIVCB,52.0,8.0,919.0,0.0,0.0
+georgia,2,1080,step_-6,without evidence term,NSR,787.0,713.0,196.0,4.0,0.0
+georgia,2,1080,step_-6,without evidence term,PAC,81.0,27.0,684.0,1.0,0.0
+georgia,2,1080,step_-6,without evidence term,PVC,50.0,27.0,955.0,0.0,1.0
+georgia,2,1080,step_-6,without evidence term,SB,30.0,18.0,1006.0,0.0,0.0
+georgia,2,1080,step_-6,without evidence term,STach,116.0,75.0,911.0,1.0,0.0
+georgia,2,1080,step_-6,without evidence term,SA,28.0,6.0,979.0,0.0,2.0
+georgia,2,1080,step_-6,without evidence term,TAb,63.0,1.0,872.0,0.0,2.0
+georgia,2,1080,step_-6,without evidence term,TInv,111.0,11.0,814.0,0.0,4.0
+georgia,2,1080,step_-6,without evidence term,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,step_-6,without evidence term,STD,131.0,11.0,634.0,0.0,0.0
+georgia,2,1080,step_-6,without evidence term,"recordings, any label",,,,7.0,20.0
+georgia,2,1080,step_-6,without evidence term,"recordings, any label but sinus rhythm",,,,3.0,20.0
+georgia,2,1080,step_-6,one view per electrode,AF,66.0,13.0,959.0,1.0,0.0
+georgia,2,1080,step_-6,one view per electrode,IAVB,25.0,0.0,1029.0,0.0,0.0
+georgia,2,1080,step_-6,one view per electrode,RBBB,53.0,28.0,1014.0,0.0,3.0
+georgia,2,1080,step_-6,one view per electrode,IRBBB,215.0,99.0,564.0,0.0,1.0
+georgia,2,1080,step_-6,one view per electrode,LBBB,21.0,3.0,1054.0,0.0,1.0
+georgia,2,1080,step_-6,one view per electrode,LAnFB,84.0,24.0,849.0,1.0,0.0
+georgia,2,1080,step_-6,one view per electrode,LQRSV,31.0,0.0,992.0,0.0,4.0
+georgia,2,1080,step_-6,one view per electrode,NSIVCB,52.0,9.0,940.0,0.0,1.0
+georgia,2,1080,step_-6,one view per electrode,NSR,787.0,660.0,200.0,1.0,0.0
+georgia,2,1080,step_-6,one view per electrode,PAC,81.0,29.0,540.0,0.0,0.0
+georgia,2,1080,step_-6,one view per electrode,PVC,50.0,17.0,798.0,0.0,0.0
+georgia,2,1080,step_-6,one view per electrode,SB,30.0,7.0,1006.0,1.0,0.0
+georgia,2,1080,step_-6,one view per electrode,STach,116.0,61.0,934.0,2.0,0.0
+georgia,2,1080,step_-6,one view per electrode,SA,28.0,6.0,939.0,0.0,1.0
+georgia,2,1080,step_-6,one view per electrode,TAb,63.0,4.0,890.0,0.0,4.0
+georgia,2,1080,step_-6,one view per electrode,TInv,111.0,12.0,811.0,1.0,1.0
+georgia,2,1080,step_-6,one view per electrode,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,step_-6,one view per electrode,STD,131.0,25.0,611.0,0.0,0.0
+georgia,2,1080,step_-6,one view per electrode,"recordings, any label",,,,7.0,18.0
+georgia,2,1080,step_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,6.0,18.0
+georgia,2,1080,step_-6,output margin,AF,66.0,24.0,822.0,0.0,0.0
+georgia,2,1080,step_-6,output margin,IAVB,25.0,1.0,850.0,0.0,0.0
+georgia,2,1080,step_-6,output margin,RBBB,53.0,31.0,989.0,0.0,0.0
+georgia,2,1080,step_-6,output margin,IRBBB,215.0,62.0,401.0,0.0,0.0
+georgia,2,1080,step_-6,output margin,LBBB,21.0,8.0,1048.0,0.0,0.0
+georgia,2,1080,step_-6,output margin,LAnFB,84.0,46.0,855.0,0.0,0.0
+georgia,2,1080,step_-6,output margin,LQRSV,31.0,0.0,766.0,0.0,0.0
+georgia,2,1080,step_-6,output margin,NSIVCB,52.0,5.0,726.0,0.0,1.0
+georgia,2,1080,step_-6,output margin,NSR,787.0,600.0,91.0,1.0,0.0
+georgia,2,1080,step_-6,output margin,PAC,81.0,4.0,206.0,0.0,0.0
+georgia,2,1080,step_-6,output margin,PVC,50.0,15.0,787.0,0.0,1.0
+georgia,2,1080,step_-6,output margin,SB,30.0,6.0,933.0,0.0,0.0
+georgia,2,1080,step_-6,output margin,STach,116.0,75.0,895.0,1.0,0.0
+georgia,2,1080,step_-6,output margin,SA,28.0,2.0,651.0,0.0,0.0
+georgia,2,1080,step_-6,output margin,TAb,63.0,0.0,525.0,0.0,0.0
+georgia,2,1080,step_-6,output margin,TInv,111.0,6.0,626.0,0.0,0.0
+georgia,2,1080,step_-6,output margin,PR,2.0,0.0,1060.0,0.0,0.0
+georgia,2,1080,step_-6,output margin,STD,131.0,11.0,378.0,1.0,0.0
+georgia,2,1080,step_-6,output margin,"recordings, any label",,,,3.0,2.0
+georgia,2,1080,step_-6,output margin,"recordings, any label but sinus rhythm",,,,2.0,2.0
+georgia,2,1080,step_-6,repaired margin,AF,66.0,42.0,981.0,0.0,0.0
+georgia,2,1080,step_-6,repaired margin,IAVB,25.0,11.0,1022.0,0.0,0.0
+georgia,2,1080,step_-6,repaired margin,RBBB,53.0,42.0,1014.0,0.0,0.0
+georgia,2,1080,step_-6,repaired margin,IRBBB,215.0,78.0,641.0,0.0,2.0
+georgia,2,1080,step_-6,repaired margin,LBBB,21.0,10.0,1054.0,0.0,0.0
+georgia,2,1080,step_-6,repaired margin,LAnFB,84.0,40.0,884.0,3.0,3.0
+georgia,2,1080,step_-6,repaired margin,LQRSV,31.0,3.0,952.0,0.0,0.0
+georgia,2,1080,step_-6,repaired margin,NSIVCB,52.0,15.0,927.0,0.0,1.0
+georgia,2,1080,step_-6,repaired margin,NSR,787.0,728.0,218.0,1.0,0.0
+georgia,2,1080,step_-6,repaired margin,PAC,81.0,37.0,821.0,0.0,0.0
+georgia,2,1080,step_-6,repaired margin,PVC,50.0,27.0,987.0,0.0,1.0
+georgia,2,1080,step_-6,repaired margin,SB,30.0,17.0,1023.0,0.0,0.0
+georgia,2,1080,step_-6,repaired margin,STach,116.0,100.0,942.0,0.0,0.0
+georgia,2,1080,step_-6,repaired margin,SA,28.0,4.0,964.0,0.0,0.0
+georgia,2,1080,step_-6,repaired margin,TAb,63.0,9.0,912.0,1.0,2.0
+georgia,2,1080,step_-6,repaired margin,TInv,111.0,10.0,796.0,0.0,1.0
+georgia,2,1080,step_-6,repaired margin,PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,step_-6,repaired margin,STD,131.0,23.0,785.0,1.0,1.0
+georgia,2,1080,step_-6,repaired margin,"recordings, any label",,,,6.0,10.0
+georgia,2,1080,step_-6,repaired margin,"recordings, any label but sinus rhythm",,,,5.0,10.0
+georgia,2,1080,step_-6,"output margin, each kind",AF,66.0,38.0,904.0,1.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind",IAVB,25.0,3.0,937.0,0.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind",RBBB,53.0,38.0,1006.0,0.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind",IRBBB,215.0,105.0,560.0,1.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind",LBBB,21.0,10.0,1051.0,0.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind",LAnFB,84.0,56.0,904.0,0.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind",LQRSV,31.0,0.0,900.0,0.0,1.0
+georgia,2,1080,step_-6,"output margin, each kind",NSIVCB,52.0,15.0,859.0,0.0,2.0
+georgia,2,1080,step_-6,"output margin, each kind",NSR,787.0,681.0,140.0,3.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind",PAC,81.0,14.0,453.0,0.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind",PVC,50.0,16.0,933.0,1.0,3.0
+georgia,2,1080,step_-6,"output margin, each kind",SB,30.0,14.0,979.0,0.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind",STach,116.0,82.0,923.0,2.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind",SA,28.0,3.0,865.0,0.0,2.0
+georgia,2,1080,step_-6,"output margin, each kind",TAb,63.0,2.0,708.0,0.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind",TInv,111.0,21.0,731.0,2.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind",PR,2.0,0.0,1074.0,0.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind",STD,131.0,26.0,538.0,3.0,0.0
+georgia,2,1080,step_-6,"output margin, each kind","recordings, any label",,,,11.0,7.0
+georgia,2,1080,step_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,9.0,7.0
+georgia,2,1080,step_-6,"repaired margin, each kind",AF,66.0,47.0,995.0,0.0,1.0
+georgia,2,1080,step_-6,"repaired margin, each kind",IAVB,25.0,15.0,1030.0,0.0,0.0
+georgia,2,1080,step_-6,"repaired margin, each kind",RBBB,53.0,43.0,1017.0,0.0,0.0
+georgia,2,1080,step_-6,"repaired margin, each kind",IRBBB,215.0,97.0,738.0,0.0,5.0
+georgia,2,1080,step_-6,"repaired margin, each kind",LBBB,21.0,14.0,1054.0,0.0,0.0
+georgia,2,1080,step_-6,"repaired margin, each kind",LAnFB,84.0,48.0,929.0,4.0,4.0
+georgia,2,1080,step_-6,"repaired margin, each kind",LQRSV,31.0,3.0,993.0,0.0,0.0
+georgia,2,1080,step_-6,"repaired margin, each kind",NSIVCB,52.0,21.0,981.0,0.0,3.0
+georgia,2,1080,step_-6,"repaired margin, each kind",NSR,787.0,748.0,241.0,1.0,0.0
+georgia,2,1080,step_-6,"repaired margin, each kind",PAC,81.0,42.0,898.0,2.0,1.0
+georgia,2,1080,step_-6,"repaired margin, each kind",PVC,50.0,28.0,1020.0,0.0,2.0
+georgia,2,1080,step_-6,"repaired margin, each kind",SB,30.0,18.0,1031.0,0.0,0.0
+georgia,2,1080,step_-6,"repaired margin, each kind",STach,116.0,104.0,945.0,0.0,0.0
+georgia,2,1080,step_-6,"repaired margin, each kind",SA,28.0,8.0,1010.0,0.0,1.0
+georgia,2,1080,step_-6,"repaired margin, each kind",TAb,63.0,17.0,967.0,1.0,2.0
+georgia,2,1080,step_-6,"repaired margin, each kind",TInv,111.0,15.0,866.0,0.0,5.0
+georgia,2,1080,step_-6,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,step_-6,"repaired margin, each kind",STD,131.0,35.0,862.0,1.0,4.0
+georgia,2,1080,step_-6,"repaired margin, each kind","recordings, any label",,,,9.0,24.0
+georgia,2,1080,step_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,8.0,24.0
+georgia,2,1080,step_-6,no protection,AF,66.0,58.0,1009.0,5.0,8.0
+georgia,2,1080,step_-6,no protection,IAVB,25.0,8.0,1055.0,0.0,17.0
+georgia,2,1080,step_-6,no protection,RBBB,53.0,50.0,1025.0,2.0,3.0
+georgia,2,1080,step_-6,no protection,IRBBB,215.0,205.0,819.0,46.0,10.0
+georgia,2,1080,step_-6,no protection,LBBB,21.0,14.0,1059.0,0.0,7.0
+georgia,2,1080,step_-6,no protection,LAnFB,84.0,77.0,991.0,5.0,7.0
+georgia,2,1080,step_-6,no protection,LQRSV,31.0,12.0,1048.0,1.0,19.0
+georgia,2,1080,step_-6,no protection,NSIVCB,52.0,40.0,1019.0,9.0,12.0
+georgia,2,1080,step_-6,no protection,NSR,787.0,759.0,269.0,24.0,28.0
+georgia,2,1080,step_-6,no protection,PAC,81.0,69.0,874.0,125.0,12.0
+georgia,2,1080,step_-6,no protection,PVC,50.0,37.0,1002.0,28.0,13.0
+georgia,2,1080,step_-6,no protection,SB,30.0,24.0,1045.0,5.0,6.0
+georgia,2,1080,step_-6,no protection,STach,116.0,105.0,957.0,7.0,11.0
+georgia,2,1080,step_-6,no protection,SA,28.0,16.0,1042.0,10.0,12.0
+georgia,2,1080,step_-6,no protection,TAb,63.0,42.0,978.0,39.0,21.0
+georgia,2,1080,step_-6,no protection,TInv,111.0,100.0,915.0,54.0,11.0
+georgia,2,1080,step_-6,no protection,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,step_-6,no protection,STD,131.0,122.0,828.0,121.0,9.0
+georgia,2,1080,step_-6,no protection,"recordings, any label",,,,379.0,174.0
+georgia,2,1080,step_-6,no protection,"recordings, any label but sinus rhythm",,,,365.0,153.0
+georgia,2,1080,other_-6,certificate,AF,66.0,32.0,930.0,1.0,1.0
+georgia,2,1080,other_-6,certificate,IAVB,25.0,4.0,1025.0,0.0,1.0
+georgia,2,1080,other_-6,certificate,RBBB,53.0,36.0,1012.0,1.0,4.0
+georgia,2,1080,other_-6,certificate,IRBBB,215.0,89.0,639.0,2.0,2.0
+georgia,2,1080,other_-6,certificate,LBBB,21.0,5.0,1054.0,0.0,0.0
+georgia,2,1080,other_-6,certificate,LAnFB,84.0,30.0,785.0,1.0,2.0
+georgia,2,1080,other_-6,certificate,LQRSV,31.0,3.0,1004.0,0.0,5.0
+georgia,2,1080,other_-6,certificate,NSIVCB,52.0,18.0,969.0,0.0,0.0
+georgia,2,1080,other_-6,certificate,NSR,787.0,727.0,230.0,3.0,1.0
+georgia,2,1080,other_-6,certificate,PAC,81.0,22.0,802.0,1.0,1.0
+georgia,2,1080,other_-6,certificate,PVC,50.0,29.0,981.0,0.0,1.0
+georgia,2,1080,other_-6,certificate,SB,30.0,18.0,1012.0,2.0,0.0
+georgia,2,1080,other_-6,certificate,STach,116.0,84.0,923.0,2.0,0.0
+georgia,2,1080,other_-6,certificate,SA,28.0,9.0,1021.0,1.0,4.0
+georgia,2,1080,other_-6,certificate,TAb,63.0,7.0,935.0,0.0,5.0
+georgia,2,1080,other_-6,certificate,TInv,111.0,21.0,872.0,0.0,5.0
+georgia,2,1080,other_-6,certificate,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,other_-6,certificate,STD,131.0,19.0,789.0,0.0,2.0
+georgia,2,1080,other_-6,certificate,"recordings, any label",,,,13.0,32.0
+georgia,2,1080,other_-6,certificate,"recordings, any label but sinus rhythm",,,,11.0,31.0
+georgia,2,1080,other_-6,without evidence term,AF,66.0,13.0,872.0,1.0,1.0
+georgia,2,1080,other_-6,without evidence term,IAVB,25.0,0.0,1023.0,0.0,1.0
+georgia,2,1080,other_-6,without evidence term,RBBB,53.0,31.0,1008.0,1.0,3.0
+georgia,2,1080,other_-6,without evidence term,IRBBB,215.0,53.0,471.0,0.0,0.0
+georgia,2,1080,other_-6,without evidence term,LBBB,21.0,2.0,1053.0,0.0,0.0
+georgia,2,1080,other_-6,without evidence term,LAnFB,84.0,14.0,623.0,0.0,1.0
+georgia,2,1080,other_-6,without evidence term,LQRSV,31.0,1.0,987.0,0.0,4.0
+georgia,2,1080,other_-6,without evidence term,NSIVCB,52.0,10.0,932.0,0.0,0.0
+georgia,2,1080,other_-6,without evidence term,NSR,787.0,694.0,206.0,1.0,1.0
+georgia,2,1080,other_-6,without evidence term,PAC,81.0,15.0,689.0,1.0,0.0
+georgia,2,1080,other_-6,without evidence term,PVC,50.0,26.0,948.0,0.0,0.0
+georgia,2,1080,other_-6,without evidence term,SB,30.0,15.0,1015.0,0.0,0.0
+georgia,2,1080,other_-6,without evidence term,STach,116.0,71.0,907.0,2.0,0.0
+georgia,2,1080,other_-6,without evidence term,SA,28.0,3.0,1013.0,0.0,3.0
+georgia,2,1080,other_-6,without evidence term,TAb,63.0,1.0,922.0,0.0,6.0
+georgia,2,1080,other_-6,without evidence term,TInv,111.0,9.0,833.0,0.0,8.0
+georgia,2,1080,other_-6,without evidence term,PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,other_-6,without evidence term,STD,131.0,7.0,724.0,0.0,1.0
+georgia,2,1080,other_-6,without evidence term,"recordings, any label",,,,5.0,27.0
+georgia,2,1080,other_-6,without evidence term,"recordings, any label but sinus rhythm",,,,5.0,26.0
+georgia,2,1080,other_-6,one view per electrode,AF,66.0,10.0,839.0,1.0,0.0
+georgia,2,1080,other_-6,one view per electrode,IAVB,25.0,0.0,1028.0,0.0,1.0
+georgia,2,1080,other_-6,one view per electrode,RBBB,53.0,21.0,994.0,0.0,2.0
+georgia,2,1080,other_-6,one view per electrode,IRBBB,215.0,70.0,533.0,0.0,0.0
+georgia,2,1080,other_-6,one view per electrode,LBBB,21.0,0.0,1057.0,0.0,1.0
+georgia,2,1080,other_-6,one view per electrode,LAnFB,84.0,17.0,686.0,0.0,0.0
+georgia,2,1080,other_-6,one view per electrode,LQRSV,31.0,0.0,986.0,0.0,2.0
+georgia,2,1080,other_-6,one view per electrode,NSIVCB,52.0,6.0,917.0,0.0,1.0
+georgia,2,1080,other_-6,one view per electrode,NSR,787.0,371.0,198.0,1.0,0.0
+georgia,2,1080,other_-6,one view per electrode,PAC,81.0,15.0,474.0,1.0,0.0
+georgia,2,1080,other_-6,one view per electrode,PVC,50.0,24.0,804.0,0.0,1.0
+georgia,2,1080,other_-6,one view per electrode,SB,30.0,0.0,1024.0,0.0,0.0
+georgia,2,1080,other_-6,one view per electrode,STach,116.0,40.0,903.0,1.0,0.0
+georgia,2,1080,other_-6,one view per electrode,SA,28.0,2.0,999.0,0.0,2.0
+georgia,2,1080,other_-6,one view per electrode,TAb,63.0,0.0,944.0,0.0,4.0
+georgia,2,1080,other_-6,one view per electrode,TInv,111.0,4.0,827.0,0.0,5.0
+georgia,2,1080,other_-6,one view per electrode,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,other_-6,one view per electrode,STD,131.0,4.0,699.0,0.0,1.0
+georgia,2,1080,other_-6,one view per electrode,"recordings, any label",,,,4.0,22.0
+georgia,2,1080,other_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,3.0,22.0
+georgia,2,1080,other_-6,output margin,AF,66.0,12.0,679.0,0.0,0.0
+georgia,2,1080,other_-6,output margin,IAVB,25.0,0.0,822.0,0.0,0.0
+georgia,2,1080,other_-6,output margin,RBBB,53.0,28.0,985.0,0.0,0.0
+georgia,2,1080,other_-6,output margin,IRBBB,215.0,51.0,374.0,0.0,0.0
+georgia,2,1080,other_-6,output margin,LBBB,21.0,3.0,1054.0,0.0,0.0
+georgia,2,1080,other_-6,output margin,LAnFB,84.0,37.0,784.0,1.0,0.0
+georgia,2,1080,other_-6,output margin,LQRSV,31.0,0.0,799.0,0.0,3.0
+georgia,2,1080,other_-6,output margin,NSIVCB,52.0,4.0,692.0,0.0,0.0
+georgia,2,1080,other_-6,output margin,NSR,787.0,362.0,80.0,0.0,2.0
+georgia,2,1080,other_-6,output margin,PAC,81.0,6.0,171.0,4.0,0.0
+georgia,2,1080,other_-6,output margin,PVC,50.0,20.0,669.0,1.0,0.0
+georgia,2,1080,other_-6,output margin,SB,30.0,0.0,997.0,0.0,8.0
+georgia,2,1080,other_-6,output margin,STach,116.0,58.0,838.0,1.0,0.0
+georgia,2,1080,other_-6,output margin,SA,28.0,0.0,702.0,0.0,2.0
+georgia,2,1080,other_-6,output margin,TAb,63.0,0.0,607.0,0.0,2.0
+georgia,2,1080,other_-6,output margin,TInv,111.0,3.0,623.0,0.0,1.0
+georgia,2,1080,other_-6,output margin,PR,2.0,0.0,1048.0,0.0,0.0
+georgia,2,1080,other_-6,output margin,STD,131.0,2.0,437.0,0.0,0.0
+georgia,2,1080,other_-6,output margin,"recordings, any label",,,,7.0,18.0
+georgia,2,1080,other_-6,output margin,"recordings, any label but sinus rhythm",,,,7.0,16.0
+georgia,2,1080,other_-6,repaired margin,AF,66.0,42.0,982.0,0.0,0.0
+georgia,2,1080,other_-6,repaired margin,IAVB,25.0,7.0,1017.0,0.0,2.0
+georgia,2,1080,other_-6,repaired margin,RBBB,53.0,40.0,1012.0,0.0,0.0
+georgia,2,1080,other_-6,repaired margin,IRBBB,215.0,87.0,638.0,0.0,3.0
+georgia,2,1080,other_-6,repaired margin,LBBB,21.0,12.0,1053.0,0.0,0.0
+georgia,2,1080,other_-6,repaired margin,LAnFB,84.0,40.0,892.0,2.0,0.0
+georgia,2,1080,other_-6,repaired margin,LQRSV,31.0,4.0,946.0,0.0,0.0
+georgia,2,1080,other_-6,repaired margin,NSIVCB,52.0,11.0,921.0,0.0,2.0
+georgia,2,1080,other_-6,repaired margin,NSR,787.0,725.0,222.0,1.0,0.0
+georgia,2,1080,other_-6,repaired margin,PAC,81.0,34.0,818.0,0.0,1.0
+georgia,2,1080,other_-6,repaired margin,PVC,50.0,29.0,999.0,0.0,0.0
+georgia,2,1080,other_-6,repaired margin,SB,30.0,15.0,1023.0,0.0,0.0
+georgia,2,1080,other_-6,repaired margin,STach,116.0,103.0,939.0,1.0,0.0
+georgia,2,1080,other_-6,repaired margin,SA,28.0,2.0,963.0,0.0,2.0
+georgia,2,1080,other_-6,repaired margin,TAb,63.0,10.0,915.0,0.0,2.0
+georgia,2,1080,other_-6,repaired margin,TInv,111.0,9.0,807.0,0.0,1.0
+georgia,2,1080,other_-6,repaired margin,PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,other_-6,repaired margin,STD,131.0,23.0,778.0,0.0,1.0
+georgia,2,1080,other_-6,repaired margin,"recordings, any label",,,,4.0,13.0
+georgia,2,1080,other_-6,repaired margin,"recordings, any label but sinus rhythm",,,,3.0,13.0
+georgia,2,1080,other_-6,"output margin, each kind",AF,66.0,20.0,826.0,0.0,0.0
+georgia,2,1080,other_-6,"output margin, each kind",IAVB,25.0,2.0,936.0,0.0,1.0
+georgia,2,1080,other_-6,"output margin, each kind",RBBB,53.0,35.0,1008.0,0.0,0.0
+georgia,2,1080,other_-6,"output margin, each kind",IRBBB,215.0,84.0,540.0,1.0,0.0
+georgia,2,1080,other_-6,"output margin, each kind",LBBB,21.0,5.0,1055.0,0.0,1.0
+georgia,2,1080,other_-6,"output margin, each kind",LAnFB,84.0,48.0,852.0,3.0,0.0
+georgia,2,1080,other_-6,"output margin, each kind",LQRSV,31.0,1.0,916.0,0.0,6.0
+georgia,2,1080,other_-6,"output margin, each kind",NSIVCB,52.0,8.0,849.0,0.0,6.0
+georgia,2,1080,other_-6,"output margin, each kind",NSR,787.0,474.0,130.0,1.0,8.0
+georgia,2,1080,other_-6,"output margin, each kind",PAC,81.0,12.0,367.0,6.0,2.0
+georgia,2,1080,other_-6,"output margin, each kind",PVC,50.0,24.0,833.0,1.0,0.0
+georgia,2,1080,other_-6,"output margin, each kind",SB,30.0,1.0,1020.0,0.0,10.0
+georgia,2,1080,other_-6,"output margin, each kind",STach,116.0,77.0,884.0,1.0,0.0
+georgia,2,1080,other_-6,"output margin, each kind",SA,28.0,1.0,896.0,1.0,4.0
+georgia,2,1080,other_-6,"output margin, each kind",TAb,63.0,0.0,796.0,0.0,6.0
+georgia,2,1080,other_-6,"output margin, each kind",TInv,111.0,9.0,763.0,1.0,3.0
+georgia,2,1080,other_-6,"output margin, each kind",PR,2.0,0.0,1071.0,0.0,0.0
+georgia,2,1080,other_-6,"output margin, each kind",STD,131.0,7.0,611.0,2.0,3.0
+georgia,2,1080,other_-6,"output margin, each kind","recordings, any label",,,,16.0,49.0
+georgia,2,1080,other_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,15.0,41.0
+georgia,2,1080,other_-6,"repaired margin, each kind",AF,66.0,48.0,993.0,1.0,0.0
+georgia,2,1080,other_-6,"repaired margin, each kind",IAVB,25.0,11.0,1031.0,0.0,2.0
+georgia,2,1080,other_-6,"repaired margin, each kind",RBBB,53.0,41.0,1017.0,0.0,0.0
+georgia,2,1080,other_-6,"repaired margin, each kind",IRBBB,215.0,106.0,733.0,0.0,4.0
+georgia,2,1080,other_-6,"repaired margin, each kind",LBBB,21.0,14.0,1054.0,0.0,0.0
+georgia,2,1080,other_-6,"repaired margin, each kind",LAnFB,84.0,47.0,928.0,2.0,2.0
+georgia,2,1080,other_-6,"repaired margin, each kind",LQRSV,31.0,4.0,999.0,2.0,0.0
+georgia,2,1080,other_-6,"repaired margin, each kind",NSIVCB,52.0,16.0,980.0,0.0,3.0
+georgia,2,1080,other_-6,"repaired margin, each kind",NSR,787.0,750.0,245.0,1.0,0.0
+georgia,2,1080,other_-6,"repaired margin, each kind",PAC,81.0,43.0,901.0,1.0,3.0
+georgia,2,1080,other_-6,"repaired margin, each kind",PVC,50.0,29.0,1023.0,0.0,1.0
+georgia,2,1080,other_-6,"repaired margin, each kind",SB,30.0,17.0,1034.0,0.0,0.0
+georgia,2,1080,other_-6,"repaired margin, each kind",STach,116.0,109.0,947.0,1.0,0.0
+georgia,2,1080,other_-6,"repaired margin, each kind",SA,28.0,5.0,1019.0,0.0,3.0
+georgia,2,1080,other_-6,"repaired margin, each kind",TAb,63.0,14.0,963.0,1.0,5.0
+georgia,2,1080,other_-6,"repaired margin, each kind",TInv,111.0,15.0,869.0,0.0,2.0
+georgia,2,1080,other_-6,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,other_-6,"repaired margin, each kind",STD,131.0,34.0,865.0,0.0,2.0
+georgia,2,1080,other_-6,"repaired margin, each kind","recordings, any label",,,,8.0,23.0
+georgia,2,1080,other_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,7.0,23.0
+georgia,2,1080,other_-6,no protection,AF,66.0,45.0,1006.0,8.0,21.0
+georgia,2,1080,other_-6,no protection,IAVB,25.0,4.0,1055.0,0.0,21.0
+georgia,2,1080,other_-6,no protection,RBBB,53.0,51.0,1025.0,2.0,2.0
+georgia,2,1080,other_-6,no protection,IRBBB,215.0,190.0,819.0,46.0,25.0
+georgia,2,1080,other_-6,no protection,LBBB,21.0,7.0,1059.0,0.0,14.0
+georgia,2,1080,other_-6,no protection,LAnFB,84.0,76.0,971.0,25.0,8.0
+georgia,2,1080,other_-6,no protection,LQRSV,31.0,16.0,1044.0,5.0,15.0
+georgia,2,1080,other_-6,no protection,NSIVCB,52.0,24.0,1020.0,8.0,28.0
+georgia,2,1080,other_-6,no protection,NSR,787.0,637.0,281.0,12.0,150.0
+georgia,2,1080,other_-6,no protection,PAC,81.0,64.0,845.0,154.0,17.0
+georgia,2,1080,other_-6,no protection,PVC,50.0,46.0,990.0,40.0,4.0
+georgia,2,1080,other_-6,no protection,SB,30.0,5.0,1049.0,1.0,25.0
+georgia,2,1080,other_-6,no protection,STach,116.0,102.0,959.0,5.0,14.0
+georgia,2,1080,other_-6,no protection,SA,28.0,8.0,1040.0,12.0,20.0
+georgia,2,1080,other_-6,no protection,TAb,63.0,23.0,1003.0,14.0,40.0
+georgia,2,1080,other_-6,no protection,TInv,111.0,78.0,931.0,38.0,33.0
+georgia,2,1080,other_-6,no protection,PR,2.0,1.0,1078.0,0.0,1.0
+georgia,2,1080,other_-6,no protection,STD,131.0,101.0,882.0,67.0,30.0
+georgia,2,1080,other_-6,no protection,"recordings, any label",,,,333.0,366.0
+georgia,2,1080,other_-6,no protection,"recordings, any label but sinus rhythm",,,,328.0,255.0
+georgia,2,1080,tremor_-6,certificate,AF,66.0,32.0,946.0,2.0,0.0
+georgia,2,1080,tremor_-6,certificate,IAVB,25.0,4.0,1018.0,0.0,0.0
+georgia,2,1080,tremor_-6,certificate,RBBB,53.0,38.0,1015.0,1.0,3.0
+georgia,2,1080,tremor_-6,certificate,IRBBB,215.0,94.0,665.0,0.0,2.0
+georgia,2,1080,tremor_-6,certificate,LBBB,21.0,9.0,1055.0,0.0,0.0
+georgia,2,1080,tremor_-6,certificate,LAnFB,84.0,31.0,837.0,0.0,1.0
+georgia,2,1080,tremor_-6,certificate,LQRSV,31.0,3.0,1007.0,0.0,4.0
+georgia,2,1080,tremor_-6,certificate,NSIVCB,52.0,23.0,922.0,0.0,0.0
+georgia,2,1080,tremor_-6,certificate,NSR,787.0,734.0,227.0,4.0,0.0
+georgia,2,1080,tremor_-6,certificate,PAC,81.0,25.0,859.0,2.0,1.0
+georgia,2,1080,tremor_-6,certificate,PVC,50.0,30.0,980.0,0.0,3.0
+georgia,2,1080,tremor_-6,certificate,SB,30.0,20.0,1010.0,1.0,0.0
+georgia,2,1080,tremor_-6,certificate,STach,116.0,85.0,924.0,1.0,0.0
+georgia,2,1080,tremor_-6,certificate,SA,28.0,7.0,1025.0,1.0,3.0
+georgia,2,1080,tremor_-6,certificate,TAb,63.0,8.0,945.0,0.0,7.0
+georgia,2,1080,tremor_-6,certificate,TInv,111.0,24.0,877.0,1.0,6.0
+georgia,2,1080,tremor_-6,certificate,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,tremor_-6,certificate,STD,131.0,24.0,816.0,0.0,5.0
+georgia,2,1080,tremor_-6,certificate,"recordings, any label",,,,13.0,32.0
+georgia,2,1080,tremor_-6,certificate,"recordings, any label but sinus rhythm",,,,9.0,32.0
+georgia,2,1080,tremor_-6,without evidence term,AF,66.0,15.0,880.0,1.0,0.0
+georgia,2,1080,tremor_-6,without evidence term,IAVB,25.0,1.0,997.0,0.0,0.0
+georgia,2,1080,tremor_-6,without evidence term,RBBB,53.0,31.0,1010.0,0.0,1.0
+georgia,2,1080,tremor_-6,without evidence term,IRBBB,215.0,51.0,491.0,0.0,0.0
+georgia,2,1080,tremor_-6,without evidence term,LBBB,21.0,4.0,1053.0,0.0,0.0
+georgia,2,1080,tremor_-6,without evidence term,LAnFB,84.0,12.0,624.0,0.0,0.0
+georgia,2,1080,tremor_-6,without evidence term,LQRSV,31.0,0.0,987.0,0.0,7.0
+georgia,2,1080,tremor_-6,without evidence term,NSIVCB,52.0,15.0,841.0,0.0,0.0
+georgia,2,1080,tremor_-6,without evidence term,NSR,787.0,695.0,203.0,3.0,0.0
+georgia,2,1080,tremor_-6,without evidence term,PAC,81.0,13.0,776.0,0.0,0.0
+georgia,2,1080,tremor_-6,without evidence term,PVC,50.0,26.0,939.0,0.0,2.0
+georgia,2,1080,tremor_-6,without evidence term,SB,30.0,15.0,1008.0,0.0,0.0
+georgia,2,1080,tremor_-6,without evidence term,STach,116.0,78.0,915.0,1.0,0.0
+georgia,2,1080,tremor_-6,without evidence term,SA,28.0,2.0,1017.0,0.0,3.0
+georgia,2,1080,tremor_-6,without evidence term,TAb,63.0,0.0,944.0,0.0,5.0
+georgia,2,1080,tremor_-6,without evidence term,TInv,111.0,13.0,837.0,0.0,6.0
+georgia,2,1080,tremor_-6,without evidence term,PR,2.0,0.0,1078.0,0.0,1.0
+georgia,2,1080,tremor_-6,without evidence term,STD,131.0,8.0,757.0,0.0,5.0
+georgia,2,1080,tremor_-6,without evidence term,"recordings, any label",,,,5.0,28.0
+georgia,2,1080,tremor_-6,without evidence term,"recordings, any label but sinus rhythm",,,,2.0,28.0
+georgia,2,1080,tremor_-6,one view per electrode,AF,66.0,6.0,867.0,0.0,0.0
+georgia,2,1080,tremor_-6,one view per electrode,IAVB,25.0,0.0,922.0,0.0,0.0
+georgia,2,1080,tremor_-6,one view per electrode,RBBB,53.0,23.0,988.0,0.0,2.0
+georgia,2,1080,tremor_-6,one view per electrode,IRBBB,215.0,48.0,489.0,0.0,0.0
+georgia,2,1080,tremor_-6,one view per electrode,LBBB,21.0,3.0,1058.0,0.0,1.0
+georgia,2,1080,tremor_-6,one view per electrode,LAnFB,84.0,14.0,696.0,0.0,0.0
+georgia,2,1080,tremor_-6,one view per electrode,LQRSV,31.0,0.0,986.0,0.0,7.0
+georgia,2,1080,tremor_-6,one view per electrode,NSIVCB,52.0,14.0,528.0,0.0,0.0
+georgia,2,1080,tremor_-6,one view per electrode,NSR,787.0,389.0,157.0,3.0,0.0
+georgia,2,1080,tremor_-6,one view per electrode,PAC,81.0,9.0,571.0,0.0,0.0
+georgia,2,1080,tremor_-6,one view per electrode,PVC,50.0,21.0,625.0,0.0,0.0
+georgia,2,1080,tremor_-6,one view per electrode,SB,30.0,1.0,997.0,0.0,0.0
+georgia,2,1080,tremor_-6,one view per electrode,STach,116.0,32.0,914.0,0.0,0.0
+georgia,2,1080,tremor_-6,one view per electrode,SA,28.0,0.0,982.0,0.0,3.0
+georgia,2,1080,tremor_-6,one view per electrode,TAb,63.0,0.0,980.0,0.0,5.0
+georgia,2,1080,tremor_-6,one view per electrode,TInv,111.0,2.0,789.0,0.0,3.0
+georgia,2,1080,tremor_-6,one view per electrode,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,tremor_-6,one view per electrode,STD,131.0,4.0,715.0,0.0,3.0
+georgia,2,1080,tremor_-6,one view per electrode,"recordings, any label",,,,3.0,24.0
+georgia,2,1080,tremor_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,0.0,24.0
+georgia,2,1080,tremor_-6,output margin,AF,66.0,4.0,632.0,0.0,2.0
+georgia,2,1080,tremor_-6,output margin,IAVB,25.0,1.0,569.0,0.0,3.0
+georgia,2,1080,tremor_-6,output margin,RBBB,53.0,32.0,931.0,1.0,0.0
+georgia,2,1080,tremor_-6,output margin,IRBBB,215.0,46.0,332.0,0.0,1.0
+georgia,2,1080,tremor_-6,output margin,LBBB,21.0,6.0,1017.0,0.0,0.0
+georgia,2,1080,tremor_-6,output margin,LAnFB,84.0,36.0,822.0,0.0,0.0
+georgia,2,1080,tremor_-6,output margin,LQRSV,31.0,0.0,752.0,0.0,2.0
+georgia,2,1080,tremor_-6,output margin,NSIVCB,52.0,6.0,425.0,1.0,0.0
+georgia,2,1080,tremor_-6,output margin,NSR,787.0,462.0,63.0,2.0,1.0
+georgia,2,1080,tremor_-6,output margin,PAC,81.0,4.0,268.0,0.0,0.0
+georgia,2,1080,tremor_-6,output margin,PVC,50.0,15.0,667.0,0.0,0.0
+georgia,2,1080,tremor_-6,output margin,SB,30.0,4.0,859.0,1.0,0.0
+georgia,2,1080,tremor_-6,output margin,STach,116.0,53.0,858.0,1.0,0.0
+georgia,2,1080,tremor_-6,output margin,SA,28.0,1.0,636.0,0.0,0.0
+georgia,2,1080,tremor_-6,output margin,TAb,63.0,0.0,661.0,0.0,5.0
+georgia,2,1080,tremor_-6,output margin,TInv,111.0,4.0,557.0,0.0,1.0
+georgia,2,1080,tremor_-6,output margin,PR,2.0,0.0,1060.0,0.0,0.0
+georgia,2,1080,tremor_-6,output margin,STD,131.0,1.0,416.0,0.0,1.0
+georgia,2,1080,tremor_-6,output margin,"recordings, any label",,,,5.0,16.0
+georgia,2,1080,tremor_-6,output margin,"recordings, any label but sinus rhythm",,,,3.0,15.0
+georgia,2,1080,tremor_-6,repaired margin,AF,66.0,40.0,984.0,0.0,0.0
+georgia,2,1080,tremor_-6,repaired margin,IAVB,25.0,10.0,1019.0,0.0,1.0
+georgia,2,1080,tremor_-6,repaired margin,RBBB,53.0,41.0,1016.0,0.0,0.0
+georgia,2,1080,tremor_-6,repaired margin,IRBBB,215.0,85.0,642.0,0.0,3.0
+georgia,2,1080,tremor_-6,repaired margin,LBBB,21.0,12.0,1054.0,0.0,0.0
+georgia,2,1080,tremor_-6,repaired margin,LAnFB,84.0,41.0,888.0,0.0,2.0
+georgia,2,1080,tremor_-6,repaired margin,LQRSV,31.0,3.0,958.0,0.0,0.0
+georgia,2,1080,tremor_-6,repaired margin,NSIVCB,52.0,13.0,933.0,0.0,1.0
+georgia,2,1080,tremor_-6,repaired margin,NSR,787.0,713.0,225.0,1.0,1.0
+georgia,2,1080,tremor_-6,repaired margin,PAC,81.0,30.0,825.0,2.0,0.0
+georgia,2,1080,tremor_-6,repaired margin,PVC,50.0,28.0,998.0,0.0,1.0
+georgia,2,1080,tremor_-6,repaired margin,SB,30.0,14.0,1020.0,1.0,0.0
+georgia,2,1080,tremor_-6,repaired margin,STach,116.0,99.0,941.0,1.0,0.0
+georgia,2,1080,tremor_-6,repaired margin,SA,28.0,3.0,962.0,1.0,1.0
+georgia,2,1080,tremor_-6,repaired margin,TAb,63.0,11.0,919.0,0.0,1.0
+georgia,2,1080,tremor_-6,repaired margin,TInv,111.0,16.0,811.0,1.0,2.0
+georgia,2,1080,tremor_-6,repaired margin,PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,tremor_-6,repaired margin,STD,131.0,25.0,778.0,0.0,2.0
+georgia,2,1080,tremor_-6,repaired margin,"recordings, any label",,,,7.0,13.0
+georgia,2,1080,tremor_-6,repaired margin,"recordings, any label but sinus rhythm",,,,6.0,12.0
+georgia,2,1080,tremor_-6,"output margin, each kind",AF,66.0,12.0,780.0,1.0,3.0
+georgia,2,1080,tremor_-6,"output margin, each kind",IAVB,25.0,1.0,774.0,0.0,3.0
+georgia,2,1080,tremor_-6,"output margin, each kind",RBBB,53.0,38.0,969.0,1.0,0.0
+georgia,2,1080,tremor_-6,"output margin, each kind",IRBBB,215.0,70.0,494.0,1.0,2.0
+georgia,2,1080,tremor_-6,"output margin, each kind",LBBB,21.0,13.0,1044.0,0.0,0.0
+georgia,2,1080,tremor_-6,"output margin, each kind",LAnFB,84.0,48.0,872.0,2.0,0.0
+georgia,2,1080,tremor_-6,"output margin, each kind",LQRSV,31.0,0.0,897.0,0.0,6.0
+georgia,2,1080,tremor_-6,"output margin, each kind",NSIVCB,52.0,17.0,600.0,4.0,0.0
+georgia,2,1080,tremor_-6,"output margin, each kind",NSR,787.0,581.0,99.0,11.0,1.0
+georgia,2,1080,tremor_-6,"output margin, each kind",PAC,81.0,8.0,510.0,1.0,6.0
+georgia,2,1080,tremor_-6,"output margin, each kind",PVC,50.0,19.0,835.0,0.0,1.0
+georgia,2,1080,tremor_-6,"output margin, each kind",SB,30.0,8.0,926.0,2.0,0.0
+georgia,2,1080,tremor_-6,"output margin, each kind",STach,116.0,66.0,909.0,2.0,1.0
+georgia,2,1080,tremor_-6,"output margin, each kind",SA,28.0,1.0,860.0,0.0,1.0
+georgia,2,1080,tremor_-6,"output margin, each kind",TAb,63.0,0.0,858.0,0.0,14.0
+georgia,2,1080,tremor_-6,"output margin, each kind",TInv,111.0,14.0,704.0,1.0,1.0
+georgia,2,1080,tremor_-6,"output margin, each kind",PR,2.0,0.0,1071.0,0.0,1.0
+georgia,2,1080,tremor_-6,"output margin, each kind",STD,131.0,8.0,593.0,0.0,3.0
+georgia,2,1080,tremor_-6,"output margin, each kind","recordings, any label",,,,25.0,40.0
+georgia,2,1080,tremor_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,14.0,39.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",AF,66.0,44.0,994.0,1.0,0.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",IAVB,25.0,14.0,1032.0,0.0,1.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",RBBB,53.0,42.0,1019.0,1.0,0.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",IRBBB,215.0,105.0,741.0,0.0,3.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",LBBB,21.0,13.0,1054.0,0.0,0.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",LAnFB,84.0,51.0,934.0,0.0,3.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",LQRSV,31.0,4.0,1000.0,0.0,1.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",NSIVCB,52.0,18.0,978.0,0.0,2.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",NSR,787.0,731.0,250.0,2.0,1.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",PAC,81.0,43.0,901.0,2.0,0.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",PVC,50.0,28.0,1019.0,0.0,1.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",SB,30.0,18.0,1033.0,1.0,0.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",STach,116.0,104.0,948.0,1.0,0.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",SA,28.0,7.0,1009.0,1.0,3.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",TAb,63.0,16.0,969.0,0.0,1.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",TInv,111.0,22.0,877.0,1.0,3.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind",STD,131.0,32.0,861.0,1.0,4.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind","recordings, any label",,,,10.0,21.0
+georgia,2,1080,tremor_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,8.0,20.0
+georgia,2,1080,tremor_-6,no protection,AF,66.0,39.0,1003.0,11.0,27.0
+georgia,2,1080,tremor_-6,no protection,IAVB,25.0,6.0,1054.0,1.0,19.0
+georgia,2,1080,tremor_-6,no protection,RBBB,53.0,52.0,1023.0,4.0,1.0
+georgia,2,1080,tremor_-6,no protection,IRBBB,215.0,180.0,788.0,77.0,35.0
+georgia,2,1080,tremor_-6,no protection,LBBB,21.0,16.0,1059.0,0.0,5.0
+georgia,2,1080,tremor_-6,no protection,LAnFB,84.0,68.0,979.0,17.0,16.0
+georgia,2,1080,tremor_-6,no protection,LQRSV,31.0,11.0,1045.0,4.0,20.0
+georgia,2,1080,tremor_-6,no protection,NSIVCB,52.0,43.0,935.0,93.0,9.0
+georgia,2,1080,tremor_-6,no protection,NSR,787.0,715.0,259.0,34.0,72.0
+georgia,2,1080,tremor_-6,no protection,PAC,81.0,52.0,909.0,90.0,29.0
+georgia,2,1080,tremor_-6,no protection,PVC,50.0,44.0,986.0,44.0,6.0
+georgia,2,1080,tremor_-6,no protection,SB,30.0,25.0,1040.0,10.0,5.0
+georgia,2,1080,tremor_-6,no protection,STach,116.0,86.0,959.0,5.0,30.0
+georgia,2,1080,tremor_-6,no protection,SA,28.0,13.0,1039.0,13.0,15.0
+georgia,2,1080,tremor_-6,no protection,TAb,63.0,14.0,1015.0,2.0,49.0
+georgia,2,1080,tremor_-6,no protection,TInv,111.0,80.0,908.0,61.0,31.0
+georgia,2,1080,tremor_-6,no protection,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,tremor_-6,no protection,STD,131.0,81.0,881.0,68.0,50.0
+georgia,2,1080,tremor_-6,no protection,"recordings, any label",,,,351.0,330.0
+georgia,2,1080,tremor_-6,no protection,"recordings, any label but sinus rhythm",,,,331.0,277.0
+georgia,2,1080,white_-6,certificate,AF,66.0,36.0,954.0,2.0,0.0
+georgia,2,1080,white_-6,certificate,IAVB,25.0,5.0,1022.0,0.0,1.0
+georgia,2,1080,white_-6,certificate,RBBB,53.0,35.0,1017.0,0.0,3.0
+georgia,2,1080,white_-6,certificate,IRBBB,215.0,108.0,638.0,0.0,2.0
+georgia,2,1080,white_-6,certificate,LBBB,21.0,8.0,1055.0,0.0,0.0
+georgia,2,1080,white_-6,certificate,LAnFB,84.0,29.0,873.0,0.0,3.0
+georgia,2,1080,white_-6,certificate,LQRSV,31.0,5.0,991.0,0.0,2.0
+georgia,2,1080,white_-6,certificate,NSIVCB,52.0,19.0,968.0,0.0,0.0
+georgia,2,1080,white_-6,certificate,NSR,787.0,746.0,219.0,2.0,1.0
+georgia,2,1080,white_-6,certificate,PAC,81.0,29.0,848.0,1.0,2.0
+georgia,2,1080,white_-6,certificate,PVC,50.0,34.0,1006.0,0.0,4.0
+georgia,2,1080,white_-6,certificate,SB,30.0,22.0,1011.0,2.0,0.0
+georgia,2,1080,white_-6,certificate,STach,116.0,89.0,923.0,2.0,0.0
+georgia,2,1080,white_-6,certificate,SA,28.0,8.0,1023.0,1.0,3.0
+georgia,2,1080,white_-6,certificate,TAb,63.0,9.0,930.0,0.0,4.0
+georgia,2,1080,white_-6,certificate,TInv,111.0,30.0,883.0,0.0,3.0
+georgia,2,1080,white_-6,certificate,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,white_-6,certificate,STD,131.0,33.0,824.0,0.0,2.0
+georgia,2,1080,white_-6,certificate,"recordings, any label",,,,10.0,29.0
+georgia,2,1080,white_-6,certificate,"recordings, any label but sinus rhythm",,,,8.0,28.0
+georgia,2,1080,white_-6,without evidence term,AF,66.0,15.0,901.0,0.0,0.0
+georgia,2,1080,white_-6,without evidence term,IAVB,25.0,0.0,1020.0,0.0,1.0
+georgia,2,1080,white_-6,without evidence term,RBBB,53.0,33.0,1014.0,0.0,3.0
+georgia,2,1080,white_-6,without evidence term,IRBBB,215.0,65.0,422.0,0.0,1.0
+georgia,2,1080,white_-6,without evidence term,LBBB,21.0,4.0,1054.0,0.0,0.0
+georgia,2,1080,white_-6,without evidence term,LAnFB,84.0,10.0,710.0,0.0,1.0
+georgia,2,1080,white_-6,without evidence term,LQRSV,31.0,0.0,950.0,1.0,3.0
+georgia,2,1080,white_-6,without evidence term,NSIVCB,52.0,7.0,918.0,0.0,0.0
+georgia,2,1080,white_-6,without evidence term,NSR,787.0,707.0,195.0,2.0,1.0
+georgia,2,1080,white_-6,without evidence term,PAC,81.0,23.0,689.0,1.0,0.0
+georgia,2,1080,white_-6,without evidence term,PVC,50.0,27.0,963.0,0.0,1.0
+georgia,2,1080,white_-6,without evidence term,SB,30.0,20.0,1003.0,1.0,0.0
+georgia,2,1080,white_-6,without evidence term,STach,116.0,76.0,902.0,0.0,0.0
+georgia,2,1080,white_-6,without evidence term,SA,28.0,4.0,1006.0,0.0,2.0
+georgia,2,1080,white_-6,without evidence term,TAb,63.0,2.0,879.0,0.0,4.0
+georgia,2,1080,white_-6,without evidence term,TInv,111.0,12.0,838.0,0.0,5.0
+georgia,2,1080,white_-6,without evidence term,PR,2.0,0.0,1076.0,0.0,1.0
+georgia,2,1080,white_-6,without evidence term,STD,131.0,8.0,701.0,0.0,2.0
+georgia,2,1080,white_-6,without evidence term,"recordings, any label",,,,5.0,24.0
+georgia,2,1080,white_-6,without evidence term,"recordings, any label but sinus rhythm",,,,3.0,23.0
+georgia,2,1080,white_-6,one view per electrode,AF,66.0,4.0,949.0,0.0,0.0
+georgia,2,1080,white_-6,one view per electrode,IAVB,25.0,0.0,1027.0,0.0,1.0
+georgia,2,1080,white_-6,one view per electrode,RBBB,53.0,23.0,1014.0,0.0,2.0
+georgia,2,1080,white_-6,one view per electrode,IRBBB,215.0,84.0,476.0,0.0,1.0
+georgia,2,1080,white_-6,one view per electrode,LBBB,21.0,2.0,1055.0,0.0,0.0
+georgia,2,1080,white_-6,one view per electrode,LAnFB,84.0,17.0,826.0,0.0,0.0
+georgia,2,1080,white_-6,one view per electrode,LQRSV,31.0,1.0,959.0,1.0,2.0
+georgia,2,1080,white_-6,one view per electrode,NSIVCB,52.0,9.0,919.0,0.0,0.0
+georgia,2,1080,white_-6,one view per electrode,NSR,787.0,587.0,171.0,0.0,1.0
+georgia,2,1080,white_-6,one view per electrode,PAC,81.0,17.0,596.0,1.0,0.0
+georgia,2,1080,white_-6,one view per electrode,PVC,50.0,26.0,950.0,0.0,1.0
+georgia,2,1080,white_-6,one view per electrode,SB,30.0,7.0,990.0,0.0,0.0
+georgia,2,1080,white_-6,one view per electrode,STach,116.0,59.0,920.0,0.0,0.0
+georgia,2,1080,white_-6,one view per electrode,SA,28.0,3.0,988.0,0.0,0.0
+georgia,2,1080,white_-6,one view per electrode,TAb,63.0,4.0,910.0,0.0,4.0
+georgia,2,1080,white_-6,one view per electrode,TInv,111.0,8.0,845.0,0.0,1.0
+georgia,2,1080,white_-6,one view per electrode,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,white_-6,one view per electrode,STD,131.0,3.0,718.0,0.0,0.0
+georgia,2,1080,white_-6,one view per electrode,"recordings, any label",,,,2.0,15.0
+georgia,2,1080,white_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,2.0,14.0
+georgia,2,1080,white_-6,output margin,AF,66.0,15.0,703.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,IAVB,25.0,0.0,779.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,RBBB,53.0,31.0,981.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,IRBBB,215.0,66.0,383.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,LBBB,21.0,6.0,1052.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,LAnFB,84.0,41.0,875.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,LQRSV,31.0,0.0,677.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,NSIVCB,52.0,4.0,678.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,NSR,787.0,594.0,83.0,3.0,0.0
+georgia,2,1080,white_-6,output margin,PAC,81.0,8.0,244.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,PVC,50.0,22.0,880.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,SB,30.0,10.0,882.0,1.0,0.0
+georgia,2,1080,white_-6,output margin,STach,116.0,73.0,876.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,SA,28.0,3.0,687.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,TAb,63.0,0.0,497.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,TInv,111.0,1.0,633.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,PR,2.0,0.0,1069.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,STD,131.0,2.0,410.0,0.0,0.0
+georgia,2,1080,white_-6,output margin,"recordings, any label",,,,4.0,0.0
+georgia,2,1080,white_-6,output margin,"recordings, any label but sinus rhythm",,,,1.0,0.0
+georgia,2,1080,white_-6,repaired margin,AF,66.0,43.0,980.0,0.0,0.0
+georgia,2,1080,white_-6,repaired margin,IAVB,25.0,8.0,1020.0,0.0,0.0
+georgia,2,1080,white_-6,repaired margin,RBBB,53.0,40.0,1014.0,0.0,0.0
+georgia,2,1080,white_-6,repaired margin,IRBBB,215.0,85.0,657.0,0.0,2.0
+georgia,2,1080,white_-6,repaired margin,LBBB,21.0,9.0,1053.0,0.0,0.0
+georgia,2,1080,white_-6,repaired margin,LAnFB,84.0,38.0,890.0,0.0,3.0
+georgia,2,1080,white_-6,repaired margin,LQRSV,31.0,3.0,954.0,0.0,0.0
+georgia,2,1080,white_-6,repaired margin,NSIVCB,52.0,11.0,937.0,0.0,0.0
+georgia,2,1080,white_-6,repaired margin,NSR,787.0,727.0,222.0,0.0,1.0
+georgia,2,1080,white_-6,repaired margin,PAC,81.0,35.0,821.0,0.0,0.0
+georgia,2,1080,white_-6,repaired margin,PVC,50.0,28.0,989.0,1.0,1.0
+georgia,2,1080,white_-6,repaired margin,SB,30.0,16.0,1019.0,0.0,0.0
+georgia,2,1080,white_-6,repaired margin,STach,116.0,97.0,940.0,1.0,0.0
+georgia,2,1080,white_-6,repaired margin,SA,28.0,3.0,956.0,0.0,0.0
+georgia,2,1080,white_-6,repaired margin,TAb,63.0,9.0,910.0,1.0,0.0
+georgia,2,1080,white_-6,repaired margin,TInv,111.0,9.0,801.0,0.0,1.0
+georgia,2,1080,white_-6,repaired margin,PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,white_-6,repaired margin,STD,131.0,27.0,777.0,1.0,1.0
+georgia,2,1080,white_-6,repaired margin,"recordings, any label",,,,4.0,9.0
+georgia,2,1080,white_-6,repaired margin,"recordings, any label but sinus rhythm",,,,4.0,8.0
+georgia,2,1080,white_-6,"output margin, each kind",AF,66.0,23.0,847.0,1.0,2.0
+georgia,2,1080,white_-6,"output margin, each kind",IAVB,25.0,0.0,898.0,0.0,0.0
+georgia,2,1080,white_-6,"output margin, each kind",RBBB,53.0,40.0,998.0,1.0,0.0
+georgia,2,1080,white_-6,"output margin, each kind",IRBBB,215.0,100.0,527.0,0.0,0.0
+georgia,2,1080,white_-6,"output margin, each kind",LBBB,21.0,10.0,1056.0,0.0,0.0
+georgia,2,1080,white_-6,"output margin, each kind",LAnFB,84.0,50.0,925.0,0.0,0.0
+georgia,2,1080,white_-6,"output margin, each kind",LQRSV,31.0,0.0,834.0,0.0,2.0
+georgia,2,1080,white_-6,"output margin, each kind",NSIVCB,52.0,10.0,834.0,0.0,1.0
+georgia,2,1080,white_-6,"output margin, each kind",NSR,787.0,686.0,117.0,9.0,0.0
+georgia,2,1080,white_-6,"output margin, each kind",PAC,81.0,12.0,518.0,0.0,1.0
+georgia,2,1080,white_-6,"output margin, each kind",PVC,50.0,26.0,963.0,0.0,1.0
+georgia,2,1080,white_-6,"output margin, each kind",SB,30.0,15.0,939.0,2.0,0.0
+georgia,2,1080,white_-6,"output margin, each kind",STach,116.0,88.0,903.0,1.0,0.0
+georgia,2,1080,white_-6,"output margin, each kind",SA,28.0,3.0,889.0,0.0,3.0
+georgia,2,1080,white_-6,"output margin, each kind",TAb,63.0,1.0,678.0,0.0,0.0
+georgia,2,1080,white_-6,"output margin, each kind",TInv,111.0,10.0,753.0,1.0,2.0
+georgia,2,1080,white_-6,"output margin, each kind",PR,2.0,0.0,1074.0,0.0,0.0
+georgia,2,1080,white_-6,"output margin, each kind",STD,131.0,7.0,604.0,0.0,1.0
+georgia,2,1080,white_-6,"output margin, each kind","recordings, any label",,,,15.0,13.0
+georgia,2,1080,white_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,6.0,13.0
+georgia,2,1080,white_-6,"repaired margin, each kind",AF,66.0,47.0,993.0,0.0,0.0
+georgia,2,1080,white_-6,"repaired margin, each kind",IAVB,25.0,10.0,1032.0,0.0,0.0
+georgia,2,1080,white_-6,"repaired margin, each kind",RBBB,53.0,42.0,1016.0,0.0,1.0
+georgia,2,1080,white_-6,"repaired margin, each kind",IRBBB,215.0,108.0,743.0,0.0,3.0
+georgia,2,1080,white_-6,"repaired margin, each kind",LBBB,21.0,13.0,1054.0,0.0,0.0
+georgia,2,1080,white_-6,"repaired margin, each kind",LAnFB,84.0,49.0,930.0,0.0,3.0
+georgia,2,1080,white_-6,"repaired margin, each kind",LQRSV,31.0,3.0,999.0,0.0,0.0
+georgia,2,1080,white_-6,"repaired margin, each kind",NSIVCB,52.0,14.0,981.0,0.0,0.0
+georgia,2,1080,white_-6,"repaired margin, each kind",NSR,787.0,745.0,245.0,0.0,1.0
+georgia,2,1080,white_-6,"repaired margin, each kind",PAC,81.0,43.0,898.0,0.0,1.0
+georgia,2,1080,white_-6,"repaired margin, each kind",PVC,50.0,30.0,1019.0,1.0,1.0
+georgia,2,1080,white_-6,"repaired margin, each kind",SB,30.0,19.0,1029.0,0.0,0.0
+georgia,2,1080,white_-6,"repaired margin, each kind",STach,116.0,106.0,948.0,1.0,1.0
+georgia,2,1080,white_-6,"repaired margin, each kind",SA,28.0,6.0,1005.0,0.0,2.0
+georgia,2,1080,white_-6,"repaired margin, each kind",TAb,63.0,17.0,965.0,2.0,3.0
+georgia,2,1080,white_-6,"repaired margin, each kind",TInv,111.0,25.0,872.0,0.0,2.0
+georgia,2,1080,white_-6,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,white_-6,"repaired margin, each kind",STD,131.0,37.0,864.0,1.0,2.0
+georgia,2,1080,white_-6,"repaired margin, each kind","recordings, any label",,,,5.0,18.0
+georgia,2,1080,white_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,5.0,17.0
+georgia,2,1080,white_-6,no protection,AF,66.0,46.0,1003.0,11.0,20.0
+georgia,2,1080,white_-6,no protection,IAVB,25.0,3.0,1055.0,0.0,22.0
+georgia,2,1080,white_-6,no protection,RBBB,53.0,50.0,1023.0,4.0,3.0
+georgia,2,1080,white_-6,no protection,IRBBB,215.0,199.0,804.0,61.0,16.0
+georgia,2,1080,white_-6,no protection,LBBB,21.0,16.0,1059.0,0.0,5.0
+georgia,2,1080,white_-6,no protection,LAnFB,84.0,79.0,994.0,2.0,5.0
+georgia,2,1080,white_-6,no protection,LQRSV,31.0,18.0,1045.0,4.0,13.0
+georgia,2,1080,white_-6,no protection,NSIVCB,52.0,36.0,1008.0,20.0,16.0
+georgia,2,1080,white_-6,no protection,NSR,787.0,759.0,261.0,32.0,28.0
+georgia,2,1080,white_-6,no protection,PAC,81.0,64.0,926.0,73.0,17.0
+georgia,2,1080,white_-6,no protection,PVC,50.0,46.0,1020.0,10.0,4.0
+georgia,2,1080,white_-6,no protection,SB,30.0,26.0,1032.0,18.0,4.0
+georgia,2,1080,white_-6,no protection,STach,116.0,105.0,959.0,5.0,11.0
+georgia,2,1080,white_-6,no protection,SA,28.0,13.0,1043.0,9.0,15.0
+georgia,2,1080,white_-6,no protection,TAb,63.0,38.0,989.0,28.0,25.0
+georgia,2,1080,white_-6,no protection,TInv,111.0,84.0,930.0,39.0,27.0
+georgia,2,1080,white_-6,no protection,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,white_-6,no protection,STD,131.0,95.0,880.0,69.0,36.0
+georgia,2,1080,white_-6,no protection,"recordings, any label",,,,315.0,216.0
+georgia,2,1080,white_-6,no protection,"recordings, any label but sinus rhythm",,,,294.0,194.0
+georgia,2,1080,flat,certificate,AF,66.0,21.0,904.0,1.0,0.0
+georgia,2,1080,flat,certificate,IAVB,25.0,2.0,1005.0,0.0,0.0
+georgia,2,1080,flat,certificate,RBBB,53.0,31.0,1014.0,0.0,4.0
+georgia,2,1080,flat,certificate,IRBBB,215.0,84.0,479.0,0.0,1.0
+georgia,2,1080,flat,certificate,LBBB,21.0,4.0,1055.0,0.0,0.0
+georgia,2,1080,flat,certificate,LAnFB,84.0,16.0,746.0,0.0,3.0
+georgia,2,1080,flat,certificate,LQRSV,31.0,3.0,909.0,0.0,2.0
+georgia,2,1080,flat,certificate,NSIVCB,52.0,10.0,939.0,0.0,1.0
+georgia,2,1080,flat,certificate,NSR,787.0,715.0,211.0,1.0,0.0
+georgia,2,1080,flat,certificate,PAC,81.0,20.0,791.0,0.0,0.0
+georgia,2,1080,flat,certificate,PVC,50.0,28.0,986.0,0.0,1.0
+georgia,2,1080,flat,certificate,SB,30.0,19.0,993.0,2.0,0.0
+georgia,2,1080,flat,certificate,STach,116.0,81.0,917.0,0.0,0.0
+georgia,2,1080,flat,certificate,SA,28.0,4.0,996.0,0.0,1.0
+georgia,2,1080,flat,certificate,TAb,63.0,3.0,841.0,0.0,1.0
+georgia,2,1080,flat,certificate,TInv,111.0,23.0,837.0,1.0,5.0
+georgia,2,1080,flat,certificate,PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,flat,certificate,STD,131.0,17.0,729.0,0.0,1.0
+georgia,2,1080,flat,certificate,"recordings, any label",,,,5.0,19.0
+georgia,2,1080,flat,certificate,"recordings, any label but sinus rhythm",,,,4.0,19.0
+georgia,2,1080,flat,without evidence term,AF,66.0,21.0,892.0,1.0,0.0
+georgia,2,1080,flat,without evidence term,IAVB,25.0,1.0,1004.0,0.0,0.0
+georgia,2,1080,flat,without evidence term,RBBB,53.0,30.0,1015.0,0.0,4.0
+georgia,2,1080,flat,without evidence term,IRBBB,215.0,75.0,473.0,0.0,1.0
+georgia,2,1080,flat,without evidence term,LBBB,21.0,4.0,1054.0,0.0,0.0
+georgia,2,1080,flat,without evidence term,LAnFB,84.0,13.0,728.0,0.0,2.0
+georgia,2,1080,flat,without evidence term,LQRSV,31.0,3.0,910.0,0.0,2.0
+georgia,2,1080,flat,without evidence term,NSIVCB,52.0,8.0,926.0,0.0,0.0
+georgia,2,1080,flat,without evidence term,NSR,787.0,715.0,208.0,2.0,0.0
+georgia,2,1080,flat,without evidence term,PAC,81.0,20.0,777.0,0.0,0.0
+georgia,2,1080,flat,without evidence term,PVC,50.0,28.0,988.0,0.0,1.0
+georgia,2,1080,flat,without evidence term,SB,30.0,20.0,994.0,2.0,0.0
+georgia,2,1080,flat,without evidence term,STach,116.0,82.0,915.0,1.0,0.0
+georgia,2,1080,flat,without evidence term,SA,28.0,6.0,993.0,0.0,1.0
+georgia,2,1080,flat,without evidence term,TAb,63.0,4.0,832.0,0.0,0.0
+georgia,2,1080,flat,without evidence term,TInv,111.0,21.0,832.0,1.0,4.0
+georgia,2,1080,flat,without evidence term,PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,flat,without evidence term,STD,131.0,13.0,723.0,0.0,2.0
+georgia,2,1080,flat,without evidence term,"recordings, any label",,,,7.0,16.0
+georgia,2,1080,flat,without evidence term,"recordings, any label but sinus rhythm",,,,5.0,16.0
+georgia,2,1080,flat,one view per electrode,AF,66.0,24.0,932.0,1.0,0.0
+georgia,2,1080,flat,one view per electrode,IAVB,25.0,1.0,1012.0,0.0,0.0
+georgia,2,1080,flat,one view per electrode,RBBB,53.0,25.0,1010.0,0.0,3.0
+georgia,2,1080,flat,one view per electrode,IRBBB,215.0,80.0,513.0,0.0,1.0
+georgia,2,1080,flat,one view per electrode,LBBB,21.0,2.0,1057.0,0.0,1.0
+georgia,2,1080,flat,one view per electrode,LAnFB,84.0,20.0,814.0,0.0,1.0
+georgia,2,1080,flat,one view per electrode,LQRSV,31.0,2.0,874.0,0.0,1.0
+georgia,2,1080,flat,one view per electrode,NSIVCB,52.0,9.0,950.0,0.0,0.0
+georgia,2,1080,flat,one view per electrode,NSR,787.0,705.0,219.0,0.0,0.0
+georgia,2,1080,flat,one view per electrode,PAC,81.0,19.0,818.0,0.0,0.0
+georgia,2,1080,flat,one view per electrode,PVC,50.0,23.0,994.0,0.0,3.0
+georgia,2,1080,flat,one view per electrode,SB,30.0,24.0,985.0,2.0,0.0
+georgia,2,1080,flat,one view per electrode,STach,116.0,85.0,929.0,0.0,1.0
+georgia,2,1080,flat,one view per electrode,SA,28.0,4.0,1004.0,0.0,1.0
+georgia,2,1080,flat,one view per electrode,TAb,63.0,5.0,849.0,0.0,1.0
+georgia,2,1080,flat,one view per electrode,TInv,111.0,30.0,848.0,1.0,3.0
+georgia,2,1080,flat,one view per electrode,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,flat,one view per electrode,STD,131.0,25.0,776.0,0.0,0.0
+georgia,2,1080,flat,one view per electrode,"recordings, any label",,,,4.0,18.0
+georgia,2,1080,flat,one view per electrode,"recordings, any label but sinus rhythm",,,,4.0,18.0
+georgia,2,1080,flat,output margin,AF,66.0,32.0,873.0,0.0,0.0
+georgia,2,1080,flat,output margin,IAVB,25.0,4.0,850.0,1.0,0.0
+georgia,2,1080,flat,output margin,RBBB,53.0,36.0,1001.0,0.0,0.0
+georgia,2,1080,flat,output margin,IRBBB,215.0,75.0,417.0,19.0,0.0
+georgia,2,1080,flat,output margin,LBBB,21.0,8.0,1047.0,0.0,0.0
+georgia,2,1080,flat,output margin,LAnFB,84.0,50.0,841.0,8.0,1.0
+georgia,2,1080,flat,output margin,LQRSV,31.0,0.0,639.0,0.0,0.0
+georgia,2,1080,flat,output margin,NSIVCB,52.0,7.0,777.0,1.0,0.0
+georgia,2,1080,flat,output margin,NSR,787.0,647.0,129.0,0.0,0.0
+georgia,2,1080,flat,output margin,PAC,81.0,5.0,457.0,0.0,0.0
+georgia,2,1080,flat,output margin,PVC,50.0,19.0,921.0,0.0,0.0
+georgia,2,1080,flat,output margin,SB,30.0,12.0,920.0,0.0,0.0
+georgia,2,1080,flat,output margin,STach,116.0,92.0,905.0,0.0,0.0
+georgia,2,1080,flat,output margin,SA,28.0,1.0,797.0,1.0,0.0
+georgia,2,1080,flat,output margin,TAb,63.0,1.0,589.0,0.0,1.0
+georgia,2,1080,flat,output margin,TInv,111.0,16.0,732.0,0.0,0.0
+georgia,2,1080,flat,output margin,PR,2.0,0.0,1054.0,0.0,0.0
+georgia,2,1080,flat,output margin,STD,131.0,8.0,602.0,0.0,1.0
+georgia,2,1080,flat,output margin,"recordings, any label",,,,29.0,3.0
+georgia,2,1080,flat,output margin,"recordings, any label but sinus rhythm",,,,29.0,3.0
+georgia,2,1080,flat,repaired margin,AF,66.0,45.0,979.0,0.0,1.0
+georgia,2,1080,flat,repaired margin,IAVB,25.0,6.0,1019.0,1.0,0.0
+georgia,2,1080,flat,repaired margin,RBBB,53.0,37.0,1010.0,0.0,3.0
+georgia,2,1080,flat,repaired margin,IRBBB,215.0,87.0,561.0,20.0,5.0
+georgia,2,1080,flat,repaired margin,LBBB,21.0,7.0,1054.0,0.0,0.0
+georgia,2,1080,flat,repaired margin,LAnFB,84.0,37.0,864.0,2.0,4.0
+georgia,2,1080,flat,repaired margin,LQRSV,31.0,5.0,914.0,4.0,0.0
+georgia,2,1080,flat,repaired margin,NSIVCB,52.0,11.0,940.0,1.0,4.0
+georgia,2,1080,flat,repaired margin,NSR,787.0,718.0,223.0,1.0,1.0
+georgia,2,1080,flat,repaired margin,PAC,81.0,32.0,815.0,0.0,1.0
+georgia,2,1080,flat,repaired margin,PVC,50.0,24.0,983.0,1.0,2.0
+georgia,2,1080,flat,repaired margin,SB,30.0,18.0,1016.0,0.0,0.0
+georgia,2,1080,flat,repaired margin,STach,116.0,99.0,943.0,1.0,1.0
+georgia,2,1080,flat,repaired margin,SA,28.0,1.0,970.0,0.0,2.0
+georgia,2,1080,flat,repaired margin,TAb,63.0,14.0,896.0,0.0,1.0
+georgia,2,1080,flat,repaired margin,TInv,111.0,16.0,782.0,0.0,2.0
+georgia,2,1080,flat,repaired margin,PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,flat,repaired margin,STD,131.0,27.0,793.0,1.0,2.0
+georgia,2,1080,flat,repaired margin,"recordings, any label",,,,32.0,26.0
+georgia,2,1080,flat,repaired margin,"recordings, any label but sinus rhythm",,,,31.0,26.0
+georgia,2,1080,flat,"output margin, each kind",AF,66.0,44.0,921.0,0.0,0.0
+georgia,2,1080,flat,"output margin, each kind",IAVB,25.0,10.0,927.0,1.0,0.0
+georgia,2,1080,flat,"output margin, each kind",RBBB,53.0,43.0,1010.0,0.0,0.0
+georgia,2,1080,flat,"output margin, each kind",IRBBB,215.0,104.0,524.0,34.0,1.0
+georgia,2,1080,flat,"output margin, each kind",LBBB,21.0,12.0,1054.0,0.0,0.0
+georgia,2,1080,flat,"output margin, each kind",LAnFB,84.0,59.0,885.0,11.0,1.0
+georgia,2,1080,flat,"output margin, each kind",LQRSV,31.0,2.0,778.0,2.0,0.0
+georgia,2,1080,flat,"output margin, each kind",NSIVCB,52.0,10.0,895.0,1.0,1.0
+georgia,2,1080,flat,"output margin, each kind",NSR,787.0,697.0,169.0,0.0,0.0
+georgia,2,1080,flat,"output margin, each kind",PAC,81.0,9.0,709.0,0.0,1.0
+georgia,2,1080,flat,"output margin, each kind",PVC,50.0,21.0,985.0,0.0,0.0
+georgia,2,1080,flat,"output margin, each kind",SB,30.0,16.0,966.0,1.0,0.0
+georgia,2,1080,flat,"output margin, each kind",STach,116.0,100.0,923.0,0.0,1.0
+georgia,2,1080,flat,"output margin, each kind",SA,28.0,3.0,947.0,1.0,0.0
+georgia,2,1080,flat,"output margin, each kind",TAb,63.0,4.0,745.0,0.0,1.0
+georgia,2,1080,flat,"output margin, each kind",TInv,111.0,25.0,829.0,0.0,2.0
+georgia,2,1080,flat,"output margin, each kind",PR,2.0,0.0,1067.0,0.0,0.0
+georgia,2,1080,flat,"output margin, each kind",STD,131.0,19.0,755.0,0.0,3.0
+georgia,2,1080,flat,"output margin, each kind","recordings, any label",,,,50.0,10.0
+georgia,2,1080,flat,"output margin, each kind","recordings, any label but sinus rhythm",,,,50.0,10.0
+georgia,2,1080,flat,"repaired margin, each kind",AF,66.0,48.0,989.0,0.0,3.0
+georgia,2,1080,flat,"repaired margin, each kind",IAVB,25.0,9.0,1036.0,1.0,2.0
+georgia,2,1080,flat,"repaired margin, each kind",RBBB,53.0,39.0,1015.0,0.0,3.0
+georgia,2,1080,flat,"repaired margin, each kind",IRBBB,215.0,102.0,653.0,24.0,8.0
+georgia,2,1080,flat,"repaired margin, each kind",LBBB,21.0,7.0,1057.0,0.0,0.0
+georgia,2,1080,flat,"repaired margin, each kind",LAnFB,84.0,47.0,917.0,3.0,5.0
+georgia,2,1080,flat,"repaired margin, each kind",LQRSV,31.0,7.0,959.0,6.0,1.0
+georgia,2,1080,flat,"repaired margin, each kind",NSIVCB,52.0,14.0,979.0,1.0,5.0
+georgia,2,1080,flat,"repaired margin, each kind",NSR,787.0,732.0,244.0,1.0,1.0
+georgia,2,1080,flat,"repaired margin, each kind",PAC,81.0,36.0,895.0,1.0,6.0
+georgia,2,1080,flat,"repaired margin, each kind",PVC,50.0,25.0,1012.0,1.0,4.0
+georgia,2,1080,flat,"repaired margin, each kind",SB,30.0,20.0,1027.0,1.0,0.0
+georgia,2,1080,flat,"repaired margin, each kind",STach,116.0,103.0,948.0,1.0,1.0
+georgia,2,1080,flat,"repaired margin, each kind",SA,28.0,7.0,1013.0,0.0,3.0
+georgia,2,1080,flat,"repaired margin, each kind",TAb,63.0,19.0,945.0,0.0,5.0
+georgia,2,1080,flat,"repaired margin, each kind",TInv,111.0,19.0,867.0,0.0,5.0
+georgia,2,1080,flat,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,flat,"repaired margin, each kind",STD,131.0,37.0,864.0,1.0,9.0
+georgia,2,1080,flat,"repaired margin, each kind","recordings, any label",,,,41.0,53.0
+georgia,2,1080,flat,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,40.0,53.0
+georgia,2,1080,flat,no protection,AF,66.0,63.0,1006.0,8.0,3.0
+georgia,2,1080,flat,no protection,IAVB,25.0,17.0,1051.0,4.0,8.0
+georgia,2,1080,flat,no protection,RBBB,53.0,46.0,1023.0,4.0,7.0
+georgia,2,1080,flat,no protection,IRBBB,215.0,196.0,733.0,132.0,19.0
+georgia,2,1080,flat,no protection,LBBB,21.0,17.0,1059.0,0.0,4.0
+georgia,2,1080,flat,no protection,LAnFB,84.0,74.0,975.0,21.0,10.0
+georgia,2,1080,flat,no protection,LQRSV,31.0,24.0,1017.0,32.0,7.0
+georgia,2,1080,flat,no protection,NSIVCB,52.0,33.0,1019.0,9.0,19.0
+georgia,2,1080,flat,no protection,NSR,787.0,770.0,290.0,3.0,17.0
+georgia,2,1080,flat,no protection,PAC,81.0,66.0,973.0,26.0,15.0
+georgia,2,1080,flat,no protection,PVC,50.0,45.0,1026.0,4.0,5.0
+georgia,2,1080,flat,no protection,SB,30.0,28.0,1046.0,4.0,2.0
+georgia,2,1080,flat,no protection,STach,116.0,111.0,963.0,1.0,5.0
+georgia,2,1080,flat,no protection,SA,28.0,19.0,1046.0,6.0,9.0
+georgia,2,1080,flat,no protection,TAb,63.0,48.0,982.0,35.0,15.0
+georgia,2,1080,flat,no protection,TInv,111.0,97.0,950.0,19.0,14.0
+georgia,2,1080,flat,no protection,PR,2.0,1.0,1078.0,0.0,1.0
+georgia,2,1080,flat,no protection,STD,131.0,107.0,923.0,26.0,24.0
+georgia,2,1080,flat,no protection,"recordings, any label",,,,305.0,151.0
+georgia,2,1080,flat,no protection,"recordings, any label but sinus rhythm",,,,304.0,140.0
+georgia,2,1080,em_0,certificate,AF,66.0,31.0,950.0,2.0,0.0
+georgia,2,1080,em_0,certificate,IAVB,25.0,4.0,1026.0,0.0,0.0
+georgia,2,1080,em_0,certificate,RBBB,53.0,40.0,1012.0,0.0,4.0
+georgia,2,1080,em_0,certificate,IRBBB,215.0,103.0,648.0,0.0,2.0
+georgia,2,1080,em_0,certificate,LBBB,21.0,10.0,1055.0,0.0,0.0
+georgia,2,1080,em_0,certificate,LAnFB,84.0,33.0,842.0,0.0,1.0
+georgia,2,1080,em_0,certificate,LQRSV,31.0,1.0,985.0,0.0,4.0
+georgia,2,1080,em_0,certificate,NSIVCB,52.0,24.0,946.0,0.0,0.0
+georgia,2,1080,em_0,certificate,NSR,787.0,734.0,226.0,2.0,1.0
+georgia,2,1080,em_0,certificate,PAC,81.0,34.0,822.0,2.0,0.0
+georgia,2,1080,em_0,certificate,PVC,50.0,29.0,984.0,0.0,1.0
+georgia,2,1080,em_0,certificate,SB,30.0,24.0,1010.0,2.0,0.0
+georgia,2,1080,em_0,certificate,STach,116.0,84.0,923.0,1.0,0.0
+georgia,2,1080,em_0,certificate,SA,28.0,7.0,1013.0,2.0,1.0
+georgia,2,1080,em_0,certificate,TAb,63.0,7.0,931.0,0.0,4.0
+georgia,2,1080,em_0,certificate,TInv,111.0,25.0,864.0,1.0,4.0
+georgia,2,1080,em_0,certificate,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,em_0,certificate,STD,131.0,23.0,793.0,0.0,1.0
+georgia,2,1080,em_0,certificate,"recordings, any label",,,,12.0,23.0
+georgia,2,1080,em_0,certificate,"recordings, any label but sinus rhythm",,,,10.0,22.0
+georgia,2,1080,em_0,without evidence term,AF,66.0,15.0,902.0,1.0,0.0
+georgia,2,1080,em_0,without evidence term,IAVB,25.0,1.0,1010.0,0.0,0.0
+georgia,2,1080,em_0,without evidence term,RBBB,53.0,34.0,1010.0,0.0,3.0
+georgia,2,1080,em_0,without evidence term,IRBBB,215.0,72.0,485.0,0.0,1.0
+georgia,2,1080,em_0,without evidence term,LBBB,21.0,5.0,1052.0,0.0,0.0
+georgia,2,1080,em_0,without evidence term,LAnFB,84.0,14.0,713.0,0.0,1.0
+georgia,2,1080,em_0,without evidence term,LQRSV,31.0,0.0,962.0,0.0,4.0
+georgia,2,1080,em_0,without evidence term,NSIVCB,52.0,10.0,904.0,0.0,0.0
+georgia,2,1080,em_0,without evidence term,NSR,787.0,709.0,202.0,1.0,0.0
+georgia,2,1080,em_0,without evidence term,PAC,81.0,23.0,717.0,1.0,0.0
+georgia,2,1080,em_0,without evidence term,PVC,50.0,27.0,956.0,0.0,0.0
+georgia,2,1080,em_0,without evidence term,SB,30.0,18.0,1005.0,1.0,0.0
+georgia,2,1080,em_0,without evidence term,STach,116.0,82.0,909.0,1.0,0.0
+georgia,2,1080,em_0,without evidence term,SA,28.0,2.0,999.0,0.0,1.0
+georgia,2,1080,em_0,without evidence term,TAb,63.0,1.0,881.0,0.0,1.0
+georgia,2,1080,em_0,without evidence term,TInv,111.0,14.0,806.0,0.0,3.0
+georgia,2,1080,em_0,without evidence term,PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,em_0,without evidence term,STD,131.0,11.0,687.0,0.0,0.0
+georgia,2,1080,em_0,without evidence term,"recordings, any label",,,,5.0,14.0
+georgia,2,1080,em_0,without evidence term,"recordings, any label but sinus rhythm",,,,4.0,14.0
+georgia,2,1080,em_0,one view per electrode,AF,66.0,11.0,951.0,0.0,0.0
+georgia,2,1080,em_0,one view per electrode,IAVB,25.0,2.0,1025.0,0.0,0.0
+georgia,2,1080,em_0,one view per electrode,RBBB,53.0,32.0,1010.0,0.0,2.0
+georgia,2,1080,em_0,one view per electrode,IRBBB,215.0,87.0,618.0,0.0,1.0
+georgia,2,1080,em_0,one view per electrode,LBBB,21.0,6.0,1057.0,0.0,0.0
+georgia,2,1080,em_0,one view per electrode,LAnFB,84.0,25.0,827.0,0.0,0.0
+georgia,2,1080,em_0,one view per electrode,LQRSV,31.0,0.0,981.0,0.0,2.0
+georgia,2,1080,em_0,one view per electrode,NSIVCB,52.0,16.0,933.0,0.0,0.0
+georgia,2,1080,em_0,one view per electrode,NSR,787.0,670.0,199.0,1.0,0.0
+georgia,2,1080,em_0,one view per electrode,PAC,81.0,26.0,710.0,1.0,1.0
+georgia,2,1080,em_0,one view per electrode,PVC,50.0,26.0,958.0,0.0,2.0
+georgia,2,1080,em_0,one view per electrode,SB,30.0,7.0,1009.0,0.0,0.0
+georgia,2,1080,em_0,one view per electrode,STach,116.0,78.0,924.0,1.0,0.0
+georgia,2,1080,em_0,one view per electrode,SA,28.0,3.0,1001.0,0.0,1.0
+georgia,2,1080,em_0,one view per electrode,TAb,63.0,2.0,906.0,0.0,3.0
+georgia,2,1080,em_0,one view per electrode,TInv,111.0,15.0,827.0,0.0,2.0
+georgia,2,1080,em_0,one view per electrode,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,em_0,one view per electrode,STD,131.0,18.0,743.0,0.0,1.0
+georgia,2,1080,em_0,one view per electrode,"recordings, any label",,,,3.0,17.0
+georgia,2,1080,em_0,one view per electrode,"recordings, any label but sinus rhythm",,,,2.0,17.0
+georgia,2,1080,em_0,output margin,AF,66.0,20.0,841.0,0.0,0.0
+georgia,2,1080,em_0,output margin,IAVB,25.0,2.0,832.0,0.0,0.0
+georgia,2,1080,em_0,output margin,RBBB,53.0,38.0,993.0,0.0,0.0
+georgia,2,1080,em_0,output margin,IRBBB,215.0,74.0,472.0,1.0,0.0
+georgia,2,1080,em_0,output margin,LBBB,21.0,10.0,1050.0,0.0,0.0
+georgia,2,1080,em_0,output margin,LAnFB,84.0,48.0,868.0,0.0,0.0
+georgia,2,1080,em_0,output margin,LQRSV,31.0,0.0,744.0,0.0,0.0
+georgia,2,1080,em_0,output margin,NSIVCB,52.0,6.0,715.0,0.0,0.0
+georgia,2,1080,em_0,output margin,NSR,787.0,623.0,106.0,0.0,0.0
+georgia,2,1080,em_0,output margin,PAC,81.0,7.0,330.0,0.0,0.0
+georgia,2,1080,em_0,output margin,PVC,50.0,19.0,900.0,0.0,0.0
+georgia,2,1080,em_0,output margin,SB,30.0,9.0,941.0,0.0,0.0
+georgia,2,1080,em_0,output margin,STach,116.0,87.0,897.0,0.0,0.0
+georgia,2,1080,em_0,output margin,SA,28.0,1.0,716.0,0.0,0.0
+georgia,2,1080,em_0,output margin,TAb,63.0,0.0,620.0,0.0,0.0
+georgia,2,1080,em_0,output margin,TInv,111.0,13.0,687.0,0.0,1.0
+georgia,2,1080,em_0,output margin,PR,2.0,0.0,1070.0,0.0,0.0
+georgia,2,1080,em_0,output margin,STD,131.0,9.0,512.0,0.0,0.0
+georgia,2,1080,em_0,output margin,"recordings, any label",,,,1.0,1.0
+georgia,2,1080,em_0,output margin,"recordings, any label but sinus rhythm",,,,1.0,1.0
+georgia,2,1080,em_0,repaired margin,AF,66.0,38.0,983.0,0.0,0.0
+georgia,2,1080,em_0,repaired margin,IAVB,25.0,7.0,1021.0,0.0,0.0
+georgia,2,1080,em_0,repaired margin,RBBB,53.0,40.0,1014.0,0.0,0.0
+georgia,2,1080,em_0,repaired margin,IRBBB,215.0,89.0,634.0,0.0,3.0
+georgia,2,1080,em_0,repaired margin,LBBB,21.0,10.0,1053.0,0.0,0.0
+georgia,2,1080,em_0,repaired margin,LAnFB,84.0,39.0,891.0,0.0,5.0
+georgia,2,1080,em_0,repaired margin,LQRSV,31.0,2.0,963.0,0.0,0.0
+georgia,2,1080,em_0,repaired margin,NSIVCB,52.0,13.0,928.0,0.0,1.0
+georgia,2,1080,em_0,repaired margin,NSR,787.0,730.0,224.0,1.0,0.0
+georgia,2,1080,em_0,repaired margin,PAC,81.0,35.0,800.0,0.0,0.0
+georgia,2,1080,em_0,repaired margin,PVC,50.0,28.0,998.0,0.0,1.0
+georgia,2,1080,em_0,repaired margin,SB,30.0,16.0,1021.0,0.0,0.0
+georgia,2,1080,em_0,repaired margin,STach,116.0,99.0,941.0,0.0,0.0
+georgia,2,1080,em_0,repaired margin,SA,28.0,1.0,959.0,0.0,2.0
+georgia,2,1080,em_0,repaired margin,TAb,63.0,11.0,909.0,0.0,1.0
+georgia,2,1080,em_0,repaired margin,TInv,111.0,16.0,797.0,0.0,1.0
+georgia,2,1080,em_0,repaired margin,PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,em_0,repaired margin,STD,131.0,27.0,762.0,0.0,1.0
+georgia,2,1080,em_0,repaired margin,"recordings, any label",,,,1.0,14.0
+georgia,2,1080,em_0,repaired margin,"recordings, any label but sinus rhythm",,,,0.0,14.0
+georgia,2,1080,em_0,"output margin, each kind",AF,66.0,29.0,908.0,0.0,0.0
+georgia,2,1080,em_0,"output margin, each kind",IAVB,25.0,6.0,916.0,0.0,0.0
+georgia,2,1080,em_0,"output margin, each kind",RBBB,53.0,44.0,1010.0,0.0,0.0
+georgia,2,1080,em_0,"output margin, each kind",IRBBB,215.0,94.0,622.0,2.0,0.0
+georgia,2,1080,em_0,"output margin, each kind",LBBB,21.0,12.0,1054.0,0.0,0.0
+georgia,2,1080,em_0,"output margin, each kind",LAnFB,84.0,59.0,903.0,1.0,0.0
+georgia,2,1080,em_0,"output margin, each kind",LQRSV,31.0,1.0,873.0,0.0,0.0
+georgia,2,1080,em_0,"output margin, each kind",NSIVCB,52.0,9.0,854.0,0.0,0.0
+georgia,2,1080,em_0,"output margin, each kind",NSR,787.0,695.0,148.0,4.0,0.0
+georgia,2,1080,em_0,"output margin, each kind",PAC,81.0,17.0,609.0,0.0,1.0
+georgia,2,1080,em_0,"output margin, each kind",PVC,50.0,22.0,989.0,0.0,0.0
+georgia,2,1080,em_0,"output margin, each kind",SB,30.0,13.0,981.0,0.0,0.0
+georgia,2,1080,em_0,"output margin, each kind",STach,116.0,96.0,916.0,0.0,0.0
+georgia,2,1080,em_0,"output margin, each kind",SA,28.0,2.0,911.0,0.0,1.0
+georgia,2,1080,em_0,"output margin, each kind",TAb,63.0,2.0,769.0,0.0,1.0
+georgia,2,1080,em_0,"output margin, each kind",TInv,111.0,27.0,783.0,1.0,1.0
+georgia,2,1080,em_0,"output margin, each kind",PR,2.0,0.0,1073.0,0.0,0.0
+georgia,2,1080,em_0,"output margin, each kind",STD,131.0,21.0,657.0,0.0,1.0
+georgia,2,1080,em_0,"output margin, each kind","recordings, any label",,,,8.0,5.0
+georgia,2,1080,em_0,"output margin, each kind","recordings, any label but sinus rhythm",,,,4.0,5.0
+georgia,2,1080,em_0,"repaired margin, each kind",AF,66.0,46.0,991.0,1.0,1.0
+georgia,2,1080,em_0,"repaired margin, each kind",IAVB,25.0,11.0,1034.0,0.0,1.0
+georgia,2,1080,em_0,"repaired margin, each kind",RBBB,53.0,43.0,1020.0,0.0,0.0
+georgia,2,1080,em_0,"repaired margin, each kind",IRBBB,215.0,105.0,744.0,0.0,6.0
+georgia,2,1080,em_0,"repaired margin, each kind",LBBB,21.0,13.0,1054.0,0.0,0.0
+georgia,2,1080,em_0,"repaired margin, each kind",LAnFB,84.0,51.0,925.0,0.0,5.0
+georgia,2,1080,em_0,"repaired margin, each kind",LQRSV,31.0,2.0,1011.0,0.0,2.0
+georgia,2,1080,em_0,"repaired margin, each kind",NSIVCB,52.0,15.0,978.0,0.0,1.0
+georgia,2,1080,em_0,"repaired margin, each kind",NSR,787.0,741.0,244.0,2.0,0.0
+georgia,2,1080,em_0,"repaired margin, each kind",PAC,81.0,44.0,898.0,0.0,1.0
+georgia,2,1080,em_0,"repaired margin, each kind",PVC,50.0,29.0,1021.0,0.0,2.0
+georgia,2,1080,em_0,"repaired margin, each kind",SB,30.0,19.0,1033.0,0.0,0.0
+georgia,2,1080,em_0,"repaired margin, each kind",STach,116.0,101.0,948.0,0.0,1.0
+georgia,2,1080,em_0,"repaired margin, each kind",SA,28.0,4.0,1017.0,0.0,4.0
+georgia,2,1080,em_0,"repaired margin, each kind",TAb,63.0,14.0,962.0,0.0,2.0
+georgia,2,1080,em_0,"repaired margin, each kind",TInv,111.0,19.0,867.0,0.0,3.0
+georgia,2,1080,em_0,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,em_0,"repaired margin, each kind",STD,131.0,37.0,858.0,0.0,1.0
+georgia,2,1080,em_0,"repaired margin, each kind","recordings, any label",,,,3.0,26.0
+georgia,2,1080,em_0,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,1.0,26.0
+georgia,2,1080,em_0,no protection,AF,66.0,53.0,1007.0,7.0,13.0
+georgia,2,1080,em_0,no protection,IAVB,25.0,14.0,1055.0,0.0,11.0
+georgia,2,1080,em_0,no protection,RBBB,53.0,52.0,1024.0,3.0,1.0
+georgia,2,1080,em_0,no protection,IRBBB,215.0,198.0,842.0,23.0,17.0
+georgia,2,1080,em_0,no protection,LBBB,21.0,18.0,1059.0,0.0,3.0
+georgia,2,1080,em_0,no protection,LAnFB,84.0,80.0,989.0,7.0,4.0
+georgia,2,1080,em_0,no protection,LQRSV,31.0,13.0,1046.0,3.0,18.0
+georgia,2,1080,em_0,no protection,NSIVCB,52.0,41.0,1019.0,9.0,11.0
+georgia,2,1080,em_0,no protection,NSR,787.0,771.0,276.0,17.0,16.0
+georgia,2,1080,em_0,no protection,PAC,81.0,71.0,956.0,43.0,10.0
+georgia,2,1080,em_0,no protection,PVC,50.0,46.0,1024.0,6.0,4.0
+georgia,2,1080,em_0,no protection,SB,30.0,28.0,1048.0,2.0,2.0
+georgia,2,1080,em_0,no protection,STach,116.0,113.0,959.0,5.0,3.0
+georgia,2,1080,em_0,no protection,SA,28.0,18.0,1047.0,5.0,10.0
+georgia,2,1080,em_0,no protection,TAb,63.0,42.0,995.0,22.0,21.0
+georgia,2,1080,em_0,no protection,TInv,111.0,99.0,932.0,37.0,12.0
+georgia,2,1080,em_0,no protection,PR,2.0,2.0,1078.0,0.0,0.0
+georgia,2,1080,em_0,no protection,STD,131.0,114.0,909.0,40.0,17.0
+georgia,2,1080,em_0,no protection,"recordings, any label",,,,190.0,150.0
+georgia,2,1080,em_0,no protection,"recordings, any label but sinus rhythm",,,,180.0,137.0
+georgia,2,1080,moved,certificate,AF,66.0,23.0,921.0,1.0,0.0
+georgia,2,1080,moved,certificate,IAVB,25.0,3.0,995.0,0.0,0.0
+georgia,2,1080,moved,certificate,RBBB,53.0,35.0,1012.0,0.0,1.0
+georgia,2,1080,moved,certificate,IRBBB,215.0,80.0,559.0,0.0,2.0
+georgia,2,1080,moved,certificate,LBBB,21.0,5.0,1052.0,0.0,0.0
+georgia,2,1080,moved,certificate,LAnFB,84.0,18.0,762.0,0.0,2.0
+georgia,2,1080,moved,certificate,LQRSV,31.0,2.0,928.0,0.0,1.0
+georgia,2,1080,moved,certificate,NSIVCB,52.0,12.0,922.0,0.0,0.0
+georgia,2,1080,moved,certificate,NSR,787.0,722.0,207.0,2.0,1.0
+georgia,2,1080,moved,certificate,PAC,81.0,19.0,791.0,0.0,0.0
+georgia,2,1080,moved,certificate,PVC,50.0,26.0,981.0,0.0,1.0
+georgia,2,1080,moved,certificate,SB,30.0,20.0,996.0,2.0,0.0
+georgia,2,1080,moved,certificate,STach,116.0,84.0,914.0,2.0,0.0
+georgia,2,1080,moved,certificate,SA,28.0,4.0,987.0,0.0,1.0
+georgia,2,1080,moved,certificate,TAb,63.0,5.0,838.0,0.0,1.0
+georgia,2,1080,moved,certificate,TInv,111.0,21.0,814.0,0.0,2.0
+georgia,2,1080,moved,certificate,PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,moved,certificate,STD,131.0,19.0,716.0,0.0,1.0
+georgia,2,1080,moved,certificate,"recordings, any label",,,,7.0,11.0
+georgia,2,1080,moved,certificate,"recordings, any label but sinus rhythm",,,,5.0,10.0
+georgia,2,1080,moved,without evidence term,AF,66.0,22.0,909.0,1.0,0.0
+georgia,2,1080,moved,without evidence term,IAVB,25.0,2.0,992.0,0.0,0.0
+georgia,2,1080,moved,without evidence term,RBBB,53.0,36.0,1013.0,0.0,1.0
+georgia,2,1080,moved,without evidence term,IRBBB,215.0,75.0,531.0,0.0,2.0
+georgia,2,1080,moved,without evidence term,LBBB,21.0,4.0,1052.0,0.0,0.0
+georgia,2,1080,moved,without evidence term,LAnFB,84.0,17.0,750.0,0.0,3.0
+georgia,2,1080,moved,without evidence term,LQRSV,31.0,2.0,921.0,0.0,1.0
+georgia,2,1080,moved,without evidence term,NSIVCB,52.0,11.0,920.0,1.0,0.0
+georgia,2,1080,moved,without evidence term,NSR,787.0,720.0,203.0,3.0,1.0
+georgia,2,1080,moved,without evidence term,PAC,81.0,19.0,775.0,0.0,0.0
+georgia,2,1080,moved,without evidence term,PVC,50.0,27.0,977.0,0.0,1.0
+georgia,2,1080,moved,without evidence term,SB,30.0,20.0,992.0,2.0,0.0
+georgia,2,1080,moved,without evidence term,STach,116.0,85.0,912.0,2.0,0.0
+georgia,2,1080,moved,without evidence term,SA,28.0,7.0,983.0,1.0,1.0
+georgia,2,1080,moved,without evidence term,TAb,63.0,2.0,840.0,0.0,2.0
+georgia,2,1080,moved,without evidence term,TInv,111.0,19.0,812.0,1.0,3.0
+georgia,2,1080,moved,without evidence term,PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,moved,without evidence term,STD,131.0,16.0,701.0,0.0,2.0
+georgia,2,1080,moved,without evidence term,"recordings, any label",,,,11.0,15.0
+georgia,2,1080,moved,without evidence term,"recordings, any label but sinus rhythm",,,,8.0,14.0
+georgia,2,1080,moved,one view per electrode,AF,66.0,31.0,947.0,1.0,0.0
+georgia,2,1080,moved,one view per electrode,IAVB,25.0,3.0,1022.0,0.0,0.0
+georgia,2,1080,moved,one view per electrode,RBBB,53.0,35.0,1011.0,0.0,2.0
+georgia,2,1080,moved,one view per electrode,IRBBB,215.0,97.0,652.0,0.0,3.0
+georgia,2,1080,moved,one view per electrode,LBBB,21.0,8.0,1055.0,0.0,0.0
+georgia,2,1080,moved,one view per electrode,LAnFB,84.0,22.0,856.0,0.0,0.0
+georgia,2,1080,moved,one view per electrode,LQRSV,31.0,3.0,964.0,0.0,1.0
+georgia,2,1080,moved,one view per electrode,NSIVCB,52.0,14.0,952.0,0.0,0.0
+georgia,2,1080,moved,one view per electrode,NSR,787.0,738.0,224.0,1.0,1.0
+georgia,2,1080,moved,one view per electrode,PAC,81.0,23.0,842.0,0.0,0.0
+georgia,2,1080,moved,one view per electrode,PVC,50.0,27.0,995.0,0.0,3.0
+georgia,2,1080,moved,one view per electrode,SB,30.0,23.0,1005.0,2.0,0.0
+georgia,2,1080,moved,one view per electrode,STach,116.0,92.0,923.0,2.0,0.0
+georgia,2,1080,moved,one view per electrode,SA,28.0,6.0,1009.0,0.0,0.0
+georgia,2,1080,moved,one view per electrode,TAb,63.0,7.0,881.0,0.0,0.0
+georgia,2,1080,moved,one view per electrode,TInv,111.0,30.0,836.0,0.0,3.0
+georgia,2,1080,moved,one view per electrode,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,moved,one view per electrode,STD,131.0,27.0,769.0,0.0,2.0
+georgia,2,1080,moved,one view per electrode,"recordings, any label",,,,6.0,14.0
+georgia,2,1080,moved,one view per electrode,"recordings, any label but sinus rhythm",,,,5.0,13.0
+georgia,2,1080,moved,output margin,AF,66.0,30.0,902.0,0.0,0.0
+georgia,2,1080,moved,output margin,IAVB,25.0,5.0,867.0,0.0,0.0
+georgia,2,1080,moved,output margin,RBBB,53.0,42.0,1004.0,0.0,0.0
+georgia,2,1080,moved,output margin,IRBBB,215.0,72.0,533.0,0.0,4.0
+georgia,2,1080,moved,output margin,LBBB,21.0,12.0,1047.0,0.0,0.0
+georgia,2,1080,moved,output margin,LAnFB,84.0,48.0,879.0,0.0,0.0
+georgia,2,1080,moved,output margin,LQRSV,31.0,0.0,750.0,0.0,0.0
+georgia,2,1080,moved,output margin,NSIVCB,52.0,10.0,768.0,1.0,0.0
+georgia,2,1080,moved,output margin,NSR,787.0,678.0,132.0,0.0,0.0
+georgia,2,1080,moved,output margin,PAC,81.0,6.0,478.0,0.0,0.0
+georgia,2,1080,moved,output margin,PVC,50.0,19.0,928.0,0.0,0.0
+georgia,2,1080,moved,output margin,SB,30.0,12.0,953.0,0.0,0.0
+georgia,2,1080,moved,output margin,STach,116.0,94.0,902.0,0.0,0.0
+georgia,2,1080,moved,output margin,SA,28.0,2.0,795.0,0.0,0.0
+georgia,2,1080,moved,output margin,TAb,63.0,0.0,652.0,0.0,0.0
+georgia,2,1080,moved,output margin,TInv,111.0,16.0,742.0,0.0,0.0
+georgia,2,1080,moved,output margin,PR,2.0,0.0,1063.0,0.0,0.0
+georgia,2,1080,moved,output margin,STD,131.0,9.0,627.0,0.0,0.0
+georgia,2,1080,moved,output margin,"recordings, any label",,,,1.0,4.0
+georgia,2,1080,moved,output margin,"recordings, any label but sinus rhythm",,,,1.0,4.0
+georgia,2,1080,moved,repaired margin,AF,66.0,38.0,991.0,0.0,0.0
+georgia,2,1080,moved,repaired margin,IAVB,25.0,8.0,1022.0,0.0,0.0
+georgia,2,1080,moved,repaired margin,RBBB,53.0,41.0,1013.0,0.0,1.0
+georgia,2,1080,moved,repaired margin,IRBBB,215.0,81.0,631.0,0.0,8.0
+georgia,2,1080,moved,repaired margin,LBBB,21.0,8.0,1054.0,0.0,0.0
+georgia,2,1080,moved,repaired margin,LAnFB,84.0,38.0,889.0,0.0,3.0
+georgia,2,1080,moved,repaired margin,LQRSV,31.0,2.0,976.0,0.0,0.0
+georgia,2,1080,moved,repaired margin,NSIVCB,52.0,12.0,923.0,1.0,0.0
+georgia,2,1080,moved,repaired margin,NSR,787.0,738.0,222.0,1.0,0.0
+georgia,2,1080,moved,repaired margin,PAC,81.0,29.0,801.0,2.0,0.0
+georgia,2,1080,moved,repaired margin,PVC,50.0,29.0,998.0,0.0,0.0
+georgia,2,1080,moved,repaired margin,SB,30.0,16.0,1022.0,0.0,0.0
+georgia,2,1080,moved,repaired margin,STach,116.0,105.0,940.0,1.0,0.0
+georgia,2,1080,moved,repaired margin,SA,28.0,3.0,971.0,0.0,1.0
+georgia,2,1080,moved,repaired margin,TAb,63.0,12.0,904.0,0.0,0.0
+georgia,2,1080,moved,repaired margin,TInv,111.0,18.0,772.0,0.0,0.0
+georgia,2,1080,moved,repaired margin,PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,moved,repaired margin,STD,131.0,34.0,761.0,0.0,2.0
+georgia,2,1080,moved,repaired margin,"recordings, any label",,,,5.0,15.0
+georgia,2,1080,moved,repaired margin,"recordings, any label but sinus rhythm",,,,4.0,15.0
+georgia,2,1080,moved,"output margin, each kind",AF,66.0,40.0,945.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",IAVB,25.0,10.0,930.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",RBBB,53.0,44.0,1010.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",IRBBB,215.0,98.0,658.0,0.0,6.0
+georgia,2,1080,moved,"output margin, each kind",LBBB,21.0,14.0,1053.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",LAnFB,84.0,55.0,921.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",LQRSV,31.0,2.0,861.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",NSIVCB,52.0,12.0,892.0,1.0,0.0
+georgia,2,1080,moved,"output margin, each kind",NSR,787.0,719.0,174.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",PAC,81.0,12.0,742.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",PVC,50.0,22.0,997.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",SB,30.0,15.0,989.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",STach,116.0,104.0,917.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",SA,28.0,4.0,942.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",TAb,63.0,2.0,782.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",TInv,111.0,26.0,825.0,0.0,1.0
+georgia,2,1080,moved,"output margin, each kind",PR,2.0,0.0,1074.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind",STD,131.0,29.0,752.0,0.0,0.0
+georgia,2,1080,moved,"output margin, each kind","recordings, any label",,,,1.0,7.0
+georgia,2,1080,moved,"output margin, each kind","recordings, any label but sinus rhythm",,,,1.0,7.0
+georgia,2,1080,moved,"repaired margin, each kind",AF,66.0,44.0,1002.0,0.0,1.0
+georgia,2,1080,moved,"repaired margin, each kind",IAVB,25.0,10.0,1033.0,0.0,0.0
+georgia,2,1080,moved,"repaired margin, each kind",RBBB,53.0,43.0,1016.0,0.0,1.0
+georgia,2,1080,moved,"repaired margin, each kind",IRBBB,215.0,96.0,741.0,1.0,11.0
+georgia,2,1080,moved,"repaired margin, each kind",LBBB,21.0,9.0,1054.0,0.0,0.0
+georgia,2,1080,moved,"repaired margin, each kind",LAnFB,84.0,46.0,939.0,0.0,4.0
+georgia,2,1080,moved,"repaired margin, each kind",LQRSV,31.0,4.0,1011.0,0.0,1.0
+georgia,2,1080,moved,"repaired margin, each kind",NSIVCB,52.0,16.0,975.0,3.0,0.0
+georgia,2,1080,moved,"repaired margin, each kind",NSR,787.0,754.0,241.0,2.0,0.0
+georgia,2,1080,moved,"repaired margin, each kind",PAC,81.0,42.0,885.0,2.0,1.0
+georgia,2,1080,moved,"repaired margin, each kind",PVC,50.0,29.0,1015.0,0.0,3.0
+georgia,2,1080,moved,"repaired margin, each kind",SB,30.0,20.0,1032.0,0.0,0.0
+georgia,2,1080,moved,"repaired margin, each kind",STach,116.0,106.0,948.0,1.0,0.0
+georgia,2,1080,moved,"repaired margin, each kind",SA,28.0,7.0,1014.0,0.0,2.0
+georgia,2,1080,moved,"repaired margin, each kind",TAb,63.0,14.0,958.0,1.0,0.0
+georgia,2,1080,moved,"repaired margin, each kind",TInv,111.0,25.0,854.0,0.0,3.0
+georgia,2,1080,moved,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,moved,"repaired margin, each kind",STD,131.0,42.0,844.0,1.0,4.0
+georgia,2,1080,moved,"repaired margin, each kind","recordings, any label",,,,10.0,26.0
+georgia,2,1080,moved,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,9.0,26.0
+georgia,2,1080,moved,no protection,AF,66.0,65.0,1011.0,3.0,1.0
+georgia,2,1080,moved,no protection,IAVB,25.0,21.0,1055.0,0.0,4.0
+georgia,2,1080,moved,no protection,RBBB,53.0,51.0,1026.0,1.0,2.0
+georgia,2,1080,moved,no protection,IRBBB,215.0,197.0,836.0,29.0,18.0
+georgia,2,1080,moved,no protection,LBBB,21.0,19.0,1059.0,0.0,2.0
+georgia,2,1080,moved,no protection,LAnFB,84.0,74.0,994.0,2.0,10.0
+georgia,2,1080,moved,no protection,LQRSV,31.0,23.0,1047.0,2.0,8.0
+georgia,2,1080,moved,no protection,NSIVCB,52.0,45.0,1017.0,11.0,7.0
+georgia,2,1080,moved,no protection,NSR,787.0,779.0,292.0,1.0,8.0
+georgia,2,1080,moved,no protection,PAC,81.0,74.0,987.0,12.0,7.0
+georgia,2,1080,moved,no protection,PVC,50.0,45.0,1028.0,2.0,5.0
+georgia,2,1080,moved,no protection,SB,30.0,29.0,1048.0,2.0,1.0
+georgia,2,1080,moved,no protection,STach,116.0,113.0,963.0,1.0,3.0
+georgia,2,1080,moved,no protection,SA,28.0,26.0,1051.0,1.0,2.0
+georgia,2,1080,moved,no protection,TAb,63.0,58.0,1000.0,17.0,5.0
+georgia,2,1080,moved,no protection,TInv,111.0,104.0,952.0,17.0,7.0
+georgia,2,1080,moved,no protection,PR,2.0,2.0,1077.0,1.0,0.0
+georgia,2,1080,moved,no protection,STD,131.0,124.0,934.0,15.0,7.0
+georgia,2,1080,moved,no protection,"recordings, any label",,,,107.0,87.0
+georgia,2,1080,moved,no protection,"recordings, any label but sinus rhythm",,,,107.0,82.0
+georgia,2,1080,wander_-6,certificate,AF,66.0,16.0,954.0,1.0,1.0
+georgia,2,1080,wander_-6,certificate,IAVB,25.0,0.0,1027.0,0.0,3.0
+georgia,2,1080,wander_-6,certificate,RBBB,53.0,34.0,1014.0,0.0,3.0
+georgia,2,1080,wander_-6,certificate,IRBBB,215.0,86.0,500.0,1.0,1.0
+georgia,2,1080,wander_-6,certificate,LBBB,21.0,5.0,1057.0,0.0,0.0
+georgia,2,1080,wander_-6,certificate,LAnFB,84.0,24.0,830.0,0.0,2.0
+georgia,2,1080,wander_-6,certificate,LQRSV,31.0,2.0,984.0,0.0,3.0
+georgia,2,1080,wander_-6,certificate,NSIVCB,52.0,16.0,923.0,0.0,0.0
+georgia,2,1080,wander_-6,certificate,NSR,787.0,749.0,205.0,5.0,0.0
+georgia,2,1080,wander_-6,certificate,PAC,81.0,35.0,714.0,0.0,0.0
+georgia,2,1080,wander_-6,certificate,PVC,50.0,29.0,984.0,0.0,3.0
+georgia,2,1080,wander_-6,certificate,SB,30.0,20.0,1010.0,0.0,0.0
+georgia,2,1080,wander_-6,certificate,STach,116.0,78.0,922.0,1.0,0.0
+georgia,2,1080,wander_-6,certificate,SA,28.0,6.0,994.0,0.0,2.0
+georgia,2,1080,wander_-6,certificate,TAb,63.0,4.0,866.0,0.0,2.0
+georgia,2,1080,wander_-6,certificate,TInv,111.0,25.0,820.0,0.0,2.0
+georgia,2,1080,wander_-6,certificate,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,wander_-6,certificate,STD,131.0,29.0,656.0,0.0,0.0
+georgia,2,1080,wander_-6,certificate,"recordings, any label",,,,8.0,23.0
+georgia,2,1080,wander_-6,certificate,"recordings, any label but sinus rhythm",,,,3.0,23.0
+georgia,2,1080,wander_-6,without evidence term,AF,66.0,10.0,945.0,1.0,1.0
+georgia,2,1080,wander_-6,without evidence term,IAVB,25.0,0.0,1023.0,0.0,3.0
+georgia,2,1080,wander_-6,without evidence term,RBBB,53.0,32.0,1018.0,0.0,3.0
+georgia,2,1080,wander_-6,without evidence term,IRBBB,215.0,77.0,400.0,0.0,0.0
+georgia,2,1080,wander_-6,without evidence term,LBBB,21.0,5.0,1055.0,0.0,0.0
+georgia,2,1080,wander_-6,without evidence term,LAnFB,84.0,14.0,742.0,0.0,1.0
+georgia,2,1080,wander_-6,without evidence term,LQRSV,31.0,0.0,969.0,0.0,2.0
+georgia,2,1080,wander_-6,without evidence term,NSIVCB,52.0,11.0,905.0,0.0,0.0
+georgia,2,1080,wander_-6,without evidence term,NSR,787.0,740.0,185.0,6.0,0.0
+georgia,2,1080,wander_-6,without evidence term,PAC,81.0,33.0,683.0,0.0,1.0
+georgia,2,1080,wander_-6,without evidence term,PVC,50.0,27.0,974.0,0.0,3.0
+georgia,2,1080,wander_-6,without evidence term,SB,30.0,19.0,1003.0,0.0,0.0
+georgia,2,1080,wander_-6,without evidence term,STach,116.0,73.0,911.0,1.0,0.0
+georgia,2,1080,wander_-6,without evidence term,SA,28.0,4.0,986.0,0.0,2.0
+georgia,2,1080,wander_-6,without evidence term,TAb,63.0,2.0,825.0,0.0,2.0
+georgia,2,1080,wander_-6,without evidence term,TInv,111.0,17.0,780.0,1.0,1.0
+georgia,2,1080,wander_-6,without evidence term,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,wander_-6,without evidence term,STD,131.0,22.0,577.0,0.0,0.0
+georgia,2,1080,wander_-6,without evidence term,"recordings, any label",,,,9.0,20.0
+georgia,2,1080,wander_-6,without evidence term,"recordings, any label but sinus rhythm",,,,3.0,20.0
+georgia,2,1080,wander_-6,one view per electrode,AF,66.0,1.0,979.0,0.0,0.0
+georgia,2,1080,wander_-6,one view per electrode,IAVB,25.0,0.0,1029.0,0.0,3.0
+georgia,2,1080,wander_-6,one view per electrode,RBBB,53.0,22.0,1012.0,0.0,3.0
+georgia,2,1080,wander_-6,one view per electrode,IRBBB,215.0,111.0,407.0,0.0,0.0
+georgia,2,1080,wander_-6,one view per electrode,LBBB,21.0,2.0,1058.0,0.0,2.0
+georgia,2,1080,wander_-6,one view per electrode,LAnFB,84.0,19.0,839.0,0.0,1.0
+georgia,2,1080,wander_-6,one view per electrode,LQRSV,31.0,1.0,984.0,0.0,3.0
+georgia,2,1080,wander_-6,one view per electrode,NSIVCB,52.0,7.0,900.0,0.0,1.0
+georgia,2,1080,wander_-6,one view per electrode,NSR,787.0,733.0,114.0,2.0,0.0
+georgia,2,1080,wander_-6,one view per electrode,PAC,81.0,35.0,381.0,1.0,0.0
+georgia,2,1080,wander_-6,one view per electrode,PVC,50.0,21.0,919.0,0.0,3.0
+georgia,2,1080,wander_-6,one view per electrode,SB,30.0,10.0,988.0,1.0,0.0
+georgia,2,1080,wander_-6,one view per electrode,STach,116.0,48.0,930.0,2.0,1.0
+georgia,2,1080,wander_-6,one view per electrode,SA,28.0,2.0,983.0,0.0,0.0
+georgia,2,1080,wander_-6,one view per electrode,TAb,63.0,6.0,773.0,0.0,2.0
+georgia,2,1080,wander_-6,one view per electrode,TInv,111.0,19.0,634.0,1.0,2.0
+georgia,2,1080,wander_-6,one view per electrode,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,wander_-6,one view per electrode,STD,131.0,32.0,385.0,0.0,0.0
+georgia,2,1080,wander_-6,one view per electrode,"recordings, any label",,,,7.0,23.0
+georgia,2,1080,wander_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,5.0,23.0
+georgia,2,1080,wander_-6,output margin,AF,66.0,8.0,782.0,0.0,0.0
+georgia,2,1080,wander_-6,output margin,IAVB,25.0,1.0,827.0,0.0,0.0
+georgia,2,1080,wander_-6,output margin,RBBB,53.0,33.0,978.0,1.0,0.0
+georgia,2,1080,wander_-6,output margin,IRBBB,215.0,79.0,262.0,0.0,0.0
+georgia,2,1080,wander_-6,output margin,LBBB,21.0,7.0,1039.0,0.0,0.0
+georgia,2,1080,wander_-6,output margin,LAnFB,84.0,51.0,838.0,0.0,0.0
+georgia,2,1080,wander_-6,output margin,LQRSV,31.0,0.0,747.0,0.0,0.0
+georgia,2,1080,wander_-6,output margin,NSIVCB,52.0,5.0,684.0,0.0,2.0
+georgia,2,1080,wander_-6,output margin,NSR,787.0,646.0,49.0,6.0,0.0
+georgia,2,1080,wander_-6,output margin,PAC,81.0,12.0,156.0,5.0,0.0
+georgia,2,1080,wander_-6,output margin,PVC,50.0,14.0,847.0,0.0,1.0
+georgia,2,1080,wander_-6,output margin,SB,30.0,15.0,879.0,2.0,0.0
+georgia,2,1080,wander_-6,output margin,STach,116.0,77.0,874.0,0.0,0.0
+georgia,2,1080,wander_-6,output margin,SA,28.0,0.0,651.0,0.0,0.0
+georgia,2,1080,wander_-6,output margin,TAb,63.0,4.0,384.0,0.0,0.0
+georgia,2,1080,wander_-6,output margin,TInv,111.0,28.0,443.0,14.0,0.0
+georgia,2,1080,wander_-6,output margin,PR,2.0,0.0,1064.0,0.0,0.0
+georgia,2,1080,wander_-6,output margin,STD,131.0,27.0,223.0,27.0,0.0
+georgia,2,1080,wander_-6,output margin,"recordings, any label",,,,47.0,3.0
+georgia,2,1080,wander_-6,output margin,"recordings, any label but sinus rhythm",,,,41.0,3.0
+georgia,2,1080,wander_-6,repaired margin,AF,66.0,37.0,973.0,0.0,1.0
+georgia,2,1080,wander_-6,repaired margin,IAVB,25.0,6.0,1030.0,0.0,3.0
+georgia,2,1080,wander_-6,repaired margin,RBBB,53.0,38.0,1012.0,0.0,1.0
+georgia,2,1080,wander_-6,repaired margin,IRBBB,215.0,76.0,623.0,0.0,4.0
+georgia,2,1080,wander_-6,repaired margin,LBBB,21.0,11.0,1054.0,0.0,0.0
+georgia,2,1080,wander_-6,repaired margin,LAnFB,84.0,41.0,880.0,2.0,2.0
+georgia,2,1080,wander_-6,repaired margin,LQRSV,31.0,2.0,964.0,0.0,0.0
+georgia,2,1080,wander_-6,repaired margin,NSIVCB,52.0,9.0,925.0,0.0,1.0
+georgia,2,1080,wander_-6,repaired margin,NSR,787.0,730.0,216.0,4.0,1.0
+georgia,2,1080,wander_-6,repaired margin,PAC,81.0,44.0,727.0,24.0,1.0
+georgia,2,1080,wander_-6,repaired margin,PVC,50.0,27.0,997.0,0.0,2.0
+georgia,2,1080,wander_-6,repaired margin,SB,30.0,17.0,1021.0,2.0,0.0
+georgia,2,1080,wander_-6,repaired margin,STach,116.0,97.0,937.0,2.0,0.0
+georgia,2,1080,wander_-6,repaired margin,SA,28.0,3.0,964.0,0.0,2.0
+georgia,2,1080,wander_-6,repaired margin,TAb,63.0,13.0,856.0,0.0,0.0
+georgia,2,1080,wander_-6,repaired margin,TInv,111.0,21.0,719.0,10.0,2.0
+georgia,2,1080,wander_-6,repaired margin,PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,wander_-6,repaired margin,STD,131.0,33.0,691.0,41.0,1.0
+georgia,2,1080,wander_-6,repaired margin,"recordings, any label",,,,60.0,18.0
+georgia,2,1080,wander_-6,repaired margin,"recordings, any label but sinus rhythm",,,,58.0,17.0
+georgia,2,1080,wander_-6,"output margin, each kind",AF,66.0,16.0,891.0,0.0,2.0
+georgia,2,1080,wander_-6,"output margin, each kind",IAVB,25.0,3.0,948.0,0.0,0.0
+georgia,2,1080,wander_-6,"output margin, each kind",RBBB,53.0,39.0,995.0,1.0,0.0
+georgia,2,1080,wander_-6,"output margin, each kind",IRBBB,215.0,117.0,426.0,2.0,0.0
+georgia,2,1080,wander_-6,"output margin, each kind",LBBB,21.0,13.0,1050.0,0.0,0.0
+georgia,2,1080,wander_-6,"output margin, each kind",LAnFB,84.0,54.0,894.0,2.0,0.0
+georgia,2,1080,wander_-6,"output margin, each kind",LQRSV,31.0,1.0,890.0,0.0,4.0
+georgia,2,1080,wander_-6,"output margin, each kind",NSIVCB,52.0,9.0,833.0,1.0,2.0
+georgia,2,1080,wander_-6,"output margin, each kind",NSR,787.0,714.0,81.0,16.0,0.0
+georgia,2,1080,wander_-6,"output margin, each kind",PAC,81.0,19.0,354.0,7.0,3.0
+georgia,2,1080,wander_-6,"output margin, each kind",PVC,50.0,21.0,938.0,0.0,4.0
+georgia,2,1080,wander_-6,"output margin, each kind",SB,30.0,23.0,926.0,3.0,0.0
+georgia,2,1080,wander_-6,"output margin, each kind",STach,116.0,93.0,911.0,1.0,0.0
+georgia,2,1080,wander_-6,"output margin, each kind",SA,28.0,1.0,893.0,0.0,3.0
+georgia,2,1080,wander_-6,"output margin, each kind",TAb,63.0,10.0,553.0,0.0,0.0
+georgia,2,1080,wander_-6,"output margin, each kind",TInv,111.0,40.0,575.0,34.0,1.0
+georgia,2,1080,wander_-6,"output margin, each kind",PR,2.0,0.0,1072.0,0.0,0.0
+georgia,2,1080,wander_-6,"output margin, each kind",STD,131.0,46.0,363.0,45.0,0.0
+georgia,2,1080,wander_-6,"output margin, each kind","recordings, any label",,,,90.0,18.0
+georgia,2,1080,wander_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,76.0,18.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",AF,66.0,44.0,990.0,0.0,1.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",IAVB,25.0,7.0,1038.0,0.0,3.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",RBBB,53.0,38.0,1017.0,0.0,1.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",IRBBB,215.0,97.0,721.0,0.0,6.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",LBBB,21.0,13.0,1054.0,0.0,0.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",LAnFB,84.0,48.0,917.0,4.0,2.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",LQRSV,31.0,2.0,1007.0,1.0,4.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",NSIVCB,52.0,14.0,979.0,0.0,2.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",NSR,787.0,750.0,239.0,6.0,1.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",PAC,81.0,47.0,806.0,29.0,1.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",PVC,50.0,29.0,1019.0,0.0,4.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",SB,30.0,22.0,1028.0,2.0,0.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",STach,116.0,103.0,943.0,2.0,0.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",SA,28.0,6.0,1010.0,0.0,5.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",TAb,63.0,18.0,908.0,2.0,0.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",TInv,111.0,28.0,800.0,22.0,3.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,wander_-6,"repaired margin, each kind",STD,131.0,39.0,761.0,59.0,6.0
+georgia,2,1080,wander_-6,"repaired margin, each kind","recordings, any label",,,,84.0,35.0
+georgia,2,1080,wander_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,82.0,34.0
+georgia,2,1080,wander_-6,no protection,AF,66.0,42.0,1008.0,6.0,24.0
+georgia,2,1080,wander_-6,no protection,IAVB,25.0,8.0,1055.0,0.0,17.0
+georgia,2,1080,wander_-6,no protection,RBBB,53.0,51.0,1022.0,5.0,2.0
+georgia,2,1080,wander_-6,no protection,IRBBB,215.0,210.0,769.0,96.0,5.0
+georgia,2,1080,wander_-6,no protection,LBBB,21.0,16.0,1058.0,1.0,5.0
+georgia,2,1080,wander_-6,no protection,LAnFB,84.0,73.0,986.0,10.0,11.0
+georgia,2,1080,wander_-6,no protection,LQRSV,31.0,14.0,1045.0,4.0,17.0
+georgia,2,1080,wander_-6,no protection,NSIVCB,52.0,34.0,1014.0,14.0,18.0
+georgia,2,1080,wander_-6,no protection,NSR,787.0,772.0,245.0,48.0,15.0
+georgia,2,1080,wander_-6,no protection,PAC,81.0,67.0,823.0,176.0,14.0
+georgia,2,1080,wander_-6,no protection,PVC,50.0,38.0,1009.0,21.0,12.0
+georgia,2,1080,wander_-6,no protection,SB,30.0,28.0,1036.0,14.0,2.0
+georgia,2,1080,wander_-6,no protection,STach,116.0,104.0,955.0,9.0,12.0
+georgia,2,1080,wander_-6,no protection,SA,28.0,12.0,1043.0,9.0,16.0
+georgia,2,1080,wander_-6,no protection,TAb,63.0,47.0,901.0,116.0,16.0
+georgia,2,1080,wander_-6,no protection,TInv,111.0,94.0,800.0,169.0,17.0
+georgia,2,1080,wander_-6,no protection,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,wander_-6,no protection,STD,131.0,115.0,679.0,270.0,16.0
+georgia,2,1080,wander_-6,no protection,"recordings, any label",,,,578.0,180.0
+georgia,2,1080,wander_-6,no protection,"recordings, any label but sinus rhythm",,,,564.0,169.0
+georgia,2,1080,wander_-12,certificate,AF,66.0,19.0,958.0,1.0,1.0
+georgia,2,1080,wander_-12,certificate,IAVB,25.0,1.0,1027.0,0.0,1.0
+georgia,2,1080,wander_-12,certificate,RBBB,53.0,31.0,1016.0,0.0,6.0
+georgia,2,1080,wander_-12,certificate,IRBBB,215.0,87.0,476.0,0.0,1.0
+georgia,2,1080,wander_-12,certificate,LBBB,21.0,8.0,1055.0,0.0,0.0
+georgia,2,1080,wander_-12,certificate,LAnFB,84.0,20.0,862.0,1.0,2.0
+georgia,2,1080,wander_-12,certificate,LQRSV,31.0,0.0,1006.0,0.0,3.0
+georgia,2,1080,wander_-12,certificate,NSIVCB,52.0,13.0,945.0,0.0,0.0
+georgia,2,1080,wander_-12,certificate,NSR,787.0,758.0,203.0,5.0,0.0
+georgia,2,1080,wander_-12,certificate,PAC,81.0,30.0,729.0,2.0,0.0
+georgia,2,1080,wander_-12,certificate,PVC,50.0,24.0,992.0,0.0,3.0
+georgia,2,1080,wander_-12,certificate,SB,30.0,20.0,1008.0,2.0,0.0
+georgia,2,1080,wander_-12,certificate,STach,116.0,77.0,927.0,0.0,0.0
+georgia,2,1080,wander_-12,certificate,SA,28.0,6.0,1008.0,0.0,3.0
+georgia,2,1080,wander_-12,certificate,TAb,63.0,1.0,883.0,0.0,2.0
+georgia,2,1080,wander_-12,certificate,TInv,111.0,19.0,834.0,0.0,6.0
+georgia,2,1080,wander_-12,certificate,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,wander_-12,certificate,STD,131.0,24.0,688.0,0.0,1.0
+georgia,2,1080,wander_-12,certificate,"recordings, any label",,,,11.0,28.0
+georgia,2,1080,wander_-12,certificate,"recordings, any label but sinus rhythm",,,,6.0,28.0
+georgia,2,1080,wander_-12,without evidence term,AF,66.0,14.0,958.0,0.0,1.0
+georgia,2,1080,wander_-12,without evidence term,IAVB,25.0,0.0,1025.0,0.0,1.0
+georgia,2,1080,wander_-12,without evidence term,RBBB,53.0,28.0,1014.0,0.0,5.0
+georgia,2,1080,wander_-12,without evidence term,IRBBB,215.0,71.0,365.0,1.0,0.0
+georgia,2,1080,wander_-12,without evidence term,LBBB,21.0,5.0,1055.0,0.0,0.0
+georgia,2,1080,wander_-12,without evidence term,LAnFB,84.0,11.0,770.0,0.0,0.0
+georgia,2,1080,wander_-12,without evidence term,LQRSV,31.0,0.0,997.0,0.0,5.0
+georgia,2,1080,wander_-12,without evidence term,NSIVCB,52.0,9.0,920.0,0.0,0.0
+georgia,2,1080,wander_-12,without evidence term,NSR,787.0,753.0,182.0,7.0,0.0
+georgia,2,1080,wander_-12,without evidence term,PAC,81.0,25.0,680.0,2.0,1.0
+georgia,2,1080,wander_-12,without evidence term,PVC,50.0,21.0,990.0,0.0,2.0
+georgia,2,1080,wander_-12,without evidence term,SB,30.0,17.0,1004.0,2.0,0.0
+georgia,2,1080,wander_-12,without evidence term,STach,116.0,70.0,922.0,0.0,0.0
+georgia,2,1080,wander_-12,without evidence term,SA,28.0,2.0,992.0,0.0,2.0
+georgia,2,1080,wander_-12,without evidence term,TAb,63.0,0.0,838.0,0.0,1.0
+georgia,2,1080,wander_-12,without evidence term,TInv,111.0,14.0,800.0,0.0,6.0
+georgia,2,1080,wander_-12,without evidence term,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,wander_-12,without evidence term,STD,131.0,16.0,592.0,0.0,0.0
+georgia,2,1080,wander_-12,without evidence term,"recordings, any label",,,,12.0,23.0
+georgia,2,1080,wander_-12,without evidence term,"recordings, any label but sinus rhythm",,,,5.0,23.0
+georgia,2,1080,wander_-12,one view per electrode,AF,66.0,0.0,982.0,0.0,1.0
+georgia,2,1080,wander_-12,one view per electrode,IAVB,25.0,0.0,1033.0,0.0,2.0
+georgia,2,1080,wander_-12,one view per electrode,RBBB,53.0,6.0,1016.0,0.0,4.0
+georgia,2,1080,wander_-12,one view per electrode,IRBBB,215.0,87.0,205.0,0.0,0.0
+georgia,2,1080,wander_-12,one view per electrode,LBBB,21.0,2.0,1055.0,0.0,2.0
+georgia,2,1080,wander_-12,one view per electrode,LAnFB,84.0,6.0,829.0,0.0,1.0
+georgia,2,1080,wander_-12,one view per electrode,LQRSV,31.0,0.0,989.0,0.0,1.0
+georgia,2,1080,wander_-12,one view per electrode,NSIVCB,52.0,3.0,728.0,0.0,0.0
+georgia,2,1080,wander_-12,one view per electrode,NSR,787.0,700.0,51.0,1.0,0.0
+georgia,2,1080,wander_-12,one view per electrode,PAC,81.0,19.0,194.0,1.0,1.0
+georgia,2,1080,wander_-12,one view per electrode,PVC,50.0,7.0,799.0,0.0,1.0
+georgia,2,1080,wander_-12,one view per electrode,SB,30.0,2.0,926.0,0.0,0.0
+georgia,2,1080,wander_-12,one view per electrode,STach,116.0,6.0,933.0,0.0,1.0
+georgia,2,1080,wander_-12,one view per electrode,SA,28.0,1.0,926.0,0.0,1.0
+georgia,2,1080,wander_-12,one view per electrode,TAb,63.0,0.0,726.0,0.0,1.0
+georgia,2,1080,wander_-12,one view per electrode,TInv,111.0,9.0,441.0,0.0,4.0
+georgia,2,1080,wander_-12,one view per electrode,PR,2.0,0.0,1076.0,0.0,2.0
+georgia,2,1080,wander_-12,one view per electrode,STD,131.0,19.0,175.0,0.0,2.0
+georgia,2,1080,wander_-12,one view per electrode,"recordings, any label",,,,2.0,22.0
+georgia,2,1080,wander_-12,one view per electrode,"recordings, any label but sinus rhythm",,,,1.0,22.0
+georgia,2,1080,wander_-12,output margin,AF,66.0,0.0,657.0,0.0,3.0
+georgia,2,1080,wander_-12,output margin,IAVB,25.0,0.0,680.0,0.0,1.0
+georgia,2,1080,wander_-12,output margin,RBBB,53.0,22.0,773.0,0.0,0.0
+georgia,2,1080,wander_-12,output margin,IRBBB,215.0,65.0,109.0,4.0,0.0
+georgia,2,1080,wander_-12,output margin,LBBB,21.0,4.0,932.0,0.0,0.0
+georgia,2,1080,wander_-12,output margin,LAnFB,84.0,27.0,719.0,1.0,2.0
+georgia,2,1080,wander_-12,output margin,LQRSV,31.0,0.0,668.0,0.0,3.0
+georgia,2,1080,wander_-12,output margin,NSIVCB,52.0,6.0,424.0,2.0,2.0
+georgia,2,1080,wander_-12,output margin,NSR,787.0,542.0,13.0,10.0,0.0
+georgia,2,1080,wander_-12,output margin,PAC,81.0,7.0,54.0,3.0,1.0
+georgia,2,1080,wander_-12,output margin,PVC,50.0,10.0,666.0,0.0,1.0
+georgia,2,1080,wander_-12,output margin,SB,30.0,7.0,688.0,6.0,1.0
+georgia,2,1080,wander_-12,output margin,STach,116.0,27.0,765.0,0.0,2.0
+georgia,2,1080,wander_-12,output margin,SA,28.0,0.0,491.0,0.0,5.0
+georgia,2,1080,wander_-12,output margin,TAb,63.0,1.0,143.0,0.0,1.0
+georgia,2,1080,wander_-12,output margin,TInv,111.0,21.0,167.0,17.0,1.0
+georgia,2,1080,wander_-12,output margin,PR,2.0,0.0,1024.0,0.0,0.0
+georgia,2,1080,wander_-12,output margin,STD,131.0,22.0,86.0,43.0,0.0
+georgia,2,1080,wander_-12,output margin,"recordings, any label",,,,77.0,22.0
+georgia,2,1080,wander_-12,output margin,"recordings, any label but sinus rhythm",,,,67.0,22.0
+georgia,2,1080,wander_-12,repaired margin,AF,66.0,37.0,978.0,0.0,4.0
+georgia,2,1080,wander_-12,repaired margin,IAVB,25.0,6.0,1024.0,0.0,3.0
+georgia,2,1080,wander_-12,repaired margin,RBBB,53.0,36.0,1001.0,0.0,1.0
+georgia,2,1080,wander_-12,repaired margin,IRBBB,215.0,78.0,608.0,1.0,5.0
+georgia,2,1080,wander_-12,repaired margin,LBBB,21.0,10.0,1053.0,0.0,0.0
+georgia,2,1080,wander_-12,repaired margin,LAnFB,84.0,37.0,855.0,2.0,1.0
+georgia,2,1080,wander_-12,repaired margin,LQRSV,31.0,1.0,951.0,0.0,3.0
+georgia,2,1080,wander_-12,repaired margin,NSIVCB,52.0,14.0,874.0,0.0,0.0
+georgia,2,1080,wander_-12,repaired margin,NSR,787.0,702.0,204.0,4.0,0.0
+georgia,2,1080,wander_-12,repaired margin,PAC,81.0,35.0,731.0,41.0,0.0
+georgia,2,1080,wander_-12,repaired margin,PVC,50.0,28.0,1001.0,0.0,4.0
+georgia,2,1080,wander_-12,repaired margin,SB,30.0,16.0,992.0,1.0,0.0
+georgia,2,1080,wander_-12,repaired margin,STach,116.0,87.0,934.0,1.0,3.0
+georgia,2,1080,wander_-12,repaired margin,SA,28.0,4.0,941.0,1.0,1.0
+georgia,2,1080,wander_-12,repaired margin,TAb,63.0,10.0,857.0,2.0,1.0
+georgia,2,1080,wander_-12,repaired margin,TInv,111.0,19.0,712.0,10.0,4.0
+georgia,2,1080,wander_-12,repaired margin,PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,wander_-12,repaired margin,STD,131.0,32.0,697.0,75.0,1.0
+georgia,2,1080,wander_-12,repaired margin,"recordings, any label",,,,96.0,28.0
+georgia,2,1080,wander_-12,repaired margin,"recordings, any label but sinus rhythm",,,,93.0,28.0
+georgia,2,1080,wander_-12,"output margin, each kind",AF,66.0,1.0,850.0,1.0,7.0
+georgia,2,1080,wander_-12,"output margin, each kind",IAVB,25.0,1.0,884.0,0.0,4.0
+georgia,2,1080,wander_-12,"output margin, each kind",RBBB,53.0,26.0,891.0,0.0,0.0
+georgia,2,1080,wander_-12,"output margin, each kind",IRBBB,215.0,116.0,220.0,24.0,0.0
+georgia,2,1080,wander_-12,"output margin, each kind",LBBB,21.0,6.0,1028.0,0.0,1.0
+georgia,2,1080,wander_-12,"output margin, each kind",LAnFB,84.0,42.0,817.0,2.0,2.0
+georgia,2,1080,wander_-12,"output margin, each kind",LQRSV,31.0,0.0,843.0,0.0,10.0
+georgia,2,1080,wander_-12,"output margin, each kind",NSIVCB,52.0,10.0,622.0,5.0,5.0
+georgia,2,1080,wander_-12,"output margin, each kind",NSR,787.0,654.0,30.0,32.0,0.0
+georgia,2,1080,wander_-12,"output margin, each kind",PAC,81.0,13.0,205.0,10.0,6.0
+georgia,2,1080,wander_-12,"output margin, each kind",PVC,50.0,12.0,821.0,1.0,7.0
+georgia,2,1080,wander_-12,"output margin, each kind",SB,30.0,11.0,798.0,12.0,3.0
+georgia,2,1080,wander_-12,"output margin, each kind",STach,116.0,46.0,873.0,1.0,3.0
+georgia,2,1080,wander_-12,"output margin, each kind",SA,28.0,1.0,801.0,0.0,8.0
+georgia,2,1080,wander_-12,"output margin, each kind",TAb,63.0,2.0,342.0,1.0,1.0
+georgia,2,1080,wander_-12,"output margin, each kind",TInv,111.0,39.0,291.0,39.0,3.0
+georgia,2,1080,wander_-12,"output margin, each kind",PR,2.0,0.0,1060.0,0.0,0.0
+georgia,2,1080,wander_-12,"output margin, each kind",STD,131.0,51.0,160.0,104.0,2.0
+georgia,2,1080,wander_-12,"output margin, each kind","recordings, any label",,,,195.0,53.0
+georgia,2,1080,wander_-12,"output margin, each kind","recordings, any label but sinus rhythm",,,,168.0,53.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",AF,66.0,39.0,998.0,0.0,5.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",IAVB,25.0,9.0,1033.0,0.0,5.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",RBBB,53.0,38.0,1013.0,1.0,2.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",IRBBB,215.0,97.0,716.0,3.0,7.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",LBBB,21.0,11.0,1054.0,0.0,0.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",LAnFB,84.0,48.0,909.0,3.0,2.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",LQRSV,31.0,2.0,996.0,0.0,4.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",NSIVCB,52.0,18.0,958.0,1.0,1.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",NSR,787.0,728.0,228.0,7.0,0.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",PAC,81.0,40.0,799.0,53.0,0.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",PVC,50.0,30.0,1022.0,0.0,5.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",SB,30.0,18.0,1014.0,4.0,0.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",STach,116.0,93.0,942.0,1.0,4.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",SA,28.0,6.0,991.0,1.0,3.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",TAb,63.0,17.0,929.0,2.0,3.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",TInv,111.0,25.0,778.0,20.0,4.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,wander_-12,"repaired margin, each kind",STD,131.0,41.0,760.0,86.0,1.0
+georgia,2,1080,wander_-12,"repaired margin, each kind","recordings, any label",,,,111.0,43.0
+georgia,2,1080,wander_-12,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,107.0,43.0
+georgia,2,1080,wander_-12,no protection,AF,66.0,18.0,1004.0,10.0,48.0
+georgia,2,1080,wander_-12,no protection,IAVB,25.0,3.0,1055.0,0.0,22.0
+georgia,2,1080,wander_-12,no protection,RBBB,53.0,46.0,1020.0,7.0,7.0
+georgia,2,1080,wander_-12,no protection,IRBBB,215.0,212.0,595.0,270.0,3.0
+georgia,2,1080,wander_-12,no protection,LBBB,21.0,11.0,1059.0,0.0,10.0
+georgia,2,1080,wander_-12,no protection,LAnFB,84.0,59.0,984.0,12.0,25.0
+georgia,2,1080,wander_-12,no protection,LQRSV,31.0,4.0,1044.0,5.0,27.0
+georgia,2,1080,wander_-12,no protection,NSIVCB,52.0,30.0,970.0,58.0,22.0
+georgia,2,1080,wander_-12,no protection,NSR,787.0,754.0,182.0,111.0,33.0
+georgia,2,1080,wander_-12,no protection,PAC,81.0,60.0,653.0,346.0,21.0
+georgia,2,1080,wander_-12,no protection,PVC,50.0,33.0,973.0,57.0,17.0
+georgia,2,1080,wander_-12,no protection,SB,30.0,17.0,986.0,64.0,13.0
+georgia,2,1080,wander_-12,no protection,STach,116.0,69.0,961.0,3.0,47.0
+georgia,2,1080,wander_-12,no protection,SA,28.0,8.0,1040.0,12.0,20.0
+georgia,2,1080,wander_-12,no protection,TAb,63.0,40.0,864.0,153.0,23.0
+georgia,2,1080,wander_-12,no protection,TInv,111.0,92.0,640.0,329.0,19.0
+georgia,2,1080,wander_-12,no protection,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,wander_-12,no protection,STD,131.0,115.0,459.0,490.0,16.0
+georgia,2,1080,wander_-12,no protection,"recordings, any label",,,,869.0,297.0
+georgia,2,1080,wander_-12,no protection,"recordings, any label but sinus rhythm",,,,851.0,274.0
+georgia,2,1080,pulse_12,certificate,AF,66.0,23.0,907.0,1.0,0.0
+georgia,2,1080,pulse_12,certificate,IAVB,25.0,3.0,1000.0,0.0,1.0
+georgia,2,1080,pulse_12,certificate,RBBB,53.0,35.0,1014.0,0.0,3.0
+georgia,2,1080,pulse_12,certificate,IRBBB,215.0,79.0,580.0,0.0,0.0
+georgia,2,1080,pulse_12,certificate,LBBB,21.0,7.0,1053.0,0.0,0.0
+georgia,2,1080,pulse_12,certificate,LAnFB,84.0,22.0,782.0,0.0,0.0
+georgia,2,1080,pulse_12,certificate,LQRSV,31.0,1.0,943.0,0.0,1.0
+georgia,2,1080,pulse_12,certificate,NSIVCB,52.0,14.0,917.0,0.0,0.0
+georgia,2,1080,pulse_12,certificate,NSR,787.0,721.0,212.0,3.0,0.0
+georgia,2,1080,pulse_12,certificate,PAC,81.0,26.0,789.0,0.0,0.0
+georgia,2,1080,pulse_12,certificate,PVC,50.0,26.0,982.0,0.0,1.0
+georgia,2,1080,pulse_12,certificate,SB,30.0,20.0,995.0,0.0,0.0
+georgia,2,1080,pulse_12,certificate,STach,116.0,87.0,916.0,2.0,0.0
+georgia,2,1080,pulse_12,certificate,SA,28.0,6.0,989.0,0.0,2.0
+georgia,2,1080,pulse_12,certificate,TAb,63.0,3.0,868.0,0.0,0.0
+georgia,2,1080,pulse_12,certificate,TInv,111.0,22.0,824.0,1.0,2.0
+georgia,2,1080,pulse_12,certificate,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,pulse_12,certificate,STD,131.0,19.0,723.0,0.0,2.0
+georgia,2,1080,pulse_12,certificate,"recordings, any label",,,,7.0,14.0
+georgia,2,1080,pulse_12,certificate,"recordings, any label but sinus rhythm",,,,4.0,14.0
+georgia,2,1080,pulse_12,without evidence term,AF,66.0,20.0,893.0,1.0,0.0
+georgia,2,1080,pulse_12,without evidence term,IAVB,25.0,2.0,997.0,0.0,1.0
+georgia,2,1080,pulse_12,without evidence term,RBBB,53.0,38.0,1013.0,0.0,2.0
+georgia,2,1080,pulse_12,without evidence term,IRBBB,215.0,77.0,547.0,0.0,0.0
+georgia,2,1080,pulse_12,without evidence term,LBBB,21.0,5.0,1052.0,0.0,0.0
+georgia,2,1080,pulse_12,without evidence term,LAnFB,84.0,19.0,753.0,0.0,3.0
+georgia,2,1080,pulse_12,without evidence term,LQRSV,31.0,1.0,932.0,0.0,1.0
+georgia,2,1080,pulse_12,without evidence term,NSIVCB,52.0,14.0,911.0,0.0,0.0
+georgia,2,1080,pulse_12,without evidence term,NSR,787.0,725.0,209.0,4.0,0.0
+georgia,2,1080,pulse_12,without evidence term,PAC,81.0,26.0,767.0,1.0,0.0
+georgia,2,1080,pulse_12,without evidence term,PVC,50.0,26.0,978.0,0.0,2.0
+georgia,2,1080,pulse_12,without evidence term,SB,30.0,21.0,992.0,0.0,0.0
+georgia,2,1080,pulse_12,without evidence term,STach,116.0,86.0,911.0,1.0,0.0
+georgia,2,1080,pulse_12,without evidence term,SA,28.0,6.0,977.0,0.0,2.0
+georgia,2,1080,pulse_12,without evidence term,TAb,63.0,2.0,850.0,0.0,0.0
+georgia,2,1080,pulse_12,without evidence term,TInv,111.0,19.0,818.0,1.0,2.0
+georgia,2,1080,pulse_12,without evidence term,PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,pulse_12,without evidence term,STD,131.0,18.0,706.0,0.0,1.0
+georgia,2,1080,pulse_12,without evidence term,"recordings, any label",,,,8.0,15.0
+georgia,2,1080,pulse_12,without evidence term,"recordings, any label but sinus rhythm",,,,4.0,15.0
+georgia,2,1080,pulse_12,one view per electrode,AF,66.0,29.0,940.0,1.0,0.0
+georgia,2,1080,pulse_12,one view per electrode,IAVB,25.0,3.0,1009.0,0.0,1.0
+georgia,2,1080,pulse_12,one view per electrode,RBBB,53.0,37.0,1012.0,0.0,2.0
+georgia,2,1080,pulse_12,one view per electrode,IRBBB,215.0,95.0,681.0,0.0,1.0
+georgia,2,1080,pulse_12,one view per electrode,LBBB,21.0,9.0,1054.0,0.0,0.0
+georgia,2,1080,pulse_12,one view per electrode,LAnFB,84.0,28.0,854.0,0.0,0.0
+georgia,2,1080,pulse_12,one view per electrode,LQRSV,31.0,1.0,965.0,0.0,1.0
+georgia,2,1080,pulse_12,one view per electrode,NSIVCB,52.0,18.0,929.0,1.0,0.0
+georgia,2,1080,pulse_12,one view per electrode,NSR,787.0,732.0,225.0,1.0,0.0
+georgia,2,1080,pulse_12,one view per electrode,PAC,81.0,29.0,831.0,0.0,0.0
+georgia,2,1080,pulse_12,one view per electrode,PVC,50.0,27.0,997.0,0.0,0.0
+georgia,2,1080,pulse_12,one view per electrode,SB,30.0,23.0,1007.0,1.0,0.0
+georgia,2,1080,pulse_12,one view per electrode,STach,116.0,90.0,926.0,0.0,0.0
+georgia,2,1080,pulse_12,one view per electrode,SA,28.0,7.0,1004.0,0.0,0.0
+georgia,2,1080,pulse_12,one view per electrode,TAb,63.0,10.0,901.0,0.0,0.0
+georgia,2,1080,pulse_12,one view per electrode,TInv,111.0,28.0,835.0,2.0,1.0
+georgia,2,1080,pulse_12,one view per electrode,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,pulse_12,one view per electrode,STD,131.0,26.0,774.0,0.0,1.0
+georgia,2,1080,pulse_12,one view per electrode,"recordings, any label",,,,6.0,9.0
+georgia,2,1080,pulse_12,one view per electrode,"recordings, any label but sinus rhythm",,,,5.0,9.0
+georgia,2,1080,pulse_12,output margin,AF,66.0,30.0,893.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,IAVB,25.0,4.0,853.0,1.0,0.0
+georgia,2,1080,pulse_12,output margin,RBBB,53.0,41.0,1002.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,IRBBB,215.0,76.0,532.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,LBBB,21.0,15.0,1045.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,LAnFB,84.0,52.0,884.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,LQRSV,31.0,0.0,728.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,NSIVCB,52.0,7.0,766.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,NSR,787.0,668.0,132.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,PAC,81.0,9.0,483.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,PVC,50.0,22.0,926.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,SB,30.0,15.0,945.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,STach,116.0,94.0,899.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,SA,28.0,2.0,787.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,TAb,63.0,0.0,657.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,TInv,111.0,15.0,744.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,PR,2.0,0.0,1064.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,STD,131.0,7.0,618.0,0.0,0.0
+georgia,2,1080,pulse_12,output margin,"recordings, any label",,,,1.0,0.0
+georgia,2,1080,pulse_12,output margin,"recordings, any label but sinus rhythm",,,,1.0,0.0
+georgia,2,1080,pulse_12,repaired margin,AF,66.0,38.0,977.0,0.0,0.0
+georgia,2,1080,pulse_12,repaired margin,IAVB,25.0,7.0,1023.0,1.0,1.0
+georgia,2,1080,pulse_12,repaired margin,RBBB,53.0,40.0,1016.0,0.0,0.0
+georgia,2,1080,pulse_12,repaired margin,IRBBB,215.0,84.0,644.0,0.0,3.0
+georgia,2,1080,pulse_12,repaired margin,LBBB,21.0,11.0,1054.0,0.0,0.0
+georgia,2,1080,pulse_12,repaired margin,LAnFB,84.0,40.0,890.0,0.0,1.0
+georgia,2,1080,pulse_12,repaired margin,LQRSV,31.0,4.0,979.0,0.0,0.0
+georgia,2,1080,pulse_12,repaired margin,NSIVCB,52.0,16.0,910.0,0.0,0.0
+georgia,2,1080,pulse_12,repaired margin,NSR,787.0,740.0,223.0,1.0,1.0
+georgia,2,1080,pulse_12,repaired margin,PAC,81.0,37.0,792.0,0.0,1.0
+georgia,2,1080,pulse_12,repaired margin,PVC,50.0,30.0,997.0,0.0,1.0
+georgia,2,1080,pulse_12,repaired margin,SB,30.0,18.0,1022.0,0.0,0.0
+georgia,2,1080,pulse_12,repaired margin,STach,116.0,103.0,938.0,1.0,0.0
+georgia,2,1080,pulse_12,repaired margin,SA,28.0,4.0,962.0,0.0,1.0
+georgia,2,1080,pulse_12,repaired margin,TAb,63.0,11.0,907.0,0.0,2.0
+georgia,2,1080,pulse_12,repaired margin,TInv,111.0,17.0,773.0,0.0,1.0
+georgia,2,1080,pulse_12,repaired margin,PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,pulse_12,repaired margin,STD,131.0,31.0,754.0,0.0,2.0
+georgia,2,1080,pulse_12,repaired margin,"recordings, any label",,,,3.0,12.0
+georgia,2,1080,pulse_12,repaired margin,"recordings, any label but sinus rhythm",,,,2.0,11.0
+georgia,2,1080,pulse_12,"output margin, each kind",AF,66.0,42.0,927.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",IAVB,25.0,8.0,919.0,1.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",RBBB,53.0,44.0,1011.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",IRBBB,215.0,102.0,667.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",LBBB,21.0,18.0,1052.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",LAnFB,84.0,62.0,917.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",LQRSV,31.0,3.0,859.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",NSIVCB,52.0,15.0,874.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",NSR,787.0,722.0,175.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",PAC,81.0,15.0,731.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",PVC,50.0,24.0,1000.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",SB,30.0,17.0,983.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",STach,116.0,103.0,918.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",SA,28.0,3.0,930.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",TAb,63.0,1.0,800.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",TInv,111.0,24.0,826.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",PR,2.0,0.0,1075.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind",STD,131.0,24.0,748.0,0.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind","recordings, any label",,,,1.0,0.0
+georgia,2,1080,pulse_12,"output margin, each kind","recordings, any label but sinus rhythm",,,,1.0,0.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",AF,66.0,43.0,992.0,0.0,2.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",IAVB,25.0,8.0,1035.0,1.0,1.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",RBBB,53.0,42.0,1017.0,0.0,0.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",IRBBB,215.0,105.0,747.0,0.0,5.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",LBBB,21.0,14.0,1054.0,0.0,0.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",LAnFB,84.0,51.0,928.0,0.0,3.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",LQRSV,31.0,4.0,1015.0,0.0,0.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",NSIVCB,52.0,20.0,957.0,0.0,0.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",NSR,787.0,758.0,242.0,1.0,1.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",PAC,81.0,49.0,869.0,1.0,1.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",PVC,50.0,31.0,1019.0,0.0,1.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",SB,30.0,21.0,1034.0,0.0,0.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",STach,116.0,105.0,943.0,1.0,0.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",SA,28.0,9.0,1012.0,0.0,2.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",TAb,63.0,19.0,958.0,0.0,2.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",TInv,111.0,23.0,857.0,1.0,4.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,pulse_12,"repaired margin, each kind",STD,131.0,43.0,824.0,0.0,4.0
+georgia,2,1080,pulse_12,"repaired margin, each kind","recordings, any label",,,,5.0,18.0
+georgia,2,1080,pulse_12,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,4.0,18.0
+georgia,2,1080,pulse_12,no protection,AF,66.0,64.0,1007.0,7.0,2.0
+georgia,2,1080,pulse_12,no protection,IAVB,25.0,21.0,1051.0,4.0,4.0
+georgia,2,1080,pulse_12,no protection,RBBB,53.0,52.0,1026.0,1.0,1.0
+georgia,2,1080,pulse_12,no protection,IRBBB,215.0,208.0,859.0,6.0,7.0
+georgia,2,1080,pulse_12,no protection,LBBB,21.0,21.0,1058.0,1.0,0.0
+georgia,2,1080,pulse_12,no protection,LAnFB,84.0,84.0,992.0,4.0,0.0
+georgia,2,1080,pulse_12,no protection,LQRSV,31.0,23.0,1046.0,3.0,8.0
+georgia,2,1080,pulse_12,no protection,NSIVCB,52.0,51.0,1019.0,9.0,1.0
+georgia,2,1080,pulse_12,no protection,NSR,787.0,779.0,288.0,5.0,8.0
+georgia,2,1080,pulse_12,no protection,PAC,81.0,80.0,982.0,17.0,1.0
+georgia,2,1080,pulse_12,no protection,PVC,50.0,48.0,1028.0,2.0,2.0
+georgia,2,1080,pulse_12,no protection,SB,30.0,29.0,1049.0,1.0,1.0
+georgia,2,1080,pulse_12,no protection,STach,116.0,116.0,961.0,3.0,0.0
+georgia,2,1080,pulse_12,no protection,SA,28.0,24.0,1052.0,0.0,4.0
+georgia,2,1080,pulse_12,no protection,TAb,63.0,54.0,1006.0,11.0,9.0
+georgia,2,1080,pulse_12,no protection,TInv,111.0,104.0,950.0,19.0,7.0
+georgia,2,1080,pulse_12,no protection,PR,2.0,1.0,1078.0,0.0,1.0
+georgia,2,1080,pulse_12,no protection,STD,131.0,121.0,936.0,13.0,10.0
+georgia,2,1080,pulse_12,no protection,"recordings, any label",,,,99.0,59.0
+georgia,2,1080,pulse_12,no protection,"recordings, any label but sinus rhythm",,,,94.0,53.0
+georgia,2,1080,pulse_0,certificate,AF,66.0,23.0,940.0,1.0,0.0
+georgia,2,1080,pulse_0,certificate,IAVB,25.0,1.0,1011.0,0.0,1.0
+georgia,2,1080,pulse_0,certificate,RBBB,53.0,35.0,1015.0,0.0,2.0
+georgia,2,1080,pulse_0,certificate,IRBBB,215.0,90.0,621.0,2.0,1.0
+georgia,2,1080,pulse_0,certificate,LBBB,21.0,9.0,1054.0,0.0,0.0
+georgia,2,1080,pulse_0,certificate,LAnFB,84.0,25.0,834.0,1.0,2.0
+georgia,2,1080,pulse_0,certificate,LQRSV,31.0,3.0,972.0,0.0,3.0
+georgia,2,1080,pulse_0,certificate,NSIVCB,52.0,18.0,926.0,0.0,0.0
+georgia,2,1080,pulse_0,certificate,NSR,787.0,737.0,225.0,2.0,1.0
+georgia,2,1080,pulse_0,certificate,PAC,81.0,27.0,788.0,0.0,0.0
+georgia,2,1080,pulse_0,certificate,PVC,50.0,28.0,979.0,0.0,2.0
+georgia,2,1080,pulse_0,certificate,SB,30.0,19.0,1009.0,1.0,0.0
+georgia,2,1080,pulse_0,certificate,STach,116.0,83.0,916.0,2.0,0.0
+georgia,2,1080,pulse_0,certificate,SA,28.0,5.0,1011.0,1.0,2.0
+georgia,2,1080,pulse_0,certificate,TAb,63.0,8.0,900.0,0.0,2.0
+georgia,2,1080,pulse_0,certificate,TInv,111.0,22.0,839.0,0.0,3.0
+georgia,2,1080,pulse_0,certificate,PR,2.0,0.0,1078.0,0.0,2.0
+georgia,2,1080,pulse_0,certificate,STD,131.0,23.0,745.0,0.0,2.0
+georgia,2,1080,pulse_0,certificate,"recordings, any label",,,,10.0,22.0
+georgia,2,1080,pulse_0,certificate,"recordings, any label but sinus rhythm",,,,8.0,21.0
+georgia,2,1080,pulse_0,without evidence term,AF,66.0,17.0,925.0,1.0,0.0
+georgia,2,1080,pulse_0,without evidence term,IAVB,25.0,0.0,1008.0,0.0,1.0
+georgia,2,1080,pulse_0,without evidence term,RBBB,53.0,36.0,1013.0,0.0,2.0
+georgia,2,1080,pulse_0,without evidence term,IRBBB,215.0,74.0,546.0,0.0,1.0
+georgia,2,1080,pulse_0,without evidence term,LBBB,21.0,5.0,1053.0,0.0,0.0
+georgia,2,1080,pulse_0,without evidence term,LAnFB,84.0,16.0,741.0,0.0,3.0
+georgia,2,1080,pulse_0,without evidence term,LQRSV,31.0,1.0,938.0,1.0,2.0
+georgia,2,1080,pulse_0,without evidence term,NSIVCB,52.0,16.0,896.0,0.0,0.0
+georgia,2,1080,pulse_0,without evidence term,NSR,787.0,725.0,210.0,4.0,1.0
+georgia,2,1080,pulse_0,without evidence term,PAC,81.0,23.0,724.0,0.0,0.0
+georgia,2,1080,pulse_0,without evidence term,PVC,50.0,26.0,963.0,0.0,2.0
+georgia,2,1080,pulse_0,without evidence term,SB,30.0,19.0,1003.0,0.0,0.0
+georgia,2,1080,pulse_0,without evidence term,STach,116.0,80.0,909.0,2.0,0.0
+georgia,2,1080,pulse_0,without evidence term,SA,28.0,3.0,1001.0,0.0,1.0
+georgia,2,1080,pulse_0,without evidence term,TAb,63.0,4.0,887.0,0.0,0.0
+georgia,2,1080,pulse_0,without evidence term,TInv,111.0,17.0,812.0,0.0,3.0
+georgia,2,1080,pulse_0,without evidence term,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,pulse_0,without evidence term,STD,131.0,19.0,683.0,0.0,0.0
+georgia,2,1080,pulse_0,without evidence term,"recordings, any label",,,,8.0,18.0
+georgia,2,1080,pulse_0,without evidence term,"recordings, any label but sinus rhythm",,,,4.0,17.0
+georgia,2,1080,pulse_0,one view per electrode,AF,66.0,10.0,926.0,0.0,0.0
+georgia,2,1080,pulse_0,one view per electrode,IAVB,25.0,0.0,988.0,0.0,1.0
+georgia,2,1080,pulse_0,one view per electrode,RBBB,53.0,36.0,1008.0,0.0,2.0
+georgia,2,1080,pulse_0,one view per electrode,IRBBB,215.0,94.0,644.0,0.0,1.0
+georgia,2,1080,pulse_0,one view per electrode,LBBB,21.0,7.0,1054.0,0.0,0.0
+georgia,2,1080,pulse_0,one view per electrode,LAnFB,84.0,27.0,845.0,1.0,0.0
+georgia,2,1080,pulse_0,one view per electrode,LQRSV,31.0,4.0,954.0,0.0,1.0
+georgia,2,1080,pulse_0,one view per electrode,NSIVCB,52.0,14.0,888.0,0.0,0.0
+georgia,2,1080,pulse_0,one view per electrode,NSR,787.0,671.0,190.0,2.0,1.0
+georgia,2,1080,pulse_0,one view per electrode,PAC,81.0,22.0,650.0,1.0,0.0
+georgia,2,1080,pulse_0,one view per electrode,PVC,50.0,23.0,969.0,0.0,2.0
+georgia,2,1080,pulse_0,one view per electrode,SB,30.0,15.0,1003.0,0.0,0.0
+georgia,2,1080,pulse_0,one view per electrode,STach,116.0,63.0,925.0,0.0,0.0
+georgia,2,1080,pulse_0,one view per electrode,SA,28.0,4.0,1005.0,0.0,1.0
+georgia,2,1080,pulse_0,one view per electrode,TAb,63.0,6.0,878.0,0.0,1.0
+georgia,2,1080,pulse_0,one view per electrode,TInv,111.0,23.0,742.0,1.0,1.0
+georgia,2,1080,pulse_0,one view per electrode,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,pulse_0,one view per electrode,STD,131.0,28.0,670.0,0.0,1.0
+georgia,2,1080,pulse_0,one view per electrode,"recordings, any label",,,,5.0,14.0
+georgia,2,1080,pulse_0,one view per electrode,"recordings, any label but sinus rhythm",,,,3.0,13.0
+georgia,2,1080,pulse_0,output margin,AF,66.0,25.0,835.0,1.0,0.0
+georgia,2,1080,pulse_0,output margin,IAVB,25.0,3.0,807.0,0.0,0.0
+georgia,2,1080,pulse_0,output margin,RBBB,53.0,42.0,992.0,0.0,0.0
+georgia,2,1080,pulse_0,output margin,IRBBB,215.0,75.0,518.0,0.0,0.0
+georgia,2,1080,pulse_0,output margin,LBBB,21.0,15.0,1044.0,0.0,0.0
+georgia,2,1080,pulse_0,output margin,LAnFB,84.0,53.0,867.0,2.0,0.0
+georgia,2,1080,pulse_0,output margin,LQRSV,31.0,0.0,693.0,0.0,0.0
+georgia,2,1080,pulse_0,output margin,NSIVCB,52.0,8.0,683.0,0.0,1.0
+georgia,2,1080,pulse_0,output margin,NSR,787.0,653.0,98.0,2.0,0.0
+georgia,2,1080,pulse_0,output margin,PAC,81.0,5.0,318.0,0.0,0.0
+georgia,2,1080,pulse_0,output margin,PVC,50.0,20.0,910.0,0.0,0.0
+georgia,2,1080,pulse_0,output margin,SB,30.0,10.0,912.0,0.0,0.0
+georgia,2,1080,pulse_0,output margin,STach,116.0,89.0,876.0,0.0,0.0
+georgia,2,1080,pulse_0,output margin,SA,28.0,1.0,769.0,0.0,0.0
+georgia,2,1080,pulse_0,output margin,TAb,63.0,1.0,570.0,0.0,1.0
+georgia,2,1080,pulse_0,output margin,TInv,111.0,27.0,622.0,7.0,0.0
+georgia,2,1080,pulse_0,output margin,PR,2.0,0.0,1066.0,0.0,0.0
+georgia,2,1080,pulse_0,output margin,STD,131.0,15.0,503.0,1.0,1.0
+georgia,2,1080,pulse_0,output margin,"recordings, any label",,,,13.0,3.0
+georgia,2,1080,pulse_0,output margin,"recordings, any label but sinus rhythm",,,,11.0,3.0
+georgia,2,1080,pulse_0,repaired margin,AF,66.0,45.0,981.0,2.0,0.0
+georgia,2,1080,pulse_0,repaired margin,IAVB,25.0,9.0,1021.0,0.0,0.0
+georgia,2,1080,pulse_0,repaired margin,RBBB,53.0,39.0,1013.0,0.0,0.0
+georgia,2,1080,pulse_0,repaired margin,IRBBB,215.0,85.0,656.0,1.0,3.0
+georgia,2,1080,pulse_0,repaired margin,LBBB,21.0,11.0,1054.0,0.0,0.0
+georgia,2,1080,pulse_0,repaired margin,LAnFB,84.0,41.0,892.0,0.0,4.0
+georgia,2,1080,pulse_0,repaired margin,LQRSV,31.0,1.0,960.0,0.0,0.0
+georgia,2,1080,pulse_0,repaired margin,NSIVCB,52.0,13.0,910.0,0.0,0.0
+georgia,2,1080,pulse_0,repaired margin,NSR,787.0,731.0,222.0,2.0,0.0
+georgia,2,1080,pulse_0,repaired margin,PAC,81.0,32.0,785.0,0.0,0.0
+georgia,2,1080,pulse_0,repaired margin,PVC,50.0,31.0,990.0,0.0,1.0
+georgia,2,1080,pulse_0,repaired margin,SB,30.0,15.0,1016.0,0.0,0.0
+georgia,2,1080,pulse_0,repaired margin,STach,116.0,99.0,943.0,1.0,0.0
+georgia,2,1080,pulse_0,repaired margin,SA,28.0,2.0,967.0,0.0,2.0
+georgia,2,1080,pulse_0,repaired margin,TAb,63.0,17.0,901.0,0.0,2.0
+georgia,2,1080,pulse_0,repaired margin,TInv,111.0,11.0,777.0,2.0,0.0
+georgia,2,1080,pulse_0,repaired margin,PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,pulse_0,repaired margin,STD,131.0,23.0,751.0,0.0,1.0
+georgia,2,1080,pulse_0,repaired margin,"recordings, any label",,,,8.0,11.0
+georgia,2,1080,pulse_0,repaired margin,"recordings, any label but sinus rhythm",,,,6.0,11.0
+georgia,2,1080,pulse_0,"output margin, each kind",AF,66.0,34.0,903.0,1.0,0.0
+georgia,2,1080,pulse_0,"output margin, each kind",IAVB,25.0,8.0,897.0,0.0,0.0
+georgia,2,1080,pulse_0,"output margin, each kind",RBBB,53.0,44.0,1007.0,0.0,0.0
+georgia,2,1080,pulse_0,"output margin, each kind",IRBBB,215.0,108.0,645.0,1.0,1.0
+georgia,2,1080,pulse_0,"output margin, each kind",LBBB,21.0,18.0,1051.0,1.0,0.0
+georgia,2,1080,pulse_0,"output margin, each kind",LAnFB,84.0,62.0,911.0,4.0,1.0
+georgia,2,1080,pulse_0,"output margin, each kind",LQRSV,31.0,0.0,834.0,0.0,0.0
+georgia,2,1080,pulse_0,"output margin, each kind",NSIVCB,52.0,15.0,833.0,0.0,2.0
+georgia,2,1080,pulse_0,"output margin, each kind",NSR,787.0,698.0,145.0,6.0,0.0
+georgia,2,1080,pulse_0,"output margin, each kind",PAC,81.0,13.0,552.0,1.0,1.0
+georgia,2,1080,pulse_0,"output margin, each kind",PVC,50.0,23.0,980.0,0.0,1.0
+georgia,2,1080,pulse_0,"output margin, each kind",SB,30.0,17.0,959.0,0.0,0.0
+georgia,2,1080,pulse_0,"output margin, each kind",STach,116.0,96.0,901.0,1.0,0.0
+georgia,2,1080,pulse_0,"output margin, each kind",SA,28.0,2.0,920.0,0.0,0.0
+georgia,2,1080,pulse_0,"output margin, each kind",TAb,63.0,6.0,737.0,2.0,3.0
+georgia,2,1080,pulse_0,"output margin, each kind",TInv,111.0,42.0,720.0,14.0,3.0
+georgia,2,1080,pulse_0,"output margin, each kind",PR,2.0,0.0,1073.0,0.0,0.0
+georgia,2,1080,pulse_0,"output margin, each kind",STD,131.0,34.0,634.0,1.0,1.0
+georgia,2,1080,pulse_0,"output margin, each kind","recordings, any label",,,,32.0,13.0
+georgia,2,1080,pulse_0,"output margin, each kind","recordings, any label but sinus rhythm",,,,26.0,13.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",AF,66.0,48.0,999.0,2.0,0.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",IAVB,25.0,12.0,1029.0,0.0,0.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",RBBB,53.0,41.0,1019.0,0.0,0.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",IRBBB,215.0,105.0,745.0,2.0,6.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",LBBB,21.0,12.0,1054.0,0.0,0.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",LAnFB,84.0,50.0,934.0,0.0,5.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",LQRSV,31.0,2.0,1002.0,0.0,1.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",NSIVCB,52.0,19.0,969.0,0.0,0.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",NSR,787.0,744.0,242.0,4.0,2.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",PAC,81.0,38.0,878.0,1.0,1.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",PVC,50.0,31.0,1016.0,0.0,3.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",SB,30.0,18.0,1025.0,1.0,0.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",STach,116.0,103.0,945.0,1.0,1.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",SA,28.0,2.0,1012.0,0.0,3.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",TAb,63.0,18.0,942.0,1.0,4.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",TInv,111.0,21.0,865.0,2.0,2.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,pulse_0,"repaired margin, each kind",STD,131.0,30.0,848.0,0.0,2.0
+georgia,2,1080,pulse_0,"repaired margin, each kind","recordings, any label",,,,14.0,26.0
+georgia,2,1080,pulse_0,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,10.0,25.0
+georgia,2,1080,pulse_0,no protection,AF,66.0,55.0,1004.0,10.0,11.0
+georgia,2,1080,pulse_0,no protection,IAVB,25.0,13.0,1049.0,6.0,12.0
+georgia,2,1080,pulse_0,no protection,RBBB,53.0,50.0,1026.0,1.0,3.0
+georgia,2,1080,pulse_0,no protection,IRBBB,215.0,196.0,834.0,31.0,19.0
+georgia,2,1080,pulse_0,no protection,LBBB,21.0,20.0,1057.0,2.0,1.0
+georgia,2,1080,pulse_0,no protection,LAnFB,84.0,77.0,986.0,10.0,7.0
+georgia,2,1080,pulse_0,no protection,LQRSV,31.0,17.0,1038.0,11.0,14.0
+georgia,2,1080,pulse_0,no protection,NSIVCB,52.0,41.0,1005.0,23.0,11.0
+georgia,2,1080,pulse_0,no protection,NSR,787.0,763.0,275.0,18.0,24.0
+georgia,2,1080,pulse_0,no protection,PAC,81.0,68.0,931.0,68.0,13.0
+georgia,2,1080,pulse_0,no protection,PVC,50.0,42.0,1021.0,9.0,8.0
+georgia,2,1080,pulse_0,no protection,SB,30.0,28.0,1043.0,7.0,2.0
+georgia,2,1080,pulse_0,no protection,STach,116.0,108.0,951.0,13.0,8.0
+georgia,2,1080,pulse_0,no protection,SA,28.0,16.0,1043.0,9.0,12.0
+georgia,2,1080,pulse_0,no protection,TAb,63.0,45.0,965.0,52.0,18.0
+georgia,2,1080,pulse_0,no protection,TInv,111.0,93.0,885.0,84.0,18.0
+georgia,2,1080,pulse_0,no protection,PR,2.0,1.0,1078.0,0.0,1.0
+georgia,2,1080,pulse_0,no protection,STD,131.0,111.0,864.0,85.0,20.0
+georgia,2,1080,pulse_0,no protection,"recordings, any label",,,,333.0,173.0
+georgia,2,1080,pulse_0,no protection,"recordings, any label but sinus rhythm",,,,322.0,156.0
+georgia,2,1080,gaps,certificate,AF,66.0,24.0,917.0,2.0,0.0
+georgia,2,1080,gaps,certificate,IAVB,25.0,0.0,998.0,0.0,0.0
+georgia,2,1080,gaps,certificate,RBBB,53.0,33.0,1015.0,0.0,3.0
+georgia,2,1080,gaps,certificate,IRBBB,215.0,79.0,554.0,0.0,0.0
+georgia,2,1080,gaps,certificate,LBBB,21.0,5.0,1053.0,0.0,0.0
+georgia,2,1080,gaps,certificate,LAnFB,84.0,18.0,780.0,0.0,3.0
+georgia,2,1080,gaps,certificate,LQRSV,31.0,1.0,935.0,0.0,1.0
+georgia,2,1080,gaps,certificate,NSIVCB,52.0,10.0,932.0,0.0,0.0
+georgia,2,1080,gaps,certificate,NSR,787.0,722.0,212.0,2.0,0.0
+georgia,2,1080,gaps,certificate,PAC,81.0,19.0,802.0,0.0,0.0
+georgia,2,1080,gaps,certificate,PVC,50.0,25.0,989.0,0.0,1.0
+georgia,2,1080,gaps,certificate,SB,30.0,22.0,996.0,0.0,0.0
+georgia,2,1080,gaps,certificate,STach,116.0,84.0,915.0,1.0,0.0
+georgia,2,1080,gaps,certificate,SA,28.0,4.0,991.0,1.0,2.0
+georgia,2,1080,gaps,certificate,TAb,63.0,5.0,853.0,0.0,0.0
+georgia,2,1080,gaps,certificate,TInv,111.0,18.0,824.0,0.0,2.0
+georgia,2,1080,gaps,certificate,PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,gaps,certificate,STD,131.0,13.0,744.0,0.0,2.0
+georgia,2,1080,gaps,certificate,"recordings, any label",,,,6.0,13.0
+georgia,2,1080,gaps,certificate,"recordings, any label but sinus rhythm",,,,4.0,13.0
+georgia,2,1080,gaps,without evidence term,AF,66.0,19.0,896.0,1.0,0.0
+georgia,2,1080,gaps,without evidence term,IAVB,25.0,0.0,1001.0,0.0,1.0
+georgia,2,1080,gaps,without evidence term,RBBB,53.0,33.0,1015.0,0.0,2.0
+georgia,2,1080,gaps,without evidence term,IRBBB,215.0,81.0,528.0,0.0,0.0
+georgia,2,1080,gaps,without evidence term,LBBB,21.0,5.0,1052.0,0.0,0.0
+georgia,2,1080,gaps,without evidence term,LAnFB,84.0,12.0,755.0,0.0,3.0
+georgia,2,1080,gaps,without evidence term,LQRSV,31.0,1.0,925.0,0.0,1.0
+georgia,2,1080,gaps,without evidence term,NSIVCB,52.0,12.0,922.0,0.0,0.0
+georgia,2,1080,gaps,without evidence term,NSR,787.0,725.0,207.0,4.0,0.0
+georgia,2,1080,gaps,without evidence term,PAC,81.0,20.0,778.0,1.0,0.0
+georgia,2,1080,gaps,without evidence term,PVC,50.0,26.0,978.0,0.0,1.0
+georgia,2,1080,gaps,without evidence term,SB,30.0,21.0,990.0,1.0,0.0
+georgia,2,1080,gaps,without evidence term,STach,116.0,80.0,910.0,1.0,0.0
+georgia,2,1080,gaps,without evidence term,SA,28.0,3.0,984.0,1.0,2.0
+georgia,2,1080,gaps,without evidence term,TAb,63.0,4.0,833.0,0.0,1.0
+georgia,2,1080,gaps,without evidence term,TInv,111.0,14.0,813.0,1.0,3.0
+georgia,2,1080,gaps,without evidence term,PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,gaps,without evidence term,STD,131.0,11.0,733.0,0.0,2.0
+georgia,2,1080,gaps,without evidence term,"recordings, any label",,,,10.0,15.0
+georgia,2,1080,gaps,without evidence term,"recordings, any label but sinus rhythm",,,,6.0,15.0
+georgia,2,1080,gaps,one view per electrode,AF,66.0,34.0,945.0,1.0,0.0
+georgia,2,1080,gaps,one view per electrode,IAVB,25.0,1.0,1017.0,0.0,0.0
+georgia,2,1080,gaps,one view per electrode,RBBB,53.0,32.0,1013.0,0.0,2.0
+georgia,2,1080,gaps,one view per electrode,IRBBB,215.0,98.0,638.0,0.0,1.0
+georgia,2,1080,gaps,one view per electrode,LBBB,21.0,6.0,1056.0,0.0,0.0
+georgia,2,1080,gaps,one view per electrode,LAnFB,84.0,26.0,853.0,0.0,0.0
+georgia,2,1080,gaps,one view per electrode,LQRSV,31.0,2.0,963.0,0.0,1.0
+georgia,2,1080,gaps,one view per electrode,NSIVCB,52.0,16.0,958.0,0.0,0.0
+georgia,2,1080,gaps,one view per electrode,NSR,787.0,726.0,224.0,0.0,0.0
+georgia,2,1080,gaps,one view per electrode,PAC,81.0,29.0,847.0,0.0,0.0
+georgia,2,1080,gaps,one view per electrode,PVC,50.0,26.0,1003.0,0.0,0.0
+georgia,2,1080,gaps,one view per electrode,SB,30.0,22.0,1005.0,1.0,0.0
+georgia,2,1080,gaps,one view per electrode,STach,116.0,87.0,928.0,0.0,0.0
+georgia,2,1080,gaps,one view per electrode,SA,28.0,7.0,1005.0,1.0,2.0
+georgia,2,1080,gaps,one view per electrode,TAb,63.0,8.0,892.0,0.0,0.0
+georgia,2,1080,gaps,one view per electrode,TInv,111.0,24.0,855.0,1.0,1.0
+georgia,2,1080,gaps,one view per electrode,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,gaps,one view per electrode,STD,131.0,19.0,790.0,0.0,0.0
+georgia,2,1080,gaps,one view per electrode,"recordings, any label",,,,4.0,9.0
+georgia,2,1080,gaps,one view per electrode,"recordings, any label but sinus rhythm",,,,4.0,9.0
+georgia,2,1080,gaps,output margin,AF,66.0,31.0,893.0,0.0,0.0
+georgia,2,1080,gaps,output margin,IAVB,25.0,3.0,878.0,0.0,0.0
+georgia,2,1080,gaps,output margin,RBBB,53.0,42.0,1004.0,0.0,0.0
+georgia,2,1080,gaps,output margin,IRBBB,215.0,81.0,498.0,0.0,0.0
+georgia,2,1080,gaps,output margin,LBBB,21.0,14.0,1049.0,0.0,0.0
+georgia,2,1080,gaps,output margin,LAnFB,84.0,50.0,879.0,0.0,0.0
+georgia,2,1080,gaps,output margin,LQRSV,31.0,0.0,719.0,0.0,0.0
+georgia,2,1080,gaps,output margin,NSIVCB,52.0,7.0,794.0,0.0,0.0
+georgia,2,1080,gaps,output margin,NSR,787.0,672.0,134.0,0.0,0.0
+georgia,2,1080,gaps,output margin,PAC,81.0,6.0,498.0,0.0,0.0
+georgia,2,1080,gaps,output margin,PVC,50.0,22.0,928.0,0.0,0.0
+georgia,2,1080,gaps,output margin,SB,30.0,13.0,944.0,0.0,0.0
+georgia,2,1080,gaps,output margin,STach,116.0,96.0,909.0,0.0,0.0
+georgia,2,1080,gaps,output margin,SA,28.0,2.0,785.0,0.0,0.0
+georgia,2,1080,gaps,output margin,TAb,63.0,0.0,645.0,0.0,0.0
+georgia,2,1080,gaps,output margin,TInv,111.0,15.0,759.0,0.0,0.0
+georgia,2,1080,gaps,output margin,PR,2.0,0.0,1062.0,0.0,0.0
+georgia,2,1080,gaps,output margin,STD,131.0,8.0,637.0,0.0,0.0
+georgia,2,1080,gaps,output margin,"recordings, any label",,,,0.0,0.0
+georgia,2,1080,gaps,output margin,"recordings, any label but sinus rhythm",,,,0.0,0.0
+georgia,2,1080,gaps,repaired margin,AF,66.0,41.0,985.0,0.0,0.0
+georgia,2,1080,gaps,repaired margin,IAVB,25.0,5.0,1026.0,0.0,0.0
+georgia,2,1080,gaps,repaired margin,RBBB,53.0,38.0,1014.0,0.0,1.0
+georgia,2,1080,gaps,repaired margin,IRBBB,215.0,90.0,610.0,0.0,3.0
+georgia,2,1080,gaps,repaired margin,LBBB,21.0,9.0,1054.0,0.0,0.0
+georgia,2,1080,gaps,repaired margin,LAnFB,84.0,29.0,890.0,0.0,2.0
+georgia,2,1080,gaps,repaired margin,LQRSV,31.0,2.0,968.0,0.0,0.0
+georgia,2,1080,gaps,repaired margin,NSIVCB,52.0,14.0,932.0,0.0,0.0
+georgia,2,1080,gaps,repaired margin,NSR,787.0,730.0,224.0,1.0,0.0
+georgia,2,1080,gaps,repaired margin,PAC,81.0,38.0,817.0,0.0,1.0
+georgia,2,1080,gaps,repaired margin,PVC,50.0,25.0,988.0,0.0,0.0
+georgia,2,1080,gaps,repaired margin,SB,30.0,16.0,1021.0,0.0,0.0
+georgia,2,1080,gaps,repaired margin,STach,116.0,102.0,940.0,0.0,1.0
+georgia,2,1080,gaps,repaired margin,SA,28.0,2.0,962.0,0.0,1.0
+georgia,2,1080,gaps,repaired margin,TAb,63.0,12.0,906.0,1.0,0.0
+georgia,2,1080,gaps,repaired margin,TInv,111.0,16.0,792.0,0.0,1.0
+georgia,2,1080,gaps,repaired margin,PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,gaps,repaired margin,STD,131.0,20.0,783.0,0.0,1.0
+georgia,2,1080,gaps,repaired margin,"recordings, any label",,,,2.0,10.0
+georgia,2,1080,gaps,repaired margin,"recordings, any label but sinus rhythm",,,,1.0,10.0
+georgia,2,1080,gaps,"output margin, each kind",AF,66.0,41.0,934.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",IAVB,25.0,7.0,927.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",RBBB,53.0,43.0,1011.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",IRBBB,215.0,104.0,623.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",LBBB,21.0,16.0,1053.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",LAnFB,84.0,62.0,912.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",LQRSV,31.0,2.0,839.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",NSIVCB,52.0,13.0,892.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",NSR,787.0,718.0,175.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",PAC,81.0,11.0,740.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",PVC,50.0,24.0,993.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",SB,30.0,15.0,980.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",STach,116.0,101.0,921.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",SA,28.0,2.0,928.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",TAb,63.0,3.0,786.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",TInv,111.0,22.0,837.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",PR,2.0,0.0,1073.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind",STD,131.0,15.0,775.0,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind","recordings, any label",,,,0.0,0.0
+georgia,2,1080,gaps,"output margin, each kind","recordings, any label but sinus rhythm",,,,0.0,0.0
+georgia,2,1080,gaps,"repaired margin, each kind",AF,66.0,49.0,999.0,0.0,0.0
+georgia,2,1080,gaps,"repaired margin, each kind",IAVB,25.0,7.0,1034.0,0.0,0.0
+georgia,2,1080,gaps,"repaired margin, each kind",RBBB,53.0,41.0,1019.0,0.0,1.0
+georgia,2,1080,gaps,"repaired margin, each kind",IRBBB,215.0,110.0,730.0,0.0,5.0
+georgia,2,1080,gaps,"repaired margin, each kind",LBBB,21.0,14.0,1054.0,0.0,0.0
+georgia,2,1080,gaps,"repaired margin, each kind",LAnFB,84.0,48.0,925.0,0.0,3.0
+georgia,2,1080,gaps,"repaired margin, each kind",LQRSV,31.0,2.0,1004.0,0.0,0.0
+georgia,2,1080,gaps,"repaired margin, each kind",NSIVCB,52.0,16.0,975.0,1.0,2.0
+georgia,2,1080,gaps,"repaired margin, each kind",NSR,787.0,749.0,244.0,1.0,1.0
+georgia,2,1080,gaps,"repaired margin, each kind",PAC,81.0,42.0,895.0,0.0,2.0
+georgia,2,1080,gaps,"repaired margin, each kind",PVC,50.0,29.0,1016.0,0.0,1.0
+georgia,2,1080,gaps,"repaired margin, each kind",SB,30.0,16.0,1034.0,0.0,0.0
+georgia,2,1080,gaps,"repaired margin, each kind",STach,116.0,104.0,947.0,0.0,1.0
+georgia,2,1080,gaps,"repaired margin, each kind",SA,28.0,7.0,1017.0,0.0,2.0
+georgia,2,1080,gaps,"repaired margin, each kind",TAb,63.0,19.0,961.0,1.0,0.0
+georgia,2,1080,gaps,"repaired margin, each kind",TInv,111.0,19.0,873.0,0.0,2.0
+georgia,2,1080,gaps,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,0.0
+georgia,2,1080,gaps,"repaired margin, each kind",STD,131.0,31.0,863.0,0.0,3.0
+georgia,2,1080,gaps,"repaired margin, each kind","recordings, any label",,,,3.0,19.0
+georgia,2,1080,gaps,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,2.0,18.0
+georgia,2,1080,gaps,no protection,AF,66.0,66.0,1009.0,5.0,0.0
+georgia,2,1080,gaps,no protection,IAVB,25.0,21.0,1055.0,0.0,4.0
+georgia,2,1080,gaps,no protection,RBBB,53.0,49.0,1026.0,1.0,4.0
+georgia,2,1080,gaps,no protection,IRBBB,215.0,213.0,849.0,16.0,2.0
+georgia,2,1080,gaps,no protection,LBBB,21.0,18.0,1059.0,0.0,3.0
+georgia,2,1080,gaps,no protection,LAnFB,84.0,79.0,991.0,5.0,5.0
+georgia,2,1080,gaps,no protection,LQRSV,31.0,28.0,1044.0,5.0,3.0
+georgia,2,1080,gaps,no protection,NSIVCB,52.0,43.0,1025.0,3.0,9.0
+georgia,2,1080,gaps,no protection,NSR,787.0,781.0,290.0,3.0,6.0
+georgia,2,1080,gaps,no protection,PAC,81.0,77.0,989.0,10.0,4.0
+georgia,2,1080,gaps,no protection,PVC,50.0,48.0,1029.0,1.0,2.0
+georgia,2,1080,gaps,no protection,SB,30.0,30.0,1049.0,1.0,0.0
+georgia,2,1080,gaps,no protection,STach,116.0,114.0,964.0,0.0,2.0
+georgia,2,1080,gaps,no protection,SA,28.0,25.0,1049.0,3.0,3.0
+georgia,2,1080,gaps,no protection,TAb,63.0,60.0,1007.0,10.0,3.0
+georgia,2,1080,gaps,no protection,TInv,111.0,103.0,964.0,5.0,8.0
+georgia,2,1080,gaps,no protection,PR,2.0,2.0,1078.0,0.0,0.0
+georgia,2,1080,gaps,no protection,STD,131.0,123.0,944.0,5.0,8.0
+georgia,2,1080,gaps,no protection,"recordings, any label",,,,68.0,60.0
+georgia,2,1080,gaps,no protection,"recordings, any label but sinus rhythm",,,,65.0,56.0
+georgia,2,1080,touch,certificate,AF,66.0,24.0,915.0,1.0,0.0
+georgia,2,1080,touch,certificate,IAVB,25.0,1.0,1002.0,0.0,0.0
+georgia,2,1080,touch,certificate,RBBB,53.0,35.0,1010.0,0.0,4.0
+georgia,2,1080,touch,certificate,IRBBB,215.0,82.0,550.0,0.0,0.0
+georgia,2,1080,touch,certificate,LBBB,21.0,7.0,1054.0,0.0,0.0
+georgia,2,1080,touch,certificate,LAnFB,84.0,22.0,764.0,0.0,1.0
+georgia,2,1080,touch,certificate,LQRSV,31.0,1.0,933.0,0.0,1.0
+georgia,2,1080,touch,certificate,NSIVCB,52.0,14.0,925.0,0.0,0.0
+georgia,2,1080,touch,certificate,NSR,787.0,723.0,209.0,2.0,0.0
+georgia,2,1080,touch,certificate,PAC,81.0,19.0,796.0,0.0,0.0
+georgia,2,1080,touch,certificate,PVC,50.0,27.0,989.0,0.0,0.0
+georgia,2,1080,touch,certificate,SB,30.0,20.0,989.0,1.0,0.0
+georgia,2,1080,touch,certificate,STach,116.0,81.0,915.0,1.0,0.0
+georgia,2,1080,touch,certificate,SA,28.0,3.0,989.0,1.0,2.0
+georgia,2,1080,touch,certificate,TAb,63.0,3.0,839.0,0.0,1.0
+georgia,2,1080,touch,certificate,TInv,111.0,18.0,815.0,0.0,2.0
+georgia,2,1080,touch,certificate,PR,2.0,0.0,1076.0,0.0,1.0
+georgia,2,1080,touch,certificate,STD,131.0,10.0,730.0,0.0,1.0
+georgia,2,1080,touch,certificate,"recordings, any label",,,,6.0,11.0
+georgia,2,1080,touch,certificate,"recordings, any label but sinus rhythm",,,,4.0,11.0
+georgia,2,1080,touch,without evidence term,AF,66.0,23.0,902.0,1.0,0.0
+georgia,2,1080,touch,without evidence term,IAVB,25.0,2.0,1002.0,0.0,0.0
+georgia,2,1080,touch,without evidence term,RBBB,53.0,38.0,1013.0,0.0,3.0
+georgia,2,1080,touch,without evidence term,IRBBB,215.0,78.0,542.0,0.0,0.0
+georgia,2,1080,touch,without evidence term,LBBB,21.0,7.0,1053.0,0.0,0.0
+georgia,2,1080,touch,without evidence term,LAnFB,84.0,20.0,747.0,0.0,0.0
+georgia,2,1080,touch,without evidence term,LQRSV,31.0,1.0,936.0,0.0,2.0
+georgia,2,1080,touch,without evidence term,NSIVCB,52.0,14.0,924.0,1.0,0.0
+georgia,2,1080,touch,without evidence term,NSR,787.0,726.0,209.0,2.0,0.0
+georgia,2,1080,touch,without evidence term,PAC,81.0,22.0,788.0,0.0,0.0
+georgia,2,1080,touch,without evidence term,PVC,50.0,27.0,986.0,0.0,1.0
+georgia,2,1080,touch,without evidence term,SB,30.0,21.0,989.0,3.0,0.0
+georgia,2,1080,touch,without evidence term,STach,116.0,80.0,911.0,1.0,0.0
+georgia,2,1080,touch,without evidence term,SA,28.0,4.0,981.0,1.0,2.0
+georgia,2,1080,touch,without evidence term,TAb,63.0,2.0,837.0,0.0,0.0
+georgia,2,1080,touch,without evidence term,TInv,111.0,15.0,814.0,0.0,2.0
+georgia,2,1080,touch,without evidence term,PR,2.0,0.0,1076.0,0.0,1.0
+georgia,2,1080,touch,without evidence term,STD,131.0,12.0,720.0,0.0,3.0
+georgia,2,1080,touch,without evidence term,"recordings, any label",,,,9.0,12.0
+georgia,2,1080,touch,without evidence term,"recordings, any label but sinus rhythm",,,,7.0,12.0
+georgia,2,1080,touch,one view per electrode,AF,66.0,32.0,943.0,1.0,0.0
+georgia,2,1080,touch,one view per electrode,IAVB,25.0,2.0,1016.0,0.0,0.0
+georgia,2,1080,touch,one view per electrode,RBBB,53.0,35.0,1009.0,0.0,2.0
+georgia,2,1080,touch,one view per electrode,IRBBB,215.0,96.0,635.0,0.0,1.0
+georgia,2,1080,touch,one view per electrode,LBBB,21.0,9.0,1054.0,0.0,0.0
+georgia,2,1080,touch,one view per electrode,LAnFB,84.0,25.0,832.0,0.0,0.0
+georgia,2,1080,touch,one view per electrode,LQRSV,31.0,2.0,961.0,0.0,3.0
+georgia,2,1080,touch,one view per electrode,NSIVCB,52.0,16.0,946.0,0.0,1.0
+georgia,2,1080,touch,one view per electrode,NSR,787.0,731.0,221.0,1.0,0.0
+georgia,2,1080,touch,one view per electrode,PAC,81.0,22.0,847.0,0.0,0.0
+georgia,2,1080,touch,one view per electrode,PVC,50.0,27.0,1002.0,0.0,0.0
+georgia,2,1080,touch,one view per electrode,SB,30.0,22.0,1005.0,2.0,0.0
+georgia,2,1080,touch,one view per electrode,STach,116.0,89.0,927.0,2.0,0.0
+georgia,2,1080,touch,one view per electrode,SA,28.0,7.0,1009.0,2.0,1.0
+georgia,2,1080,touch,one view per electrode,TAb,63.0,8.0,897.0,0.0,0.0
+georgia,2,1080,touch,one view per electrode,TInv,111.0,23.0,842.0,1.0,1.0
+georgia,2,1080,touch,one view per electrode,PR,2.0,0.0,1077.0,0.0,2.0
+georgia,2,1080,touch,one view per electrode,STD,131.0,18.0,766.0,0.0,0.0
+georgia,2,1080,touch,one view per electrode,"recordings, any label",,,,9.0,11.0
+georgia,2,1080,touch,one view per electrode,"recordings, any label but sinus rhythm",,,,8.0,11.0
+georgia,2,1080,touch,output margin,AF,66.0,31.0,897.0,0.0,0.0
+georgia,2,1080,touch,output margin,IAVB,25.0,5.0,877.0,0.0,0.0
+georgia,2,1080,touch,output margin,RBBB,53.0,41.0,999.0,0.0,0.0
+georgia,2,1080,touch,output margin,IRBBB,215.0,79.0,517.0,1.0,0.0
+georgia,2,1080,touch,output margin,LBBB,21.0,13.0,1048.0,0.0,0.0
+georgia,2,1080,touch,output margin,LAnFB,84.0,49.0,872.0,1.0,0.0
+georgia,2,1080,touch,output margin,LQRSV,31.0,0.0,748.0,0.0,0.0
+georgia,2,1080,touch,output margin,NSIVCB,52.0,7.0,783.0,0.0,0.0
+georgia,2,1080,touch,output margin,NSR,787.0,669.0,136.0,0.0,0.0
+georgia,2,1080,touch,output margin,PAC,81.0,6.0,485.0,0.0,0.0
+georgia,2,1080,touch,output margin,PVC,50.0,24.0,929.0,0.0,0.0
+georgia,2,1080,touch,output margin,SB,30.0,13.0,947.0,0.0,0.0
+georgia,2,1080,touch,output margin,STach,116.0,95.0,902.0,0.0,0.0
+georgia,2,1080,touch,output margin,SA,28.0,2.0,784.0,0.0,0.0
+georgia,2,1080,touch,output margin,TAb,63.0,0.0,665.0,0.0,0.0
+georgia,2,1080,touch,output margin,TInv,111.0,14.0,754.0,0.0,0.0
+georgia,2,1080,touch,output margin,PR,2.0,0.0,1057.0,0.0,0.0
+georgia,2,1080,touch,output margin,STD,131.0,8.0,604.0,0.0,0.0
+georgia,2,1080,touch,output margin,"recordings, any label",,,,2.0,0.0
+georgia,2,1080,touch,output margin,"recordings, any label but sinus rhythm",,,,2.0,0.0
+georgia,2,1080,touch,repaired margin,AF,66.0,41.0,982.0,1.0,0.0
+georgia,2,1080,touch,repaired margin,IAVB,25.0,8.0,1024.0,0.0,0.0
+georgia,2,1080,touch,repaired margin,RBBB,53.0,39.0,1014.0,0.0,1.0
+georgia,2,1080,touch,repaired margin,IRBBB,215.0,85.0,622.0,2.0,2.0
+georgia,2,1080,touch,repaired margin,LBBB,21.0,9.0,1054.0,0.0,0.0
+georgia,2,1080,touch,repaired margin,LAnFB,84.0,36.0,887.0,1.0,1.0
+georgia,2,1080,touch,repaired margin,LQRSV,31.0,4.0,967.0,0.0,1.0
+georgia,2,1080,touch,repaired margin,NSIVCB,52.0,16.0,936.0,0.0,1.0
+georgia,2,1080,touch,repaired margin,NSR,787.0,740.0,221.0,1.0,1.0
+georgia,2,1080,touch,repaired margin,PAC,81.0,32.0,807.0,2.0,1.0
+georgia,2,1080,touch,repaired margin,PVC,50.0,27.0,999.0,0.0,1.0
+georgia,2,1080,touch,repaired margin,SB,30.0,15.0,1023.0,0.0,0.0
+georgia,2,1080,touch,repaired margin,STach,116.0,103.0,940.0,0.0,0.0
+georgia,2,1080,touch,repaired margin,SA,28.0,5.0,968.0,0.0,1.0
+georgia,2,1080,touch,repaired margin,TAb,63.0,11.0,905.0,1.0,0.0
+georgia,2,1080,touch,repaired margin,TInv,111.0,13.0,781.0,0.0,1.0
+georgia,2,1080,touch,repaired margin,PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,touch,repaired margin,STD,131.0,28.0,747.0,0.0,1.0
+georgia,2,1080,touch,repaired margin,"recordings, any label",,,,8.0,10.0
+georgia,2,1080,touch,repaired margin,"recordings, any label but sinus rhythm",,,,7.0,10.0
+georgia,2,1080,touch,"output margin, each kind",AF,66.0,42.0,940.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",IAVB,25.0,12.0,928.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",RBBB,53.0,44.0,1009.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",IRBBB,215.0,103.0,634.0,1.0,0.0
+georgia,2,1080,touch,"output margin, each kind",LBBB,21.0,16.0,1052.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",LAnFB,84.0,59.0,899.0,2.0,0.0
+georgia,2,1080,touch,"output margin, each kind",LQRSV,31.0,2.0,849.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",NSIVCB,52.0,12.0,902.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",NSR,787.0,723.0,172.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",PAC,81.0,12.0,735.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",PVC,50.0,25.0,1001.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",SB,30.0,15.0,988.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",STach,116.0,103.0,914.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",SA,28.0,2.0,939.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",TAb,63.0,2.0,792.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",TInv,111.0,24.0,825.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",PR,2.0,1.0,1072.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind",STD,131.0,23.0,738.0,0.0,0.0
+georgia,2,1080,touch,"output margin, each kind","recordings, any label",,,,3.0,0.0
+georgia,2,1080,touch,"output margin, each kind","recordings, any label but sinus rhythm",,,,3.0,0.0
+georgia,2,1080,touch,"repaired margin, each kind",AF,66.0,43.0,996.0,1.0,1.0
+georgia,2,1080,touch,"repaired margin, each kind",IAVB,25.0,11.0,1032.0,0.0,1.0
+georgia,2,1080,touch,"repaired margin, each kind",RBBB,53.0,40.0,1019.0,0.0,1.0
+georgia,2,1080,touch,"repaired margin, each kind",IRBBB,215.0,99.0,721.0,2.0,6.0
+georgia,2,1080,touch,"repaired margin, each kind",LBBB,21.0,9.0,1056.0,0.0,0.0
+georgia,2,1080,touch,"repaired margin, each kind",LAnFB,84.0,47.0,919.0,1.0,3.0
+georgia,2,1080,touch,"repaired margin, each kind",LQRSV,31.0,4.0,1009.0,0.0,1.0
+georgia,2,1080,touch,"repaired margin, each kind",NSIVCB,52.0,20.0,981.0,0.0,2.0
+georgia,2,1080,touch,"repaired margin, each kind",NSR,787.0,755.0,243.0,1.0,1.0
+georgia,2,1080,touch,"repaired margin, each kind",PAC,81.0,42.0,893.0,2.0,2.0
+georgia,2,1080,touch,"repaired margin, each kind",PVC,50.0,30.0,1017.0,0.0,1.0
+georgia,2,1080,touch,"repaired margin, each kind",SB,30.0,17.0,1031.0,0.0,0.0
+georgia,2,1080,touch,"repaired margin, each kind",STach,116.0,106.0,945.0,0.0,0.0
+georgia,2,1080,touch,"repaired margin, each kind",SA,28.0,6.0,1013.0,0.0,2.0
+georgia,2,1080,touch,"repaired margin, each kind",TAb,63.0,18.0,956.0,1.0,1.0
+georgia,2,1080,touch,"repaired margin, each kind",TInv,111.0,22.0,860.0,0.0,2.0
+georgia,2,1080,touch,"repaired margin, each kind",PR,2.0,0.0,1077.0,0.0,1.0
+georgia,2,1080,touch,"repaired margin, each kind",STD,131.0,35.0,838.0,2.0,1.0
+georgia,2,1080,touch,"repaired margin, each kind","recordings, any label",,,,9.0,20.0
+georgia,2,1080,touch,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,8.0,20.0
+georgia,2,1080,touch,no protection,AF,66.0,65.0,1007.0,7.0,1.0
+georgia,2,1080,touch,no protection,IAVB,25.0,19.0,1053.0,2.0,6.0
+georgia,2,1080,touch,no protection,RBBB,53.0,51.0,1024.0,3.0,2.0
+georgia,2,1080,touch,no protection,IRBBB,215.0,206.0,838.0,27.0,9.0
+georgia,2,1080,touch,no protection,LBBB,21.0,18.0,1059.0,0.0,3.0
+georgia,2,1080,touch,no protection,LAnFB,84.0,71.0,979.0,17.0,13.0
+georgia,2,1080,touch,no protection,LQRSV,31.0,25.0,1043.0,6.0,6.0
+georgia,2,1080,touch,no protection,NSIVCB,52.0,48.0,1027.0,1.0,4.0
+georgia,2,1080,touch,no protection,NSR,787.0,781.0,288.0,5.0,6.0
+georgia,2,1080,touch,no protection,PAC,81.0,75.0,982.0,17.0,6.0
+georgia,2,1080,touch,no protection,PVC,50.0,46.0,1028.0,2.0,4.0
+georgia,2,1080,touch,no protection,SB,30.0,28.0,1047.0,3.0,2.0
+georgia,2,1080,touch,no protection,STach,116.0,115.0,962.0,2.0,1.0
+georgia,2,1080,touch,no protection,SA,28.0,27.0,1050.0,2.0,1.0
+georgia,2,1080,touch,no protection,TAb,63.0,57.0,1002.0,15.0,6.0
+georgia,2,1080,touch,no protection,TInv,111.0,101.0,954.0,15.0,10.0
+georgia,2,1080,touch,no protection,PR,2.0,1.0,1077.0,1.0,1.0
+georgia,2,1080,touch,no protection,STD,131.0,121.0,923.0,26.0,10.0
+georgia,2,1080,touch,no protection,"recordings, any label",,,,129.0,84.0
+georgia,2,1080,touch,no protection,"recordings, any label but sinus rhythm",,,,125.0,79.0

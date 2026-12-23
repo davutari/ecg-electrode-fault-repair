@@ -1,0 +1,190 @@
+data,what,rule,labels,positive,negative
+fold9,guaranteed,certificate,all labels together,0.6082725940756656,0.8642538906484626
+fold9,guaranteed,certificate,without sinus rhythm,0.32299936094693077,0.8674979676538704
+fold9,guaranteed,certificate,mean of the labels with 20 or more positive decisions,0.37966888873402205,0.8375490003551693
+fold9,stated,certificate,all labels together,0.735202873202344,0.9531452574554988
+fold9,stated,certificate,without sinus rhythm,0.5164617743306198,0.9556846300390164
+fold9,stated,certificate,mean of the labels with 20 or more positive decisions,0.547153363327144,0.9379440452754559
+fold9,stated,without evidence term,all labels together,0.6775882417488333,0.9330702273103308
+fold9,stated,without evidence term,without sinus rhythm,0.4172209729648309,0.935982267968488
+fold9,stated,without evidence term,mean of the labels with 20 or more positive decisions,0.4593251813276384,0.9141508516521095
+fold9,stated,one view per electrode,all labels together,0.5957679154277433,0.9241923517923469
+fold9,stated,one view per electrode,without sinus rhythm,0.36489649446923184,0.9278613988769515
+fold9,stated,one view per electrode,mean of the labels with 20 or more positive decisions,0.3910988126705299,0.9015025112548677
+fold9,stated,output margin,all labels together,0.5850086147830833,0.7998866956227015
+fold9,stated,output margin,without sinus rhythm,0.3146800516993035,0.8057482294213374
+fold9,stated,output margin,mean of the labels with 20 or more positive decisions,0.35885240157337756,0.7583370024119361
+fold9,stated,repaired margin,all labels together,0.7716749681460738,0.9495293347220725
+fold9,stated,repaired margin,without sinus rhythm,0.5924688881253317,0.9520296651412044
+fold9,stated,repaired margin,mean of the labels with 20 or more positive decisions,0.6152422872897829,0.9346512799996239
+fold9,stated,"output margin, each kind",all labels together,0.6941284077586378,0.868295308734214
+fold9,stated,"output margin, each kind",without sinus rhythm,0.45574656101482275,0.8738807734467209
+fold9,stated,"output margin, each kind",mean of the labels with 20 or more positive decisions,0.48800261625181823,0.8334045876864493
+fold9,stated,"repaired margin, each kind",all labels together,0.8489573633237696,0.9818236811381613
+fold9,stated,"repaired margin, each kind",without sinus rhythm,0.7244238099917548,0.9833543022824226
+fold9,stated,"repaired margin, each kind",mean of the labels with 20 or more positive decisions,0.7383219008752726,0.9738358940520413
+fold9,stated,no protection,all labels together,0.8853067545419653,0.9809160156603121
+fold9,stated,no protection,without sinus rhythm,0.8057350141797256,0.9821068273043184
+fold9,stated,no protection,mean of the labels with 20 or more positive decisions,0.7906820250659401,0.9738817540127019
+ptbxl,guaranteed,certificate,all labels together,0.6336178773137355,0.8635932240326681
+ptbxl,guaranteed,certificate,without sinus rhythm,0.3348081397883587,0.8657219431057525
+ptbxl,guaranteed,certificate,mean of the labels with 20 or more positive decisions,0.38737607158364074,0.8371312126314819
+ptbxl,stated,certificate,all labels together,0.7547869037280364,0.9515562463766165
+ptbxl,stated,certificate,without sinus rhythm,0.5307126091377423,0.9532737543651245
+ptbxl,stated,certificate,mean of the labels with 20 or more positive decisions,0.5593855419321127,0.9372230701884006
+ptbxl,stated,without evidence term,all labels together,0.7011566983063332,0.931411820682622
+ptbxl,stated,without evidence term,without sinus rhythm,0.43391547813154774,0.9333481912073086
+ptbxl,stated,without evidence term,mean of the labels with 20 or more positive decisions,0.47144004140039875,0.9132989635744049
+ptbxl,stated,one view per electrode,all labels together,0.6121488926575617,0.9234022171627586
+ptbxl,stated,one view per electrode,without sinus rhythm,0.3758439325009031,0.9261325921190604
+ptbxl,stated,one view per electrode,mean of the labels with 20 or more positive decisions,0.3981523524172589,0.9004623333366161
+ptbxl,stated,output margin,all labels together,0.599490787966259,0.7997015314980026
+ptbxl,stated,output margin,without sinus rhythm,0.3117857025019321,0.804349881424222
+ptbxl,stated,output margin,mean of the labels with 20 or more positive decisions,0.36271987682499873,0.7587242701519321
+ptbxl,stated,repaired margin,all labels together,0.778216254310514,0.9495602610490018
+ptbxl,stated,repaired margin,without sinus rhythm,0.5814337967765302,0.9513488918251962
+ptbxl,stated,repaired margin,mean of the labels with 20 or more positive decisions,0.612767547444687,0.9353569355258363
+ptbxl,stated,"output margin, each kind",all labels together,0.7026257591555065,0.8681577579059807
+ptbxl,stated,"output margin, each kind",without sinus rhythm,0.4482495623988908,0.8725819152219026
+ptbxl,stated,"output margin, each kind",mean of the labels with 20 or more positive decisions,0.489600644198304,0.8333432508996946
+ptbxl,stated,"repaired margin, each kind",all labels together,0.8534583293141214,0.9820500097572248
+ptbxl,stated,"repaired margin, each kind",without sinus rhythm,0.7166946302045656,0.9830746941236547
+ptbxl,stated,"repaired margin, each kind",mean of the labels with 20 or more positive decisions,0.7365863247916018,0.9749469439039365
+ptbxl,stated,no protection,all labels together,0.8864948819645281,0.9810910867338059
+ptbxl,stated,no protection,without sinus rhythm,0.8013428711640413,0.9819470582503642
+ptbxl,stated,no protection,mean of the labels with 20 or more positive decisions,0.7872649519514408,0.9741599702847651
+georgia,guaranteed,certificate,all labels together,0.45238632278265634,0.7755437899069276
+georgia,guaranteed,certificate,without sinus rhythm,0.18422895924990276,0.7793496538045283
+georgia,guaranteed,certificate,mean of the labels with 20 or more positive decisions,0.22952955821509527,0.7313803384991301
+georgia,stated,certificate,all labels together,0.6013572000656644,0.9085075092672549
+georgia,stated,certificate,without sinus rhythm,0.3685795813755718,0.9117826200667837
+georgia,stated,certificate,mean of the labels with 20 or more positive decisions,0.40409473076232044,0.8847548971125592
+georgia,stated,without evidence term,all labels together,0.5394070804253746,0.8789068167659276
+georgia,stated,without evidence term,without sinus rhythm,0.28077198533062564,0.8826158393979557
+georgia,stated,without evidence term,mean of the labels with 20 or more positive decisions,0.3209312527414486,0.8485691805057182
+georgia,stated,one view per electrode,all labels together,0.4904672620587125,0.8818441660915254
+georgia,stated,one view per electrode,without sinus rhythm,0.2739482282354025,0.8864299142852655
+georgia,stated,one view per electrode,mean of the labels with 20 or more positive decisions,0.29480454264896677,0.8507732573595812
+georgia,stated,output margin,all labels together,0.4877907698956487,0.748437736392573
+georgia,stated,output margin,without sinus rhythm,0.28486529522520104,0.7559948309266573
+georgia,stated,output margin,mean of the labels with 20 or more positive decisions,0.3144652667949531,0.6974066156386608
+georgia,stated,repaired margin,all labels together,0.6642319036306447,0.9098623607388991
+georgia,stated,repaired margin,without sinus rhythm,0.47140300296064125,0.9130217803749219
+georgia,stated,repaired margin,mean of the labels with 20 or more positive decisions,0.5109088209449658,0.8868036863627676
+georgia,stated,"output margin, each kind",all labels together,0.6173936246021738,0.832870878189453
+georgia,stated,"output margin, each kind",without sinus rhythm,0.4268626547767271,0.8399209830738741
+georgia,stated,"output margin, each kind",mean of the labels with 20 or more positive decisions,0.452779787489287,0.790690565619662
+georgia,stated,"repaired margin, each kind",all labels together,0.7485136587675604,0.945042295652424
+georgia,stated,"repaired margin, each kind",without sinus rhythm,0.5967816399995232,0.9476041052835186
+georgia,stated,"repaired margin, each kind",mean of the labels with 20 or more positive decisions,0.6255982679031489,0.9290143449280884
+georgia,stated,no protection,all labels together,0.876617955301046,0.9753338247056426
+georgia,stated,no protection,without sinus rhythm,0.8191981713013813,0.9764891700305289
+georgia,stated,no protection,mean of the labels with 20 or more positive decisions,0.800098800869425,0.9679884928172737
+chapman_shaoxing,guaranteed,certificate,all labels together,0.32269069062731964,0.7734905101438337
+chapman_shaoxing,guaranteed,certificate,without sinus rhythm,0.1875955819292663,0.7747819838136359
+chapman_shaoxing,guaranteed,certificate,mean of the labels with 20 or more positive decisions,0.17439455273116886,0.7281417347177296
+chapman_shaoxing,stated,certificate,all labels together,0.4460950430657299,0.8947298166249348
+chapman_shaoxing,stated,certificate,without sinus rhythm,0.32049370942940114,0.8961327868095561
+chapman_shaoxing,stated,certificate,mean of the labels with 20 or more positive decisions,0.2920528101064948,0.883732040955609
+chapman_shaoxing,stated,without evidence term,all labels together,0.4118361777988906,0.8731582319356731
+chapman_shaoxing,stated,without evidence term,without sinus rhythm,0.2749907673955008,0.874729913962153
+chapman_shaoxing,stated,without evidence term,mean of the labels with 20 or more positive decisions,0.25230186117072817,0.8535486337497897
+chapman_shaoxing,stated,one view per electrode,all labels together,0.3291241818572278,0.8636765715658521
+chapman_shaoxing,stated,one view per electrode,without sinus rhythm,0.22489626329667736,0.8671519057064182
+chapman_shaoxing,stated,one view per electrode,mean of the labels with 20 or more positive decisions,0.20660369710922405,0.8396638211334794
+chapman_shaoxing,stated,output margin,all labels together,0.4626865665025541,0.7218690693134969
+chapman_shaoxing,stated,output margin,without sinus rhythm,0.32464694455663096,0.7299597928832545
+chapman_shaoxing,stated,output margin,mean of the labels with 20 or more positive decisions,0.30497771563191617,0.6510982006767184
+chapman_shaoxing,stated,repaired margin,all labels together,0.6883098184931858,0.8966533643220497
+chapman_shaoxing,stated,repaired margin,without sinus rhythm,0.5787122379058409,0.8995495571147913
+chapman_shaoxing,stated,repaired margin,mean of the labels with 20 or more positive decisions,0.5017633429445484,0.8652847762975078
+chapman_shaoxing,stated,"output margin, each kind",all labels together,0.5963816346582289,0.8137068774712969
+chapman_shaoxing,stated,"output margin, each kind",without sinus rhythm,0.4690619365965181,0.82103923122245
+chapman_shaoxing,stated,"output margin, each kind",mean of the labels with 20 or more positive decisions,0.4345267195709485,0.7565952378854542
+chapman_shaoxing,stated,"repaired margin, each kind",all labels together,0.7763351303658719,0.9583476500821395
+chapman_shaoxing,stated,"repaired margin, each kind",without sinus rhythm,0.6909239955967427,0.9603760712007074
+chapman_shaoxing,stated,"repaired margin, each kind",mean of the labels with 20 or more positive decisions,0.635746792133631,0.9436128484670218
+chapman_shaoxing,stated,no protection,all labels together,0.8648928793919629,0.9741791584002668
+chapman_shaoxing,stated,no protection,without sinus rhythm,0.8287067994676826,0.9756000960805383
+chapman_shaoxing,stated,no protection,mean of the labels with 20 or more positive decisions,0.804471354405484,0.9634267784440927
+ningbo,guaranteed,certificate,all labels together,0.44261060289940346,0.7641329814040262
+ningbo,guaranteed,certificate,without sinus rhythm,0.26407707312302414,0.767831745116489
+ningbo,guaranteed,certificate,mean of the labels with 20 or more positive decisions,0.2531578104191748,0.6937089844295087
+ningbo,stated,certificate,all labels together,0.605735050211426,0.9055253801797938
+ningbo,stated,certificate,without sinus rhythm,0.4459082951736822,0.908973205424719
+ningbo,stated,certificate,mean of the labels with 20 or more positive decisions,0.4200857464914889,0.8714869996305055
+ningbo,stated,without evidence term,all labels together,0.5558545008492697,0.872915268128045
+ningbo,stated,without evidence term,without sinus rhythm,0.3811037061354704,0.876743753356333
+ningbo,stated,without evidence term,mean of the labels with 20 or more positive decisions,0.3607331815896639,0.8268408660517577
+ningbo,stated,one view per electrode,all labels together,0.4567885680560756,0.8768813742204121
+ningbo,stated,one view per electrode,without sinus rhythm,0.31427686642124164,0.8822647183374764
+ningbo,stated,one view per electrode,mean of the labels with 20 or more positive decisions,0.3037113694480646,0.8316516694293716
+ningbo,stated,output margin,all labels together,0.43288451313322884,0.6802435440118708
+ningbo,stated,output margin,without sinus rhythm,0.28408901922061214,0.691112295024872
+ningbo,stated,output margin,mean of the labels with 20 or more positive decisions,0.29039985789492007,0.5992395954416311
+ningbo,stated,repaired margin,all labels together,0.6698984615834189,0.8828413358353545
+ningbo,stated,repaired margin,without sinus rhythm,0.5370186896625367,0.885572165961407
+ningbo,stated,repaired margin,mean of the labels with 20 or more positive decisions,0.5045259199534136,0.8493689203916766
+ningbo,stated,"output margin, each kind",all labels together,0.5733186427638532,0.7774114977391134
+ningbo,stated,"output margin, each kind",without sinus rhythm,0.42219815813881545,0.7874859519333638
+ningbo,stated,"output margin, each kind",mean of the labels with 20 or more positive decisions,0.41908528916937576,0.7113128855764738
+ningbo,stated,"repaired margin, each kind",all labels together,0.7760102412396434,0.9505144922884301
+ningbo,stated,"repaired margin, each kind",without sinus rhythm,0.6763792350836851,0.9525412610685755
+ningbo,stated,"repaired margin, each kind",mean of the labels with 20 or more positive decisions,0.6562002327257026,0.9337498738400711
+ningbo,stated,no protection,all labels together,0.8590857480019716,0.9752375622296322
+ningbo,stated,no protection,without sinus rhythm,0.8129464012011599,0.9769568846450595
+ningbo,stated,no protection,mean of the labels with 20 or more positive decisions,0.7978781486031046,0.9649583882575214
+cpsc_2018,guaranteed,certificate,all labels together,0.4654507785026431,0.7736210451678601
+cpsc_2018,guaranteed,certificate,without sinus rhythm,0.2592504217711071,0.777572295910037
+cpsc_2018,guaranteed,certificate,mean of the labels with 20 or more positive decisions,0.2703464433230014,0.7159782693531214
+cpsc_2018,stated,certificate,all labels together,0.6289601973996619,0.9114715907477163
+cpsc_2018,stated,certificate,without sinus rhythm,0.4557169000666406,0.9147359254743533
+cpsc_2018,stated,certificate,mean of the labels with 20 or more positive decisions,0.43964293731880655,0.882878397070855
+cpsc_2018,stated,without evidence term,all labels together,0.5753614513584838,0.8900476080846114
+cpsc_2018,stated,without evidence term,without sinus rhythm,0.3798943637089572,0.893714488486459
+cpsc_2018,stated,without evidence term,mean of the labels with 20 or more positive decisions,0.3746744563244189,0.8540573461074668
+cpsc_2018,stated,one view per electrode,all labels together,0.49615684799704374,0.8872679433581272
+cpsc_2018,stated,one view per electrode,without sinus rhythm,0.33590008259832,0.8922034348884433
+cpsc_2018,stated,one view per electrode,mean of the labels with 20 or more positive decisions,0.31795151953063117,0.8467972048762493
+cpsc_2018,stated,output margin,all labels together,0.48063385835756267,0.7221096469410051
+cpsc_2018,stated,output margin,without sinus rhythm,0.3131491030684007,0.7299590540726699
+cpsc_2018,stated,output margin,mean of the labels with 20 or more positive decisions,0.2964275496137328,0.656314979057078
+cpsc_2018,stated,repaired margin,all labels together,0.6667005179587248,0.895408210799232
+cpsc_2018,stated,repaired margin,without sinus rhythm,0.5206881416647198,0.8988766061551843
+cpsc_2018,stated,repaired margin,mean of the labels with 20 or more positive decisions,0.5151746072485275,0.8651161075398409
+cpsc_2018,stated,"output margin, each kind",all labels together,0.6176481480317375,0.8183081337669224
+cpsc_2018,stated,"output margin, each kind",without sinus rhythm,0.4565599984688947,0.8258197113681168
+cpsc_2018,stated,"output margin, each kind",mean of the labels with 20 or more positive decisions,0.42327573497347404,0.7655965599290788
+cpsc_2018,stated,"repaired margin, each kind",all labels together,0.7633304250114875,0.9480488544189389
+cpsc_2018,stated,"repaired margin, each kind",without sinus rhythm,0.6504509035863244,0.9505926672480703
+cpsc_2018,stated,"repaired margin, each kind",mean of the labels with 20 or more positive decisions,0.6339513785688715,0.9301947903333976
+cpsc_2018,stated,no protection,all labels together,0.8685334358786048,0.9760964075932044
+cpsc_2018,stated,no protection,without sinus rhythm,0.8179634867928223,0.9776167275719099
+cpsc_2018,stated,no protection,mean of the labels with 20 or more positive decisions,0.7785452878648473,0.9660222217407707
+sph,guaranteed,certificate,all labels together,0.6765571664892652,0.863450690745971
+sph,guaranteed,certificate,without sinus rhythm,0.25472481481080617,0.8665857630929046
+sph,guaranteed,certificate,mean of the labels with 20 or more positive decisions,0.3302238545753956,0.778173644716226
+sph,stated,certificate,all labels together,0.7670120349645178,0.9496890134690307
+sph,stated,certificate,without sinus rhythm,0.40691583911613205,0.9523369531489974
+sph,stated,certificate,mean of the labels with 20 or more positive decisions,0.4796810980697196,0.9004402596077966
+sph,stated,without evidence term,all labels together,0.7340305170359998,0.9373693162476568
+sph,stated,without evidence term,without sinus rhythm,0.33648707420382046,0.9403729169265077
+sph,stated,without evidence term,mean of the labels with 20 or more positive decisions,0.41123778331041044,0.8783758661706789
+sph,stated,one view per electrode,all labels together,0.6355780002705276,0.9095118030131789
+sph,stated,one view per electrode,without sinus rhythm,0.29217985355899845,0.9125557503266033
+sph,stated,one view per electrode,mean of the labels with 20 or more positive decisions,0.35478557135573346,0.840276916987681
+sph,stated,output margin,all labels together,0.6983286279345133,0.8220194516346921
+sph,stated,output margin,without sinus rhythm,0.2865018193217299,0.8260214051833304
+sph,stated,output margin,mean of the labels with 20 or more positive decisions,0.36700728672299887,0.7259975825053714
+sph,stated,repaired margin,all labels together,0.8167399048980654,0.9643548194851874
+sph,stated,repaired margin,without sinus rhythm,0.5391450851455397,0.9658746008707462
+sph,stated,repaired margin,mean of the labels with 20 or more positive decisions,0.5971031496684113,0.9361899837163326
+sph,stated,"output margin, each kind",all labels together,0.7814795280686115,0.8942465893994073
+sph,stated,"output margin, each kind",without sinus rhythm,0.42862268238748774,0.8980502864682094
+sph,stated,"output margin, each kind",mean of the labels with 20 or more positive decisions,0.5050679231166572,0.8191640886036167
+sph,stated,"repaired margin, each kind",all labels together,0.860339771749689,0.9907590815833607
+sph,stated,"repaired margin, each kind",without sinus rhythm,0.640453563033809,0.9915225640539941
+sph,stated,"repaired margin, each kind",mean of the labels with 20 or more positive decisions,0.6906599493663235,0.9793420506118128
+sph,stated,no protection,all labels together,0.901663091803763,0.9833053827311423
+sph,stated,no protection,without sinus rhythm,0.780675206809131,0.9839310301531687
+sph,stated,no protection,mean of the labels with 20 or more positive decisions,0.8049377289591978,0.9701829394016072

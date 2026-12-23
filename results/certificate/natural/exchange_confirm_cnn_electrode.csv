@@ -1,0 +1,19 @@
+seed,test,here,dealt_at_random,p
+0,"error of the named electrode, positive",0.06419753086419754,0.06477481481481481,1.0
+0,"error of the named electrode, negative",0.056790123456790124,0.06344740740740741,0.20755848830233953
+0,"electrode and decisions of the repeat, 17 labels together",184.33743013745533,136.4335568722918,0.011597680463907219
+0,"most associated label, PR, p times number of labels; share of positive decisions by electrode 0.133 0.000 0.133 0.016 0.031 0.000 0.019 0.000 0.014",,,0.02039592081583683
+0,"positive decisions per repeat, limb and precordial",1.8333333333333333,1.7741935483870968,
+0,positive decisions per repeat and per reference ECG,1.7790123456790123,1.7053344623200677,
+1,"error of the named electrode, positive",0.04567901234567901,0.049398271604938274,0.46750649870025995
+1,"error of the named electrode, negative",0.044444444444444446,0.04259308641975309,0.8018396320735853
+1,"electrode and decisions of the repeat, 18 labels together",190.75654606185938,144.27197780606153,0.007598480303939212
+1,"most associated label, RBBB, p times number of labels; share of positive decisions by electrode 0.333 0.000 0.067 0.095 0.043 0.075 0.093 0.079 0.065",,,0.010797840431913616
+1,"positive decisions per repeat, limb and precordial",1.8636363636363635,2.0698924731182795,
+1,positive decisions per repeat and per reference ECG,2.0530864197530865,2.0389500423370026,
+2,"error of the named electrode, positive",0.05185185185185185,0.05570370370370369,0.4501099780043991
+2,"error of the named electrode, negative",0.05802469135802469,0.06714666666666666,0.09278144371125775
+2,"electrode and decisions of the repeat, 18 labels together",191.30875332759888,144.41064578798964,0.011597680463907219
+2,"most associated label, RBBB, p times number of labels; share of positive decisions by electrode 0.333 0.000 0.133 0.095 0.061 0.082 0.112 0.079 0.087",,,0.046790641871625675
+2,"positive decisions per repeat, limb and precordial",1.8181818181818181,1.9516129032258065,
+2,positive decisions per repeat and per reference ECG,1.9407407407407407,1.890770533446232,

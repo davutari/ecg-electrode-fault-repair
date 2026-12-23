@@ -1,0 +1,13 @@
+# First frozen test, role `confirm`. The reading of 02:37 used code/certificate_v1; natural.py read --first gives the same statistic.
+confirm_s0 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role confirm --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+confirm_s1 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role confirm --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+confirm_s2 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role confirm --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+repeats_confirm_s0 | natural.py repeats ../../data/raw/mimic-iv-ecg-1.0 --role confirm --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+repeats_confirm_s1 | natural.py repeats ../../data/raw/mimic-iv-ecg-1.0 --role confirm --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+repeats_confirm_s2 | natural.py repeats ../../data/raw/mimic-iv-ecg-1.0 --role confirm --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+wait
+read_confirm_s0 | ../certificate_v1/natural.py read ../../data/raw/mimic-iv-ecg-1.0 --role confirm --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+read_confirm_s1 | ../certificate_v1/natural.py read ../../data/raw/mimic-iv-ecg-1.0 --role confirm --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+read_confirm_s2 | ../certificate_v1/natural.py read ../../data/raw/mimic-iv-ecg-1.0 --role confirm --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+agreement_confirm | agreement.py ../../data/raw/mimic-iv-ecg-1.0 --role confirm --seeds 0 1 2 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+agreement_confirm_first | agreement.py ../../data/raw/mimic-iv-ecg-1.0 --role confirm --seeds 0 1 2 --first --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md

@@ -1,0 +1,13 @@
+seed,data,kind,guaranteed,excluded
+0,"PTB-XL, fold 9",positive,13002,0
+0,"PTB-XL, fold 9",negative,196509,0
+0,MIMIC-IV-ECG,positive,7106,0
+0,MIMIC-IV-ECG,negative,133759,0
+1,"PTB-XL, fold 9",positive,13931,0
+1,"PTB-XL, fold 9",negative,188582,0
+1,MIMIC-IV-ECG,positive,7811,0
+1,MIMIC-IV-ECG,negative,116360,0
+2,"PTB-XL, fold 9",positive,13247,0
+2,"PTB-XL, fold 9",negative,188629,0
+2,MIMIC-IV-ECG,positive,7060,0
+2,MIMIC-IV-ECG,negative,123492,0

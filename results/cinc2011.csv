@@ -1,5 +1,0 @@
-detector,auc_unacceptable,auc_without_flat_leads,alarm_acceptable,alarm_unacceptable,alarm_unacceptable_without_flat,electrodes_named_in_unacceptable
-"cnn, synthetic noise",0.2323702745436251,0.22664507772020723,0.48771021992238034,0.13333333333333333,0.115,"V1 7, LL 6, V6 4, V2 4, V4 3, LA 2, RA 2, V5 1, V3 1"
-"cnn, recorded noise",0.36086244070720136,0.3599287564766839,0.4644243208279431,0.18222222222222223,0.15,"V1 9, V2 7, V4 6, LA 6, V6 5, LL 4, RA 2, V5 1, V3 1"
-"cnn, recorded noise, fitted without notes",0.33047290498778203,0.3251781088082901,0.4152652005174644,0.18666666666666668,0.16,"V1 9, V2 8, LL 6, LA 5, V4 5, RA 4, V6 3, V5 1, V3 1"
-"residual, no training",0.8415753916918212,0.8817098445595856,0.2742561448900388,0.8888888888888888,0.93,"RA 73, V1 42, V6 25, LL 18, V3 9, V4 9, V5 9, V2 8, LA 7"

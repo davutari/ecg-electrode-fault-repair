@@ -1,0 +1,19 @@
+seed,test,here,dealt_at_random,p
+0,"error of the named electrode, positive",0.050434782608695654,0.04040626086956522,0.05438912217556489
+0,"error of the named electrode, negative",0.07652173913043478,0.052117565217391304,0.0001999600079984003
+0,"electrode and decisions of the repeat, 16 labels together",121.91007391214039,128.30141382314434,0.610877824435113
+0,"most associated label, PVC, p times number of labels; share of positive decisions by electrode 0.211 0.100 0.600 0.139 0.143 0.106 0.081 0.114 0.057",,,0.4383123375324935
+0,"positive decisions per repeat, limb and precordial",1.5588235294117647,1.787430683918669,
+0,positive decisions per repeat and per reference ECG,1.7739130434782608,1.7053344623200677,
+1,"error of the named electrode, positive",0.04173913043478261,0.038539130434782604,0.6062787442511498
+1,"error of the named electrode, negative",0.04521739130434783,0.03278052173913044,0.003999200159968006
+1,"electrode and decisions of the repeat, 17 labels together",166.2484323878057,136.65372878854768,0.0617876424715057
+1,"most associated label, LQRSV, p times number of labels; share of positive decisions by electrode 0.158 0.100 0.000 0.019 0.017 0.011 0.081 0.029 0.011",,,0.2957408518296341
+1,"positive decisions per repeat, limb and precordial",2.1470588235294117,2.066543438077634,
+1,positive decisions per repeat and per reference ECG,2.071304347826087,2.0389500423370026,
+2,"error of the named electrode, positive",0.034782608695652174,0.036963826086956524,0.7334533093381324
+2,"error of the named electrode, negative",0.06086956521739131,0.04702365217391305,0.006798640271945611
+2,"electrode and decisions of the repeat, 17 labels together",147.1374750984867,136.02940665418092,0.261747650469906
+2,"most associated label, PVC, p times number of labels; share of positive decisions by electrode 0.158 0.300 0.600 0.148 0.118 0.128 0.081 0.171 0.057",,,0.21755648870225955
+2,"positive decisions per repeat, limb and precordial",1.911764705882353,1.9519408502772644,
+2,positive decisions per repeat and per reference ECG,1.9495652173913043,1.890770533446232,

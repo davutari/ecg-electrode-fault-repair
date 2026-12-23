@@ -1,0 +1,2419 @@
+data,seed,recordings,artefact,rule,label,positive,right_positive,right_negative,wrong_positive,wrong_negative
+sph,1,1080,any waveform,certificate,AF,40.0,27.333333333333332,979.6666666666666,9.11111111111111,2.3333333333333335
+sph,1,1080,any waveform,certificate,IAVB,15.0,1.1111111111111112,996.0,0.8888888888888888,2.5555555555555554
+sph,1,1080,any waveform,certificate,RBBB,26.0,12.444444444444445,1040.7777777777778,2.888888888888889,2.2222222222222223
+sph,1,1080,any waveform,certificate,IRBBB,30.0,3.3333333333333335,971.0,3.111111111111111,7.444444444444445
+sph,1,1080,any waveform,certificate,LBBB,4.0,1.0,1076.0,0.0,1.5555555555555556
+sph,1,1080,any waveform,certificate,LAnFB,19.0,0.6666666666666666,867.0,2.6666666666666665,1.6666666666666667
+sph,1,1080,any waveform,certificate,LQRSV,39.0,3.0,832.5555555555555,6.333333333333333,1.1111111111111112
+sph,1,1080,any waveform,certificate,NSIVCB,28.0,2.5555555555555554,846.4444444444445,1.2222222222222223,1.2222222222222223
+sph,1,1080,any waveform,certificate,NSR,986.0,916.0,48.22222222222222,5.0,2.2222222222222223
+sph,1,1080,any waveform,certificate,PAC,46.0,0.8888888888888888,801.7777777777778,3.2222222222222223,11.88888888888889
+sph,1,1080,any waveform,certificate,PVC,59.0,38.0,980.0,1.2222222222222223,2.111111111111111
+sph,1,1080,any waveform,certificate,SB,17.0,5.888888888888889,1020.8888888888889,1.7777777777777777,0.2222222222222222
+sph,1,1080,any waveform,certificate,STach,26.0,24.555555555555557,1035.3333333333333,7.888888888888889,0.0
+sph,1,1080,any waveform,certificate,SA,96.0,15.555555555555555,625.2222222222222,3.888888888888889,6.444444444444445
+sph,1,1080,any waveform,certificate,TAb,80.0,3.888888888888889,754.6666666666666,5.666666666666667,4.555555555555555
+sph,1,1080,any waveform,certificate,TInv,25.0,0.6666666666666666,969.1111111111111,0.7777777777777778,2.4444444444444446
+sph,1,1080,any waveform,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,any waveform,certificate,STD,80.0,2.111111111111111,708.0,0.5555555555555556,4.888888888888889
+sph,1,1080,em_-6,certificate,AF,40.0,31.0,1022.0,3.0,2.0
+sph,1,1080,em_-6,certificate,IAVB,15.0,4.0,1058.0,1.0,1.0
+sph,1,1080,em_-6,certificate,RBBB,26.0,19.0,1046.0,1.0,2.0
+sph,1,1080,em_-6,certificate,IRBBB,30.0,10.0,1036.0,1.0,5.0
+sph,1,1080,em_-6,certificate,LBBB,4.0,1.0,1076.0,0.0,2.0
+sph,1,1080,em_-6,certificate,LAnFB,19.0,6.0,1026.0,0.0,1.0
+sph,1,1080,em_-6,certificate,LQRSV,39.0,10.0,988.0,1.0,2.0
+sph,1,1080,em_-6,certificate,NSIVCB,28.0,7.0,985.0,0.0,0.0
+sph,1,1080,em_-6,certificate,NSR,986.0,958.0,63.0,4.0,2.0
+sph,1,1080,em_-6,certificate,PAC,46.0,5.0,938.0,3.0,6.0
+sph,1,1080,em_-6,certificate,PVC,59.0,47.0,1009.0,0.0,1.0
+sph,1,1080,em_-6,certificate,SB,17.0,9.0,1044.0,1.0,0.0
+sph,1,1080,em_-6,certificate,STach,26.0,25.0,1044.0,5.0,0.0
+sph,1,1080,em_-6,certificate,SA,96.0,29.0,898.0,1.0,8.0
+sph,1,1080,em_-6,certificate,TAb,80.0,25.0,910.0,1.0,2.0
+sph,1,1080,em_-6,certificate,TInv,25.0,7.0,1029.0,0.0,3.0
+sph,1,1080,em_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_-6,certificate,STD,80.0,12.0,899.0,0.0,2.0
+sph,1,1080,em_-6,certificate,"recordings, any label",,,,20.0,37.0
+sph,1,1080,em_-6,certificate,"recordings, any label but sinus rhythm",,,,16.0,35.0
+sph,1,1080,em_-6,without evidence term,AF,40.0,27.0,1021.0,3.0,3.0
+sph,1,1080,em_-6,without evidence term,IAVB,15.0,2.0,1055.0,0.0,1.0
+sph,1,1080,em_-6,without evidence term,RBBB,26.0,16.0,1046.0,1.0,2.0
+sph,1,1080,em_-6,without evidence term,IRBBB,30.0,6.0,1030.0,0.0,7.0
+sph,1,1080,em_-6,without evidence term,LBBB,4.0,1.0,1076.0,0.0,3.0
+sph,1,1080,em_-6,without evidence term,LAnFB,19.0,2.0,1003.0,0.0,1.0
+sph,1,1080,em_-6,without evidence term,LQRSV,39.0,4.0,987.0,0.0,1.0
+sph,1,1080,em_-6,without evidence term,NSIVCB,28.0,6.0,924.0,0.0,1.0
+sph,1,1080,em_-6,without evidence term,NSR,986.0,951.0,56.0,4.0,1.0
+sph,1,1080,em_-6,without evidence term,PAC,46.0,6.0,862.0,2.0,1.0
+sph,1,1080,em_-6,without evidence term,PVC,59.0,43.0,1001.0,0.0,1.0
+sph,1,1080,em_-6,without evidence term,SB,17.0,7.0,1045.0,0.0,0.0
+sph,1,1080,em_-6,without evidence term,STach,26.0,25.0,1042.0,4.0,0.0
+sph,1,1080,em_-6,without evidence term,SA,96.0,18.0,867.0,0.0,4.0
+sph,1,1080,em_-6,without evidence term,TAb,80.0,5.0,888.0,0.0,3.0
+sph,1,1080,em_-6,without evidence term,TInv,25.0,2.0,1022.0,0.0,2.0
+sph,1,1080,em_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_-6,without evidence term,STD,80.0,5.0,815.0,0.0,2.0
+sph,1,1080,em_-6,without evidence term,"recordings, any label",,,,14.0,31.0
+sph,1,1080,em_-6,without evidence term,"recordings, any label but sinus rhythm",,,,10.0,30.0
+sph,1,1080,em_-6,one view per electrode,AF,40.0,11.0,1002.0,3.0,2.0
+sph,1,1080,em_-6,one view per electrode,IAVB,15.0,0.0,1053.0,0.0,1.0
+sph,1,1080,em_-6,one view per electrode,RBBB,26.0,13.0,1014.0,0.0,0.0
+sph,1,1080,em_-6,one view per electrode,IRBBB,30.0,3.0,1030.0,0.0,5.0
+sph,1,1080,em_-6,one view per electrode,LBBB,4.0,0.0,1076.0,0.0,3.0
+sph,1,1080,em_-6,one view per electrode,LAnFB,19.0,2.0,920.0,0.0,0.0
+sph,1,1080,em_-6,one view per electrode,LQRSV,39.0,1.0,1001.0,0.0,2.0
+sph,1,1080,em_-6,one view per electrode,NSIVCB,28.0,4.0,762.0,1.0,0.0
+sph,1,1080,em_-6,one view per electrode,NSR,986.0,793.0,33.0,6.0,1.0
+sph,1,1080,em_-6,one view per electrode,PAC,46.0,5.0,581.0,1.0,1.0
+sph,1,1080,em_-6,one view per electrode,PVC,59.0,34.0,860.0,0.0,3.0
+sph,1,1080,em_-6,one view per electrode,SB,17.0,1.0,1051.0,0.0,0.0
+sph,1,1080,em_-6,one view per electrode,STach,26.0,10.0,1043.0,1.0,0.0
+sph,1,1080,em_-6,one view per electrode,SA,96.0,6.0,821.0,0.0,6.0
+sph,1,1080,em_-6,one view per electrode,TAb,80.0,4.0,837.0,0.0,2.0
+sph,1,1080,em_-6,one view per electrode,TInv,25.0,0.0,1019.0,0.0,2.0
+sph,1,1080,em_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_-6,one view per electrode,STD,80.0,6.0,741.0,0.0,3.0
+sph,1,1080,em_-6,one view per electrode,"recordings, any label",,,,12.0,28.0
+sph,1,1080,em_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,6.0,27.0
+sph,1,1080,em_-6,output margin,AF,40.0,13.0,933.0,0.0,1.0
+sph,1,1080,em_-6,output margin,IAVB,15.0,0.0,933.0,0.0,0.0
+sph,1,1080,em_-6,output margin,RBBB,26.0,20.0,1046.0,0.0,0.0
+sph,1,1080,em_-6,output margin,IRBBB,30.0,2.0,981.0,0.0,0.0
+sph,1,1080,em_-6,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,em_-6,output margin,LAnFB,19.0,12.0,1007.0,1.0,0.0
+sph,1,1080,em_-6,output margin,LQRSV,39.0,0.0,698.0,0.0,1.0
+sph,1,1080,em_-6,output margin,NSIVCB,28.0,0.0,573.0,0.0,0.0
+sph,1,1080,em_-6,output margin,NSR,986.0,958.0,13.0,11.0,0.0
+sph,1,1080,em_-6,output margin,PAC,46.0,5.0,527.0,1.0,0.0
+sph,1,1080,em_-6,output margin,PVC,59.0,39.0,978.0,0.0,3.0
+sph,1,1080,em_-6,output margin,SB,17.0,2.0,972.0,0.0,0.0
+sph,1,1080,em_-6,output margin,STach,26.0,19.0,1032.0,1.0,0.0
+sph,1,1080,em_-6,output margin,SA,96.0,2.0,488.0,0.0,3.0
+sph,1,1080,em_-6,output margin,TAb,80.0,1.0,476.0,0.0,0.0
+sph,1,1080,em_-6,output margin,TInv,25.0,0.0,853.0,0.0,1.0
+sph,1,1080,em_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_-6,output margin,STD,80.0,4.0,425.0,0.0,0.0
+sph,1,1080,em_-6,output margin,"recordings, any label",,,,14.0,13.0
+sph,1,1080,em_-6,output margin,"recordings, any label but sinus rhythm",,,,3.0,13.0
+sph,1,1080,em_-6,repaired margin,AF,40.0,35.0,1019.0,2.0,0.0
+sph,1,1080,em_-6,repaired margin,IAVB,15.0,10.0,1059.0,0.0,0.0
+sph,1,1080,em_-6,repaired margin,RBBB,26.0,25.0,1047.0,0.0,0.0
+sph,1,1080,em_-6,repaired margin,IRBBB,30.0,2.0,1032.0,1.0,1.0
+sph,1,1080,em_-6,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,em_-6,repaired margin,LAnFB,19.0,14.0,1034.0,1.0,0.0
+sph,1,1080,em_-6,repaired margin,LQRSV,39.0,16.0,979.0,0.0,0.0
+sph,1,1080,em_-6,repaired margin,NSIVCB,28.0,8.0,991.0,1.0,0.0
+sph,1,1080,em_-6,repaired margin,NSR,986.0,970.0,80.0,0.0,0.0
+sph,1,1080,em_-6,repaired margin,PAC,46.0,19.0,927.0,0.0,0.0
+sph,1,1080,em_-6,repaired margin,PVC,59.0,54.0,1018.0,0.0,0.0
+sph,1,1080,em_-6,repaired margin,SB,17.0,11.0,1055.0,0.0,0.0
+sph,1,1080,em_-6,repaired margin,STach,26.0,24.0,1049.0,0.0,0.0
+sph,1,1080,em_-6,repaired margin,SA,96.0,55.0,904.0,0.0,0.0
+sph,1,1080,em_-6,repaired margin,TAb,80.0,40.0,906.0,3.0,0.0
+sph,1,1080,em_-6,repaired margin,TInv,25.0,13.0,1031.0,1.0,0.0
+sph,1,1080,em_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_-6,repaired margin,STD,80.0,28.0,918.0,0.0,0.0
+sph,1,1080,em_-6,repaired margin,"recordings, any label",,,,9.0,5.0
+sph,1,1080,em_-6,repaired margin,"recordings, any label but sinus rhythm",,,,9.0,5.0
+sph,1,1080,em_-6,"output margin, each kind",AF,40.0,23.0,972.0,1.0,2.0
+sph,1,1080,em_-6,"output margin, each kind",IAVB,15.0,3.0,998.0,0.0,2.0
+sph,1,1080,em_-6,"output margin, each kind",RBBB,26.0,22.0,1046.0,0.0,0.0
+sph,1,1080,em_-6,"output margin, each kind",IRBBB,30.0,5.0,1007.0,0.0,1.0
+sph,1,1080,em_-6,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,em_-6,"output margin, each kind",LAnFB,19.0,15.0,1024.0,2.0,0.0
+sph,1,1080,em_-6,"output margin, each kind",LQRSV,39.0,3.0,846.0,0.0,8.0
+sph,1,1080,em_-6,"output margin, each kind",NSIVCB,28.0,1.0,769.0,0.0,1.0
+sph,1,1080,em_-6,"output margin, each kind",NSR,986.0,978.0,18.0,22.0,0.0
+sph,1,1080,em_-6,"output margin, each kind",PAC,46.0,13.0,737.0,3.0,1.0
+sph,1,1080,em_-6,"output margin, each kind",PVC,59.0,43.0,998.0,0.0,4.0
+sph,1,1080,em_-6,"output margin, each kind",SB,17.0,4.0,996.0,0.0,0.0
+sph,1,1080,em_-6,"output margin, each kind",STach,26.0,22.0,1037.0,3.0,0.0
+sph,1,1080,em_-6,"output margin, each kind",SA,96.0,8.0,670.0,2.0,9.0
+sph,1,1080,em_-6,"output margin, each kind",TAb,80.0,12.0,615.0,2.0,4.0
+sph,1,1080,em_-6,"output margin, each kind",TInv,25.0,4.0,905.0,2.0,2.0
+sph,1,1080,em_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_-6,"output margin, each kind",STD,80.0,13.0,575.0,8.0,1.0
+sph,1,1080,em_-6,"output margin, each kind","recordings, any label",,,,43.0,38.0
+sph,1,1080,em_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,23.0,38.0
+sph,1,1080,em_-6,"repaired margin, each kind",AF,40.0,38.0,1031.0,2.0,0.0
+sph,1,1080,em_-6,"repaired margin, each kind",IAVB,15.0,13.0,1064.0,0.0,0.0
+sph,1,1080,em_-6,"repaired margin, each kind",RBBB,26.0,25.0,1048.0,1.0,1.0
+sph,1,1080,em_-6,"repaired margin, each kind",IRBBB,30.0,6.0,1048.0,2.0,4.0
+sph,1,1080,em_-6,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,em_-6,"repaired margin, each kind",LAnFB,19.0,14.0,1052.0,3.0,0.0
+sph,1,1080,em_-6,"repaired margin, each kind",LQRSV,39.0,25.0,1023.0,3.0,1.0
+sph,1,1080,em_-6,"repaired margin, each kind",NSIVCB,28.0,13.0,1044.0,1.0,2.0
+sph,1,1080,em_-6,"repaired margin, each kind",NSR,986.0,980.0,89.0,0.0,2.0
+sph,1,1080,em_-6,"repaired margin, each kind",PAC,46.0,23.0,1016.0,0.0,2.0
+sph,1,1080,em_-6,"repaired margin, each kind",PVC,59.0,54.0,1021.0,0.0,2.0
+sph,1,1080,em_-6,"repaired margin, each kind",SB,17.0,12.0,1062.0,0.0,0.0
+sph,1,1080,em_-6,"repaired margin, each kind",STach,26.0,24.0,1052.0,1.0,0.0
+sph,1,1080,em_-6,"repaired margin, each kind",SA,96.0,74.0,968.0,0.0,5.0
+sph,1,1080,em_-6,"repaired margin, each kind",TAb,80.0,51.0,975.0,6.0,4.0
+sph,1,1080,em_-6,"repaired margin, each kind",TInv,25.0,18.0,1049.0,1.0,1.0
+sph,1,1080,em_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_-6,"repaired margin, each kind",STD,80.0,43.0,977.0,1.0,7.0
+sph,1,1080,em_-6,"repaired margin, each kind","recordings, any label",,,,21.0,35.0
+sph,1,1080,em_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,21.0,33.0
+sph,1,1080,em_-6,no protection,AF,40.0,28.0,1028.0,12.0,12.0
+sph,1,1080,em_-6,no protection,IAVB,15.0,7.0,1063.0,2.0,8.0
+sph,1,1080,em_-6,no protection,RBBB,26.0,23.0,1054.0,0.0,3.0
+sph,1,1080,em_-6,no protection,IRBBB,30.0,21.0,1047.0,3.0,9.0
+sph,1,1080,em_-6,no protection,LBBB,4.0,4.0,1076.0,0.0,0.0
+sph,1,1080,em_-6,no protection,LAnFB,19.0,15.0,1059.0,2.0,4.0
+sph,1,1080,em_-6,no protection,LQRSV,39.0,9.0,1038.0,3.0,30.0
+sph,1,1080,em_-6,no protection,NSIVCB,28.0,15.0,1033.0,19.0,13.0
+sph,1,1080,em_-6,no protection,NSR,986.0,979.0,72.0,22.0,7.0
+sph,1,1080,em_-6,no protection,PAC,46.0,33.0,956.0,78.0,13.0
+sph,1,1080,em_-6,no protection,PVC,59.0,52.0,1016.0,5.0,7.0
+sph,1,1080,em_-6,no protection,SB,17.0,4.0,1063.0,0.0,13.0
+sph,1,1080,em_-6,no protection,STach,26.0,22.0,1051.0,3.0,4.0
+sph,1,1080,em_-6,no protection,SA,96.0,36.0,971.0,13.0,60.0
+sph,1,1080,em_-6,no protection,TAb,80.0,39.0,978.0,22.0,41.0
+sph,1,1080,em_-6,no protection,TInv,25.0,18.0,1037.0,18.0,7.0
+sph,1,1080,em_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_-6,no protection,STD,80.0,60.0,932.0,68.0,20.0
+sph,1,1080,em_-6,no protection,"recordings, any label",,,,211.0,210.0
+sph,1,1080,em_-6,no protection,"recordings, any label but sinus rhythm",,,,198.0,208.0
+sph,1,1080,ma_-6,certificate,AF,40.0,33.0,1026.0,3.0,2.0
+sph,1,1080,ma_-6,certificate,IAVB,15.0,8.0,1055.0,0.0,3.0
+sph,1,1080,ma_-6,certificate,RBBB,26.0,18.0,1046.0,3.0,2.0
+sph,1,1080,ma_-6,certificate,IRBBB,30.0,9.0,1033.0,3.0,4.0
+sph,1,1080,ma_-6,certificate,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,ma_-6,certificate,LAnFB,19.0,7.0,1036.0,0.0,0.0
+sph,1,1080,ma_-6,certificate,LQRSV,39.0,14.0,988.0,0.0,0.0
+sph,1,1080,ma_-6,certificate,NSIVCB,28.0,9.0,1011.0,1.0,3.0
+sph,1,1080,ma_-6,certificate,NSR,986.0,965.0,67.0,4.0,1.0
+sph,1,1080,ma_-6,certificate,PAC,46.0,9.0,946.0,3.0,5.0
+sph,1,1080,ma_-6,certificate,PVC,59.0,46.0,1013.0,1.0,1.0
+sph,1,1080,ma_-6,certificate,SB,17.0,11.0,1047.0,0.0,0.0
+sph,1,1080,ma_-6,certificate,STach,26.0,25.0,1042.0,5.0,0.0
+sph,1,1080,ma_-6,certificate,SA,96.0,40.0,884.0,2.0,4.0
+sph,1,1080,ma_-6,certificate,TAb,80.0,35.0,904.0,1.0,2.0
+sph,1,1080,ma_-6,certificate,TInv,25.0,7.0,1028.0,0.0,2.0
+sph,1,1080,ma_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,ma_-6,certificate,STD,80.0,20.0,910.0,0.0,4.0
+sph,1,1080,ma_-6,certificate,"recordings, any label",,,,25.0,32.0
+sph,1,1080,ma_-6,certificate,"recordings, any label but sinus rhythm",,,,21.0,31.0
+sph,1,1080,ma_-6,without evidence term,AF,40.0,28.0,1022.0,3.0,2.0
+sph,1,1080,ma_-6,without evidence term,IAVB,15.0,2.0,1055.0,0.0,3.0
+sph,1,1080,ma_-6,without evidence term,RBBB,26.0,13.0,1047.0,0.0,1.0
+sph,1,1080,ma_-6,without evidence term,IRBBB,30.0,8.0,1023.0,0.0,2.0
+sph,1,1080,ma_-6,without evidence term,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,ma_-6,without evidence term,LAnFB,19.0,2.0,1021.0,0.0,0.0
+sph,1,1080,ma_-6,without evidence term,LQRSV,39.0,3.0,983.0,0.0,0.0
+sph,1,1080,ma_-6,without evidence term,NSIVCB,28.0,5.0,977.0,1.0,2.0
+sph,1,1080,ma_-6,without evidence term,NSR,986.0,948.0,53.0,2.0,1.0
+sph,1,1080,ma_-6,without evidence term,PAC,46.0,3.0,862.0,2.0,2.0
+sph,1,1080,ma_-6,without evidence term,PVC,59.0,41.0,1007.0,1.0,1.0
+sph,1,1080,ma_-6,without evidence term,SB,17.0,6.0,1048.0,0.0,0.0
+sph,1,1080,ma_-6,without evidence term,STach,26.0,24.0,1043.0,3.0,0.0
+sph,1,1080,ma_-6,without evidence term,SA,96.0,31.0,798.0,1.0,1.0
+sph,1,1080,ma_-6,without evidence term,TAb,80.0,16.0,823.0,1.0,0.0
+sph,1,1080,ma_-6,without evidence term,TInv,25.0,0.0,1015.0,0.0,0.0
+sph,1,1080,ma_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,ma_-6,without evidence term,STD,80.0,6.0,798.0,0.0,0.0
+sph,1,1080,ma_-6,without evidence term,"recordings, any label",,,,13.0,15.0
+sph,1,1080,ma_-6,without evidence term,"recordings, any label but sinus rhythm",,,,11.0,14.0
+sph,1,1080,ma_-6,one view per electrode,AF,40.0,13.0,1015.0,3.0,1.0
+sph,1,1080,ma_-6,one view per electrode,IAVB,15.0,0.0,1057.0,0.0,3.0
+sph,1,1080,ma_-6,one view per electrode,RBBB,26.0,11.0,1047.0,0.0,0.0
+sph,1,1080,ma_-6,one view per electrode,IRBBB,30.0,7.0,1019.0,1.0,1.0
+sph,1,1080,ma_-6,one view per electrode,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,ma_-6,one view per electrode,LAnFB,19.0,3.0,1025.0,0.0,0.0
+sph,1,1080,ma_-6,one view per electrode,LQRSV,39.0,4.0,1002.0,0.0,0.0
+sph,1,1080,ma_-6,one view per electrode,NSIVCB,28.0,3.0,977.0,1.0,0.0
+sph,1,1080,ma_-6,one view per electrode,NSR,986.0,938.0,48.0,5.0,1.0
+sph,1,1080,ma_-6,one view per electrode,PAC,46.0,5.0,722.0,5.0,2.0
+sph,1,1080,ma_-6,one view per electrode,PVC,59.0,36.0,997.0,0.0,2.0
+sph,1,1080,ma_-6,one view per electrode,SB,17.0,3.0,1047.0,0.0,0.0
+sph,1,1080,ma_-6,one view per electrode,STach,26.0,23.0,1041.0,1.0,0.0
+sph,1,1080,ma_-6,one view per electrode,SA,96.0,24.0,772.0,1.0,2.0
+sph,1,1080,ma_-6,one view per electrode,TAb,80.0,23.0,791.0,2.0,0.0
+sph,1,1080,ma_-6,one view per electrode,TInv,25.0,1.0,1026.0,0.0,0.0
+sph,1,1080,ma_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,ma_-6,one view per electrode,STD,80.0,11.0,788.0,1.0,0.0
+sph,1,1080,ma_-6,one view per electrode,"recordings, any label",,,,20.0,11.0
+sph,1,1080,ma_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,15.0,10.0
+sph,1,1080,ma_-6,output margin,AF,40.0,21.0,966.0,1.0,0.0
+sph,1,1080,ma_-6,output margin,IAVB,15.0,1.0,1014.0,0.0,0.0
+sph,1,1080,ma_-6,output margin,RBBB,26.0,22.0,1045.0,0.0,0.0
+sph,1,1080,ma_-6,output margin,IRBBB,30.0,2.0,982.0,0.0,0.0
+sph,1,1080,ma_-6,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,ma_-6,output margin,LAnFB,19.0,13.0,1025.0,0.0,0.0
+sph,1,1080,ma_-6,output margin,LQRSV,39.0,1.0,613.0,0.0,0.0
+sph,1,1080,ma_-6,output margin,NSIVCB,28.0,0.0,743.0,0.0,1.0
+sph,1,1080,ma_-6,output margin,NSR,986.0,952.0,24.0,5.0,0.0
+sph,1,1080,ma_-6,output margin,PAC,46.0,5.0,599.0,2.0,1.0
+sph,1,1080,ma_-6,output margin,PVC,59.0,44.0,997.0,0.0,1.0
+sph,1,1080,ma_-6,output margin,SB,17.0,5.0,946.0,0.0,0.0
+sph,1,1080,ma_-6,output margin,STach,26.0,23.0,1039.0,2.0,0.0
+sph,1,1080,ma_-6,output margin,SA,96.0,18.0,407.0,0.0,0.0
+sph,1,1080,ma_-6,output margin,TAb,80.0,4.0,421.0,0.0,0.0
+sph,1,1080,ma_-6,output margin,TInv,25.0,1.0,910.0,0.0,0.0
+sph,1,1080,ma_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,ma_-6,output margin,STD,80.0,7.0,539.0,0.0,0.0
+sph,1,1080,ma_-6,output margin,"recordings, any label",,,,10.0,7.0
+sph,1,1080,ma_-6,output margin,"recordings, any label but sinus rhythm",,,,5.0,7.0
+sph,1,1080,ma_-6,repaired margin,AF,40.0,36.0,1020.0,1.0,0.0
+sph,1,1080,ma_-6,repaired margin,IAVB,15.0,10.0,1058.0,0.0,0.0
+sph,1,1080,ma_-6,repaired margin,RBBB,26.0,23.0,1047.0,0.0,1.0
+sph,1,1080,ma_-6,repaired margin,IRBBB,30.0,5.0,1033.0,1.0,0.0
+sph,1,1080,ma_-6,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,ma_-6,repaired margin,LAnFB,19.0,13.0,1034.0,1.0,0.0
+sph,1,1080,ma_-6,repaired margin,LQRSV,39.0,18.0,973.0,1.0,0.0
+sph,1,1080,ma_-6,repaired margin,NSIVCB,28.0,6.0,987.0,1.0,1.0
+sph,1,1080,ma_-6,repaired margin,NSR,986.0,967.0,81.0,0.0,0.0
+sph,1,1080,ma_-6,repaired margin,PAC,46.0,15.0,912.0,0.0,0.0
+sph,1,1080,ma_-6,repaired margin,PVC,59.0,53.0,1017.0,0.0,0.0
+sph,1,1080,ma_-6,repaired margin,SB,17.0,13.0,1051.0,0.0,0.0
+sph,1,1080,ma_-6,repaired margin,STach,26.0,23.0,1049.0,0.0,0.0
+sph,1,1080,ma_-6,repaired margin,SA,96.0,52.0,881.0,1.0,1.0
+sph,1,1080,ma_-6,repaired margin,TAb,80.0,35.0,903.0,3.0,1.0
+sph,1,1080,ma_-6,repaired margin,TInv,25.0,15.0,1026.0,0.0,0.0
+sph,1,1080,ma_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,ma_-6,repaired margin,STD,80.0,29.0,910.0,0.0,0.0
+sph,1,1080,ma_-6,repaired margin,"recordings, any label",,,,9.0,8.0
+sph,1,1080,ma_-6,repaired margin,"recordings, any label but sinus rhythm",,,,9.0,8.0
+sph,1,1080,ma_-6,"output margin, each kind",AF,40.0,33.0,986.0,1.0,0.0
+sph,1,1080,ma_-6,"output margin, each kind",IAVB,15.0,2.0,1040.0,0.0,0.0
+sph,1,1080,ma_-6,"output margin, each kind",RBBB,26.0,25.0,1045.0,0.0,0.0
+sph,1,1080,ma_-6,"output margin, each kind",IRBBB,30.0,9.0,1009.0,0.0,0.0
+sph,1,1080,ma_-6,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,ma_-6,"output margin, each kind",LAnFB,19.0,15.0,1035.0,1.0,0.0
+sph,1,1080,ma_-6,"output margin, each kind",LQRSV,39.0,2.0,759.0,0.0,0.0
+sph,1,1080,ma_-6,"output margin, each kind",NSIVCB,28.0,2.0,887.0,0.0,1.0
+sph,1,1080,ma_-6,"output margin, each kind",NSR,986.0,976.0,31.0,13.0,0.0
+sph,1,1080,ma_-6,"output margin, each kind",PAC,46.0,10.0,762.0,5.0,1.0
+sph,1,1080,ma_-6,"output margin, each kind",PVC,59.0,48.0,1006.0,0.0,1.0
+sph,1,1080,ma_-6,"output margin, each kind",SB,17.0,14.0,976.0,0.0,0.0
+sph,1,1080,ma_-6,"output margin, each kind",STach,26.0,24.0,1042.0,2.0,0.0
+sph,1,1080,ma_-6,"output margin, each kind",SA,96.0,30.0,585.0,2.0,1.0
+sph,1,1080,ma_-6,"output margin, each kind",TAb,80.0,28.0,551.0,6.0,0.0
+sph,1,1080,ma_-6,"output margin, each kind",TInv,25.0,10.0,962.0,3.0,0.0
+sph,1,1080,ma_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,ma_-6,"output margin, each kind",STD,80.0,23.0,658.0,3.0,0.0
+sph,1,1080,ma_-6,"output margin, each kind","recordings, any label",,,,36.0,8.0
+sph,1,1080,ma_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,23.0,8.0
+sph,1,1080,ma_-6,"repaired margin, each kind",AF,40.0,38.0,1030.0,2.0,0.0
+sph,1,1080,ma_-6,"repaired margin, each kind",IAVB,15.0,11.0,1064.0,0.0,1.0
+sph,1,1080,ma_-6,"repaired margin, each kind",RBBB,26.0,23.0,1051.0,1.0,3.0
+sph,1,1080,ma_-6,"repaired margin, each kind",IRBBB,30.0,9.0,1048.0,2.0,5.0
+sph,1,1080,ma_-6,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,ma_-6,"repaired margin, each kind",LAnFB,19.0,14.0,1052.0,1.0,0.0
+sph,1,1080,ma_-6,"repaired margin, each kind",LQRSV,39.0,25.0,1022.0,1.0,1.0
+sph,1,1080,ma_-6,"repaired margin, each kind",NSIVCB,28.0,13.0,1040.0,1.0,4.0
+sph,1,1080,ma_-6,"repaired margin, each kind",NSR,986.0,976.0,88.0,0.0,3.0
+sph,1,1080,ma_-6,"repaired margin, each kind",PAC,46.0,24.0,1017.0,1.0,3.0
+sph,1,1080,ma_-6,"repaired margin, each kind",PVC,59.0,54.0,1021.0,0.0,1.0
+sph,1,1080,ma_-6,"repaired margin, each kind",SB,17.0,13.0,1060.0,0.0,1.0
+sph,1,1080,ma_-6,"repaired margin, each kind",STach,26.0,24.0,1053.0,0.0,0.0
+sph,1,1080,ma_-6,"repaired margin, each kind",SA,96.0,73.0,964.0,2.0,5.0
+sph,1,1080,ma_-6,"repaired margin, each kind",TAb,80.0,52.0,962.0,6.0,5.0
+sph,1,1080,ma_-6,"repaired margin, each kind",TInv,25.0,19.0,1050.0,0.0,1.0
+sph,1,1080,ma_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,ma_-6,"repaired margin, each kind",STD,80.0,43.0,981.0,1.0,5.0
+sph,1,1080,ma_-6,"repaired margin, each kind","recordings, any label",,,,17.0,40.0
+sph,1,1080,ma_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,17.0,38.0
+sph,1,1080,ma_-6,no protection,AF,40.0,37.0,1031.0,9.0,3.0
+sph,1,1080,ma_-6,no protection,IAVB,15.0,7.0,1065.0,0.0,8.0
+sph,1,1080,ma_-6,no protection,RBBB,26.0,25.0,1054.0,0.0,1.0
+sph,1,1080,ma_-6,no protection,IRBBB,30.0,29.0,1046.0,4.0,1.0
+sph,1,1080,ma_-6,no protection,LBBB,4.0,4.0,1076.0,0.0,0.0
+sph,1,1080,ma_-6,no protection,LAnFB,19.0,15.0,1060.0,1.0,4.0
+sph,1,1080,ma_-6,no protection,LQRSV,39.0,14.0,1041.0,0.0,25.0
+sph,1,1080,ma_-6,no protection,NSIVCB,28.0,16.0,1045.0,7.0,12.0
+sph,1,1080,ma_-6,no protection,NSR,986.0,977.0,79.0,15.0,9.0
+sph,1,1080,ma_-6,no protection,PAC,46.0,40.0,964.0,70.0,6.0
+sph,1,1080,ma_-6,no protection,PVC,59.0,56.0,1017.0,4.0,3.0
+sph,1,1080,ma_-6,no protection,SB,17.0,16.0,1055.0,8.0,1.0
+sph,1,1080,ma_-6,no protection,STach,26.0,24.0,1052.0,2.0,2.0
+sph,1,1080,ma_-6,no protection,SA,96.0,66.0,955.0,29.0,30.0
+sph,1,1080,ma_-6,no protection,TAb,80.0,73.0,931.0,69.0,7.0
+sph,1,1080,ma_-6,no protection,TInv,25.0,20.0,1042.0,13.0,5.0
+sph,1,1080,ma_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,ma_-6,no protection,STD,80.0,66.0,925.0,75.0,14.0
+sph,1,1080,ma_-6,no protection,"recordings, any label",,,,232.0,119.0
+sph,1,1080,ma_-6,no protection,"recordings, any label but sinus rhythm",,,,222.0,112.0
+sph,1,1080,step_-6,certificate,AF,40.0,32.0,1024.0,3.0,2.0
+sph,1,1080,step_-6,certificate,IAVB,15.0,7.0,1056.0,0.0,3.0
+sph,1,1080,step_-6,certificate,RBBB,26.0,18.0,1047.0,1.0,1.0
+sph,1,1080,step_-6,certificate,IRBBB,30.0,5.0,1034.0,2.0,5.0
+sph,1,1080,step_-6,certificate,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,step_-6,certificate,LAnFB,19.0,6.0,1027.0,0.0,0.0
+sph,1,1080,step_-6,certificate,LQRSV,39.0,9.0,992.0,0.0,2.0
+sph,1,1080,step_-6,certificate,NSIVCB,28.0,8.0,979.0,1.0,1.0
+sph,1,1080,step_-6,certificate,NSR,986.0,958.0,58.0,2.0,2.0
+sph,1,1080,step_-6,certificate,PAC,46.0,9.0,909.0,3.0,5.0
+sph,1,1080,step_-6,certificate,PVC,59.0,50.0,1009.0,0.0,1.0
+sph,1,1080,step_-6,certificate,SB,17.0,13.0,1046.0,0.0,1.0
+sph,1,1080,step_-6,certificate,STach,26.0,25.0,1042.0,4.0,0.0
+sph,1,1080,step_-6,certificate,SA,96.0,36.0,850.0,1.0,2.0
+sph,1,1080,step_-6,certificate,TAb,80.0,18.0,888.0,0.0,3.0
+sph,1,1080,step_-6,certificate,TInv,25.0,5.0,1022.0,0.0,3.0
+sph,1,1080,step_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,step_-6,certificate,STD,80.0,16.0,844.0,0.0,1.0
+sph,1,1080,step_-6,certificate,"recordings, any label",,,,17.0,31.0
+sph,1,1080,step_-6,certificate,"recordings, any label but sinus rhythm",,,,15.0,29.0
+sph,1,1080,step_-6,without evidence term,AF,40.0,30.0,1023.0,3.0,2.0
+sph,1,1080,step_-6,without evidence term,IAVB,15.0,2.0,1054.0,0.0,1.0
+sph,1,1080,step_-6,without evidence term,RBBB,26.0,14.0,1046.0,0.0,1.0
+sph,1,1080,step_-6,without evidence term,IRBBB,30.0,7.0,1034.0,0.0,6.0
+sph,1,1080,step_-6,without evidence term,LBBB,4.0,1.0,1076.0,0.0,2.0
+sph,1,1080,step_-6,without evidence term,LAnFB,19.0,2.0,1014.0,0.0,0.0
+sph,1,1080,step_-6,without evidence term,LQRSV,39.0,5.0,989.0,0.0,2.0
+sph,1,1080,step_-6,without evidence term,NSIVCB,28.0,4.0,945.0,1.0,0.0
+sph,1,1080,step_-6,without evidence term,NSR,986.0,950.0,54.0,1.0,1.0
+sph,1,1080,step_-6,without evidence term,PAC,46.0,9.0,867.0,2.0,2.0
+sph,1,1080,step_-6,without evidence term,PVC,59.0,46.0,1006.0,0.0,1.0
+sph,1,1080,step_-6,without evidence term,SB,17.0,8.0,1046.0,0.0,0.0
+sph,1,1080,step_-6,without evidence term,STach,26.0,25.0,1044.0,4.0,0.0
+sph,1,1080,step_-6,without evidence term,SA,96.0,27.0,813.0,0.0,2.0
+sph,1,1080,step_-6,without evidence term,TAb,80.0,10.0,856.0,1.0,2.0
+sph,1,1080,step_-6,without evidence term,TInv,25.0,1.0,1016.0,0.0,0.0
+sph,1,1080,step_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,step_-6,without evidence term,STD,80.0,12.0,781.0,0.0,0.0
+sph,1,1080,step_-6,without evidence term,"recordings, any label",,,,12.0,22.0
+sph,1,1080,step_-6,without evidence term,"recordings, any label but sinus rhythm",,,,11.0,21.0
+sph,1,1080,step_-6,one view per electrode,AF,40.0,19.0,1015.0,2.0,2.0
+sph,1,1080,step_-6,one view per electrode,IAVB,15.0,1.0,1053.0,0.0,3.0
+sph,1,1080,step_-6,one view per electrode,RBBB,26.0,13.0,1047.0,1.0,0.0
+sph,1,1080,step_-6,one view per electrode,IRBBB,30.0,4.0,1032.0,0.0,3.0
+sph,1,1080,step_-6,one view per electrode,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,step_-6,one view per electrode,LAnFB,19.0,1.0,1017.0,0.0,0.0
+sph,1,1080,step_-6,one view per electrode,LQRSV,39.0,1.0,1005.0,0.0,1.0
+sph,1,1080,step_-6,one view per electrode,NSIVCB,28.0,3.0,916.0,1.0,0.0
+sph,1,1080,step_-6,one view per electrode,NSR,986.0,938.0,47.0,5.0,1.0
+sph,1,1080,step_-6,one view per electrode,PAC,46.0,10.0,642.0,2.0,0.0
+sph,1,1080,step_-6,one view per electrode,PVC,59.0,39.0,928.0,0.0,1.0
+sph,1,1080,step_-6,one view per electrode,SB,17.0,1.0,1047.0,0.0,0.0
+sph,1,1080,step_-6,one view per electrode,STach,26.0,21.0,1043.0,2.0,0.0
+sph,1,1080,step_-6,one view per electrode,SA,96.0,19.0,769.0,0.0,3.0
+sph,1,1080,step_-6,one view per electrode,TAb,80.0,14.0,832.0,1.0,1.0
+sph,1,1080,step_-6,one view per electrode,TInv,25.0,2.0,1020.0,0.0,0.0
+sph,1,1080,step_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,step_-6,one view per electrode,STD,80.0,16.0,706.0,0.0,0.0
+sph,1,1080,step_-6,one view per electrode,"recordings, any label",,,,14.0,15.0
+sph,1,1080,step_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,9.0,14.0
+sph,1,1080,step_-6,output margin,AF,40.0,25.0,983.0,0.0,0.0
+sph,1,1080,step_-6,output margin,IAVB,15.0,0.0,1016.0,0.0,0.0
+sph,1,1080,step_-6,output margin,RBBB,26.0,22.0,1047.0,0.0,0.0
+sph,1,1080,step_-6,output margin,IRBBB,30.0,3.0,994.0,0.0,0.0
+sph,1,1080,step_-6,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,step_-6,output margin,LAnFB,19.0,13.0,1027.0,0.0,0.0
+sph,1,1080,step_-6,output margin,LQRSV,39.0,0.0,724.0,0.0,0.0
+sph,1,1080,step_-6,output margin,NSIVCB,28.0,0.0,719.0,0.0,1.0
+sph,1,1080,step_-6,output margin,NSR,986.0,940.0,29.0,3.0,0.0
+sph,1,1080,step_-6,output margin,PAC,46.0,6.0,565.0,1.0,0.0
+sph,1,1080,step_-6,output margin,PVC,59.0,49.0,970.0,3.0,1.0
+sph,1,1080,step_-6,output margin,SB,17.0,4.0,981.0,0.0,0.0
+sph,1,1080,step_-6,output margin,STach,26.0,20.0,1047.0,0.0,0.0
+sph,1,1080,step_-6,output margin,SA,96.0,16.0,403.0,2.0,0.0
+sph,1,1080,step_-6,output margin,TAb,80.0,5.0,475.0,0.0,1.0
+sph,1,1080,step_-6,output margin,TInv,25.0,2.0,902.0,0.0,1.0
+sph,1,1080,step_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,step_-6,output margin,STD,80.0,8.0,485.0,1.0,0.0
+sph,1,1080,step_-6,output margin,"recordings, any label",,,,9.0,8.0
+sph,1,1080,step_-6,output margin,"recordings, any label but sinus rhythm",,,,6.0,8.0
+sph,1,1080,step_-6,repaired margin,AF,40.0,35.0,1015.0,1.0,0.0
+sph,1,1080,step_-6,repaired margin,IAVB,15.0,11.0,1059.0,0.0,0.0
+sph,1,1080,step_-6,repaired margin,RBBB,26.0,21.0,1046.0,0.0,2.0
+sph,1,1080,step_-6,repaired margin,IRBBB,30.0,5.0,1030.0,1.0,1.0
+sph,1,1080,step_-6,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,step_-6,repaired margin,LAnFB,19.0,14.0,1035.0,1.0,0.0
+sph,1,1080,step_-6,repaired margin,LQRSV,39.0,15.0,968.0,1.0,0.0
+sph,1,1080,step_-6,repaired margin,NSIVCB,28.0,7.0,1000.0,0.0,0.0
+sph,1,1080,step_-6,repaired margin,NSR,986.0,967.0,78.0,0.0,1.0
+sph,1,1080,step_-6,repaired margin,PAC,46.0,17.0,922.0,1.0,0.0
+sph,1,1080,step_-6,repaired margin,PVC,59.0,53.0,1016.0,1.0,0.0
+sph,1,1080,step_-6,repaired margin,SB,17.0,12.0,1051.0,1.0,0.0
+sph,1,1080,step_-6,repaired margin,STach,26.0,23.0,1050.0,0.0,0.0
+sph,1,1080,step_-6,repaired margin,SA,96.0,51.0,899.0,1.0,1.0
+sph,1,1080,step_-6,repaired margin,TAb,80.0,35.0,913.0,4.0,0.0
+sph,1,1080,step_-6,repaired margin,TInv,25.0,11.0,1028.0,1.0,0.0
+sph,1,1080,step_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,step_-6,repaired margin,STD,80.0,28.0,910.0,0.0,1.0
+sph,1,1080,step_-6,repaired margin,"recordings, any label",,,,13.0,10.0
+sph,1,1080,step_-6,repaired margin,"recordings, any label but sinus rhythm",,,,13.0,9.0
+sph,1,1080,step_-6,"output margin, each kind",AF,40.0,34.0,998.0,1.0,0.0
+sph,1,1080,step_-6,"output margin, each kind",IAVB,15.0,3.0,1042.0,0.0,0.0
+sph,1,1080,step_-6,"output margin, each kind",RBBB,26.0,26.0,1047.0,1.0,0.0
+sph,1,1080,step_-6,"output margin, each kind",IRBBB,30.0,5.0,1019.0,0.0,0.0
+sph,1,1080,step_-6,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,step_-6,"output margin, each kind",LAnFB,19.0,16.0,1040.0,1.0,0.0
+sph,1,1080,step_-6,"output margin, each kind",LQRSV,39.0,3.0,846.0,0.0,3.0
+sph,1,1080,step_-6,"output margin, each kind",NSIVCB,28.0,1.0,867.0,0.0,1.0
+sph,1,1080,step_-6,"output margin, each kind",NSR,986.0,967.0,36.0,7.0,0.0
+sph,1,1080,step_-6,"output margin, each kind",PAC,46.0,12.0,734.0,2.0,2.0
+sph,1,1080,step_-6,"output margin, each kind",PVC,59.0,52.0,990.0,4.0,2.0
+sph,1,1080,step_-6,"output margin, each kind",SB,17.0,8.0,1005.0,0.0,0.0
+sph,1,1080,step_-6,"output margin, each kind",STach,26.0,22.0,1048.0,0.0,0.0
+sph,1,1080,step_-6,"output margin, each kind",SA,96.0,28.0,593.0,4.0,0.0
+sph,1,1080,step_-6,"output margin, each kind",TAb,80.0,19.0,604.0,3.0,2.0
+sph,1,1080,step_-6,"output margin, each kind",TInv,25.0,6.0,937.0,3.0,2.0
+sph,1,1080,step_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,step_-6,"output margin, each kind",STD,80.0,31.0,604.0,5.0,0.0
+sph,1,1080,step_-6,"output margin, each kind","recordings, any label",,,,27.0,16.0
+sph,1,1080,step_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,20.0,16.0
+sph,1,1080,step_-6,"repaired margin, each kind",AF,40.0,37.0,1034.0,2.0,0.0
+sph,1,1080,step_-6,"repaired margin, each kind",IAVB,15.0,11.0,1065.0,0.0,0.0
+sph,1,1080,step_-6,"repaired margin, each kind",RBBB,26.0,21.0,1048.0,2.0,4.0
+sph,1,1080,step_-6,"repaired margin, each kind",IRBBB,30.0,9.0,1049.0,1.0,2.0
+sph,1,1080,step_-6,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,step_-6,"repaired margin, each kind",LAnFB,19.0,16.0,1054.0,1.0,0.0
+sph,1,1080,step_-6,"repaired margin, each kind",LQRSV,39.0,26.0,1027.0,1.0,1.0
+sph,1,1080,step_-6,"repaired margin, each kind",NSIVCB,28.0,16.0,1047.0,0.0,2.0
+sph,1,1080,step_-6,"repaired margin, each kind",NSR,986.0,974.0,86.0,2.0,3.0
+sph,1,1080,step_-6,"repaired margin, each kind",PAC,46.0,23.0,1015.0,2.0,1.0
+sph,1,1080,step_-6,"repaired margin, each kind",PVC,59.0,54.0,1020.0,1.0,0.0
+sph,1,1080,step_-6,"repaired margin, each kind",SB,17.0,14.0,1061.0,1.0,1.0
+sph,1,1080,step_-6,"repaired margin, each kind",STach,26.0,25.0,1053.0,0.0,0.0
+sph,1,1080,step_-6,"repaired margin, each kind",SA,96.0,66.0,964.0,2.0,8.0
+sph,1,1080,step_-6,"repaired margin, each kind",TAb,80.0,49.0,970.0,5.0,5.0
+sph,1,1080,step_-6,"repaired margin, each kind",TInv,25.0,16.0,1050.0,1.0,3.0
+sph,1,1080,step_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,step_-6,"repaired margin, each kind",STD,80.0,41.0,976.0,0.0,8.0
+sph,1,1080,step_-6,"repaired margin, each kind","recordings, any label",,,,20.0,40.0
+sph,1,1080,step_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,18.0,38.0
+sph,1,1080,step_-6,no protection,AF,40.0,37.0,1033.0,7.0,3.0
+sph,1,1080,step_-6,no protection,IAVB,15.0,7.0,1064.0,1.0,8.0
+sph,1,1080,step_-6,no protection,RBBB,26.0,26.0,1053.0,1.0,0.0
+sph,1,1080,step_-6,no protection,IRBBB,30.0,23.0,1050.0,0.0,7.0
+sph,1,1080,step_-6,no protection,LBBB,4.0,4.0,1076.0,0.0,0.0
+sph,1,1080,step_-6,no protection,LAnFB,19.0,16.0,1060.0,1.0,3.0
+sph,1,1080,step_-6,no protection,LQRSV,39.0,10.0,1041.0,0.0,29.0
+sph,1,1080,step_-6,no protection,NSIVCB,28.0,17.0,1044.0,8.0,11.0
+sph,1,1080,step_-6,no protection,NSR,986.0,968.0,85.0,9.0,18.0
+sph,1,1080,step_-6,no protection,PAC,46.0,38.0,958.0,76.0,8.0
+sph,1,1080,step_-6,no protection,PVC,59.0,55.0,1007.0,14.0,4.0
+sph,1,1080,step_-6,no protection,SB,17.0,11.0,1062.0,1.0,6.0
+sph,1,1080,step_-6,no protection,STach,26.0,22.0,1054.0,0.0,4.0
+sph,1,1080,step_-6,no protection,SA,96.0,59.0,952.0,32.0,37.0
+sph,1,1080,step_-6,no protection,TAb,80.0,56.0,963.0,37.0,24.0
+sph,1,1080,step_-6,no protection,TInv,25.0,19.0,1038.0,17.0,6.0
+sph,1,1080,step_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,step_-6,no protection,STD,80.0,73.0,904.0,96.0,7.0
+sph,1,1080,step_-6,no protection,"recordings, any label",,,,230.0,151.0
+sph,1,1080,step_-6,no protection,"recordings, any label but sinus rhythm",,,,224.0,139.0
+sph,1,1080,other_-6,certificate,AF,40.0,33.0,1009.0,6.0,2.0
+sph,1,1080,other_-6,certificate,IAVB,15.0,4.0,1056.0,0.0,2.0
+sph,1,1080,other_-6,certificate,RBBB,26.0,21.0,1045.0,1.0,1.0
+sph,1,1080,other_-6,certificate,IRBBB,30.0,6.0,1037.0,2.0,4.0
+sph,1,1080,other_-6,certificate,LBBB,4.0,1.0,1076.0,0.0,2.0
+sph,1,1080,other_-6,certificate,LAnFB,19.0,2.0,979.0,0.0,1.0
+sph,1,1080,other_-6,certificate,LQRSV,39.0,12.0,992.0,1.0,1.0
+sph,1,1080,other_-6,certificate,NSIVCB,28.0,5.0,991.0,1.0,0.0
+sph,1,1080,other_-6,certificate,NSR,986.0,953.0,67.0,3.0,3.0
+sph,1,1080,other_-6,certificate,PAC,46.0,4.0,915.0,2.0,5.0
+sph,1,1080,other_-6,certificate,PVC,59.0,49.0,1009.0,1.0,1.0
+sph,1,1080,other_-6,certificate,SB,17.0,11.0,1046.0,0.0,0.0
+sph,1,1080,other_-6,certificate,STach,26.0,26.0,1044.0,4.0,0.0
+sph,1,1080,other_-6,certificate,SA,96.0,33.0,889.0,1.0,6.0
+sph,1,1080,other_-6,certificate,TAb,80.0,23.0,920.0,1.0,5.0
+sph,1,1080,other_-6,certificate,TInv,25.0,6.0,1026.0,0.0,4.0
+sph,1,1080,other_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,other_-6,certificate,STD,80.0,11.0,884.0,0.0,4.0
+sph,1,1080,other_-6,certificate,"recordings, any label",,,,21.0,37.0
+sph,1,1080,other_-6,certificate,"recordings, any label but sinus rhythm",,,,18.0,34.0
+sph,1,1080,other_-6,without evidence term,AF,40.0,29.0,1003.0,6.0,1.0
+sph,1,1080,other_-6,without evidence term,IAVB,15.0,1.0,1057.0,0.0,2.0
+sph,1,1080,other_-6,without evidence term,RBBB,26.0,17.0,1044.0,0.0,1.0
+sph,1,1080,other_-6,without evidence term,IRBBB,30.0,3.0,1030.0,0.0,4.0
+sph,1,1080,other_-6,without evidence term,LBBB,4.0,1.0,1076.0,0.0,3.0
+sph,1,1080,other_-6,without evidence term,LAnFB,19.0,1.0,960.0,0.0,1.0
+sph,1,1080,other_-6,without evidence term,LQRSV,39.0,6.0,988.0,0.0,1.0
+sph,1,1080,other_-6,without evidence term,NSIVCB,28.0,3.0,971.0,1.0,0.0
+sph,1,1080,other_-6,without evidence term,NSR,986.0,931.0,60.0,1.0,2.0
+sph,1,1080,other_-6,without evidence term,PAC,46.0,3.0,872.0,2.0,2.0
+sph,1,1080,other_-6,without evidence term,PVC,59.0,44.0,1001.0,1.0,1.0
+sph,1,1080,other_-6,without evidence term,SB,17.0,7.0,1046.0,0.0,0.0
+sph,1,1080,other_-6,without evidence term,STach,26.0,25.0,1041.0,1.0,0.0
+sph,1,1080,other_-6,without evidence term,SA,96.0,24.0,855.0,0.0,6.0
+sph,1,1080,other_-6,without evidence term,TAb,80.0,11.0,922.0,0.0,4.0
+sph,1,1080,other_-6,without evidence term,TInv,25.0,1.0,1014.0,0.0,3.0
+sph,1,1080,other_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,other_-6,without evidence term,STD,80.0,5.0,821.0,0.0,0.0
+sph,1,1080,other_-6,without evidence term,"recordings, any label",,,,11.0,29.0
+sph,1,1080,other_-6,without evidence term,"recordings, any label but sinus rhythm",,,,10.0,27.0
+sph,1,1080,other_-6,one view per electrode,AF,40.0,20.0,773.0,3.0,1.0
+sph,1,1080,other_-6,one view per electrode,IAVB,15.0,0.0,1040.0,0.0,2.0
+sph,1,1080,other_-6,one view per electrode,RBBB,26.0,13.0,961.0,0.0,1.0
+sph,1,1080,other_-6,one view per electrode,IRBBB,30.0,3.0,1015.0,0.0,4.0
+sph,1,1080,other_-6,one view per electrode,LBBB,4.0,0.0,1076.0,0.0,2.0
+sph,1,1080,other_-6,one view per electrode,LAnFB,19.0,2.0,832.0,0.0,0.0
+sph,1,1080,other_-6,one view per electrode,LQRSV,39.0,4.0,997.0,0.0,2.0
+sph,1,1080,other_-6,one view per electrode,NSIVCB,28.0,2.0,895.0,1.0,0.0
+sph,1,1080,other_-6,one view per electrode,NSR,986.0,454.0,57.0,0.0,2.0
+sph,1,1080,other_-6,one view per electrode,PAC,46.0,4.0,545.0,2.0,2.0
+sph,1,1080,other_-6,one view per electrode,PVC,59.0,35.0,820.0,0.0,1.0
+sph,1,1080,other_-6,one view per electrode,SB,17.0,0.0,1049.0,0.0,0.0
+sph,1,1080,other_-6,one view per electrode,STach,26.0,11.0,1011.0,1.0,0.0
+sph,1,1080,other_-6,one view per electrode,SA,96.0,5.0,772.0,1.0,7.0
+sph,1,1080,other_-6,one view per electrode,TAb,80.0,4.0,912.0,0.0,2.0
+sph,1,1080,other_-6,one view per electrode,TInv,25.0,0.0,1023.0,0.0,1.0
+sph,1,1080,other_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,other_-6,one view per electrode,STD,80.0,6.0,763.0,1.0,4.0
+sph,1,1080,other_-6,one view per electrode,"recordings, any label",,,,9.0,28.0
+sph,1,1080,other_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,9.0,26.0
+sph,1,1080,other_-6,output margin,AF,40.0,15.0,880.0,1.0,0.0
+sph,1,1080,other_-6,output margin,IAVB,15.0,0.0,1007.0,0.0,2.0
+sph,1,1080,other_-6,output margin,RBBB,26.0,15.0,1043.0,0.0,0.0
+sph,1,1080,other_-6,output margin,IRBBB,30.0,3.0,983.0,0.0,2.0
+sph,1,1080,other_-6,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,other_-6,output margin,LAnFB,19.0,6.0,985.0,0.0,0.0
+sph,1,1080,other_-6,output margin,LQRSV,39.0,1.0,772.0,0.0,7.0
+sph,1,1080,other_-6,output margin,NSIVCB,28.0,0.0,723.0,0.0,1.0
+sph,1,1080,other_-6,output margin,NSR,986.0,811.0,21.0,6.0,1.0
+sph,1,1080,other_-6,output margin,PAC,46.0,1.0,460.0,3.0,0.0
+sph,1,1080,other_-6,output margin,PVC,59.0,38.0,897.0,6.0,2.0
+sph,1,1080,other_-6,output margin,SB,17.0,0.0,1035.0,0.0,3.0
+sph,1,1080,other_-6,output margin,STach,26.0,14.0,1017.0,1.0,1.0
+sph,1,1080,other_-6,output margin,SA,96.0,6.0,400.0,0.0,5.0
+sph,1,1080,other_-6,output margin,TAb,80.0,1.0,548.0,0.0,3.0
+sph,1,1080,other_-6,output margin,TInv,25.0,0.0,905.0,0.0,1.0
+sph,1,1080,other_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,other_-6,output margin,STD,80.0,3.0,552.0,1.0,0.0
+sph,1,1080,other_-6,output margin,"recordings, any label",,,,16.0,32.0
+sph,1,1080,other_-6,output margin,"recordings, any label but sinus rhythm",,,,10.0,31.0
+sph,1,1080,other_-6,repaired margin,AF,40.0,35.0,1018.0,1.0,0.0
+sph,1,1080,other_-6,repaired margin,IAVB,15.0,9.0,1058.0,0.0,0.0
+sph,1,1080,other_-6,repaired margin,RBBB,26.0,25.0,1047.0,0.0,1.0
+sph,1,1080,other_-6,repaired margin,IRBBB,30.0,5.0,1026.0,0.0,2.0
+sph,1,1080,other_-6,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,other_-6,repaired margin,LAnFB,19.0,9.0,1036.0,0.0,1.0
+sph,1,1080,other_-6,repaired margin,LQRSV,39.0,20.0,976.0,0.0,0.0
+sph,1,1080,other_-6,repaired margin,NSIVCB,28.0,7.0,988.0,1.0,0.0
+sph,1,1080,other_-6,repaired margin,NSR,986.0,970.0,82.0,0.0,1.0
+sph,1,1080,other_-6,repaired margin,PAC,46.0,17.0,927.0,0.0,1.0
+sph,1,1080,other_-6,repaired margin,PVC,59.0,54.0,1018.0,0.0,0.0
+sph,1,1080,other_-6,repaired margin,SB,17.0,12.0,1052.0,0.0,0.0
+sph,1,1080,other_-6,repaired margin,STach,26.0,22.0,1049.0,0.0,0.0
+sph,1,1080,other_-6,repaired margin,SA,96.0,55.0,880.0,0.0,3.0
+sph,1,1080,other_-6,repaired margin,TAb,80.0,39.0,920.0,0.0,0.0
+sph,1,1080,other_-6,repaired margin,TInv,25.0,11.0,1029.0,0.0,0.0
+sph,1,1080,other_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,other_-6,repaired margin,STD,80.0,26.0,921.0,1.0,0.0
+sph,1,1080,other_-6,repaired margin,"recordings, any label",,,,3.0,13.0
+sph,1,1080,other_-6,repaired margin,"recordings, any label but sinus rhythm",,,,3.0,12.0
+sph,1,1080,other_-6,"output margin, each kind",AF,40.0,20.0,938.0,3.0,0.0
+sph,1,1080,other_-6,"output margin, each kind",IAVB,15.0,1.0,1033.0,0.0,2.0
+sph,1,1080,other_-6,"output margin, each kind",RBBB,26.0,21.0,1046.0,0.0,0.0
+sph,1,1080,other_-6,"output margin, each kind",IRBBB,30.0,3.0,1014.0,0.0,2.0
+sph,1,1080,other_-6,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,other_-6,"output margin, each kind",LAnFB,19.0,8.0,1001.0,2.0,0.0
+sph,1,1080,other_-6,"output margin, each kind",LQRSV,39.0,3.0,861.0,0.0,13.0
+sph,1,1080,other_-6,"output margin, each kind",NSIVCB,28.0,0.0,866.0,0.0,1.0
+sph,1,1080,other_-6,"output margin, each kind",NSR,986.0,903.0,27.0,8.0,2.0
+sph,1,1080,other_-6,"output margin, each kind",PAC,46.0,5.0,611.0,11.0,1.0
+sph,1,1080,other_-6,"output margin, each kind",PVC,59.0,44.0,942.0,9.0,2.0
+sph,1,1080,other_-6,"output margin, each kind",SB,17.0,1.0,1047.0,0.0,5.0
+sph,1,1080,other_-6,"output margin, each kind",STach,26.0,19.0,1030.0,2.0,1.0
+sph,1,1080,other_-6,"output margin, each kind",SA,96.0,15.0,573.0,3.0,13.0
+sph,1,1080,other_-6,"output margin, each kind",TAb,80.0,5.0,695.0,0.0,10.0
+sph,1,1080,other_-6,"output margin, each kind",TInv,25.0,3.0,959.0,1.0,1.0
+sph,1,1080,other_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,other_-6,"output margin, each kind",STD,80.0,9.0,674.0,4.0,0.0
+sph,1,1080,other_-6,"output margin, each kind","recordings, any label",,,,39.0,57.0
+sph,1,1080,other_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,31.0,55.0
+sph,1,1080,other_-6,"repaired margin, each kind",AF,40.0,37.0,1030.0,1.0,0.0
+sph,1,1080,other_-6,"repaired margin, each kind",IAVB,15.0,13.0,1064.0,0.0,0.0
+sph,1,1080,other_-6,"repaired margin, each kind",RBBB,26.0,25.0,1049.0,0.0,1.0
+sph,1,1080,other_-6,"repaired margin, each kind",IRBBB,30.0,7.0,1049.0,0.0,5.0
+sph,1,1080,other_-6,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,other_-6,"repaired margin, each kind",LAnFB,19.0,12.0,1054.0,1.0,3.0
+sph,1,1080,other_-6,"repaired margin, each kind",LQRSV,39.0,26.0,1020.0,1.0,1.0
+sph,1,1080,other_-6,"repaired margin, each kind",NSIVCB,28.0,14.0,1040.0,2.0,0.0
+sph,1,1080,other_-6,"repaired margin, each kind",NSR,986.0,978.0,90.0,0.0,3.0
+sph,1,1080,other_-6,"repaired margin, each kind",PAC,46.0,22.0,1022.0,0.0,3.0
+sph,1,1080,other_-6,"repaired margin, each kind",PVC,59.0,56.0,1021.0,0.0,1.0
+sph,1,1080,other_-6,"repaired margin, each kind",SB,17.0,14.0,1059.0,0.0,1.0
+sph,1,1080,other_-6,"repaired margin, each kind",STach,26.0,23.0,1052.0,1.0,2.0
+sph,1,1080,other_-6,"repaired margin, each kind",SA,96.0,71.0,961.0,2.0,6.0
+sph,1,1080,other_-6,"repaired margin, each kind",TAb,80.0,53.0,979.0,2.0,8.0
+sph,1,1080,other_-6,"repaired margin, each kind",TInv,25.0,18.0,1052.0,0.0,3.0
+sph,1,1080,other_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,other_-6,"repaired margin, each kind",STD,80.0,43.0,976.0,1.0,9.0
+sph,1,1080,other_-6,"repaired margin, each kind","recordings, any label",,,,11.0,45.0
+sph,1,1080,other_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,11.0,43.0
+sph,1,1080,other_-6,no protection,AF,40.0,29.0,1030.0,10.0,11.0
+sph,1,1080,other_-6,no protection,IAVB,15.0,1.0,1065.0,0.0,14.0
+sph,1,1080,other_-6,no protection,RBBB,26.0,21.0,1054.0,0.0,5.0
+sph,1,1080,other_-6,no protection,IRBBB,30.0,14.0,1050.0,0.0,16.0
+sph,1,1080,other_-6,no protection,LBBB,4.0,3.0,1076.0,0.0,1.0
+sph,1,1080,other_-6,no protection,LAnFB,19.0,9.0,1059.0,2.0,10.0
+sph,1,1080,other_-6,no protection,LQRSV,39.0,9.0,1038.0,3.0,30.0
+sph,1,1080,other_-6,no protection,NSIVCB,28.0,12.0,1037.0,15.0,16.0
+sph,1,1080,other_-6,no protection,NSR,986.0,911.0,84.0,10.0,75.0
+sph,1,1080,other_-6,no protection,PAC,46.0,31.0,880.0,154.0,15.0
+sph,1,1080,other_-6,no protection,PVC,59.0,53.0,987.0,34.0,6.0
+sph,1,1080,other_-6,no protection,SB,17.0,2.0,1063.0,0.0,15.0
+sph,1,1080,other_-6,no protection,STach,26.0,19.0,1052.0,2.0,7.0
+sph,1,1080,other_-6,no protection,SA,96.0,38.0,947.0,37.0,58.0
+sph,1,1080,other_-6,no protection,TAb,80.0,18.0,991.0,9.0,62.0
+sph,1,1080,other_-6,no protection,TInv,25.0,13.0,1042.0,13.0,12.0
+sph,1,1080,other_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,other_-6,no protection,STD,80.0,46.0,960.0,40.0,34.0
+sph,1,1080,other_-6,no protection,"recordings, any label",,,,260.0,297.0
+sph,1,1080,other_-6,no protection,"recordings, any label but sinus rhythm",,,,253.0,251.0
+sph,1,1080,tremor_-6,certificate,AF,40.0,34.0,1013.0,5.0,2.0
+sph,1,1080,tremor_-6,certificate,IAVB,15.0,6.0,1056.0,0.0,2.0
+sph,1,1080,tremor_-6,certificate,RBBB,26.0,21.0,1046.0,2.0,0.0
+sph,1,1080,tremor_-6,certificate,IRBBB,30.0,9.0,1039.0,1.0,8.0
+sph,1,1080,tremor_-6,certificate,LBBB,4.0,1.0,1076.0,0.0,2.0
+sph,1,1080,tremor_-6,certificate,LAnFB,19.0,8.0,1046.0,0.0,0.0
+sph,1,1080,tremor_-6,certificate,LQRSV,39.0,14.0,987.0,3.0,1.0
+sph,1,1080,tremor_-6,certificate,NSIVCB,28.0,10.0,969.0,1.0,0.0
+sph,1,1080,tremor_-6,certificate,NSR,986.0,954.0,70.0,5.0,1.0
+sph,1,1080,tremor_-6,certificate,PAC,46.0,5.0,965.0,1.0,9.0
+sph,1,1080,tremor_-6,certificate,PVC,59.0,50.0,1003.0,1.0,1.0
+sph,1,1080,tremor_-6,certificate,SB,17.0,10.0,1047.0,1.0,0.0
+sph,1,1080,tremor_-6,certificate,STach,26.0,24.0,1043.0,3.0,0.0
+sph,1,1080,tremor_-6,certificate,SA,96.0,36.0,914.0,0.0,7.0
+sph,1,1080,tremor_-6,certificate,TAb,80.0,27.0,930.0,4.0,5.0
+sph,1,1080,tremor_-6,certificate,TInv,25.0,8.0,1026.0,0.0,4.0
+sph,1,1080,tremor_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,tremor_-6,certificate,STD,80.0,13.0,910.0,0.0,1.0
+sph,1,1080,tremor_-6,certificate,"recordings, any label",,,,26.0,39.0
+sph,1,1080,tremor_-6,certificate,"recordings, any label but sinus rhythm",,,,21.0,38.0
+sph,1,1080,tremor_-6,without evidence term,AF,40.0,26.0,1005.0,6.0,3.0
+sph,1,1080,tremor_-6,without evidence term,IAVB,15.0,3.0,1050.0,0.0,2.0
+sph,1,1080,tremor_-6,without evidence term,RBBB,26.0,18.0,1047.0,1.0,0.0
+sph,1,1080,tremor_-6,without evidence term,IRBBB,30.0,3.0,1038.0,0.0,7.0
+sph,1,1080,tremor_-6,without evidence term,LBBB,4.0,1.0,1076.0,0.0,3.0
+sph,1,1080,tremor_-6,without evidence term,LAnFB,19.0,1.0,1032.0,0.0,1.0
+sph,1,1080,tremor_-6,without evidence term,LQRSV,39.0,7.0,983.0,0.0,1.0
+sph,1,1080,tremor_-6,without evidence term,NSIVCB,28.0,7.0,909.0,2.0,0.0
+sph,1,1080,tremor_-6,without evidence term,NSR,986.0,932.0,65.0,2.0,2.0
+sph,1,1080,tremor_-6,without evidence term,PAC,46.0,3.0,922.0,1.0,4.0
+sph,1,1080,tremor_-6,without evidence term,PVC,59.0,45.0,993.0,1.0,1.0
+sph,1,1080,tremor_-6,without evidence term,SB,17.0,6.0,1046.0,0.0,0.0
+sph,1,1080,tremor_-6,without evidence term,STach,26.0,24.0,1042.0,3.0,0.0
+sph,1,1080,tremor_-6,without evidence term,SA,96.0,22.0,909.0,0.0,8.0
+sph,1,1080,tremor_-6,without evidence term,TAb,80.0,5.0,930.0,0.0,4.0
+sph,1,1080,tremor_-6,without evidence term,TInv,25.0,1.0,1025.0,0.0,2.0
+sph,1,1080,tremor_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,tremor_-6,without evidence term,STD,80.0,2.0,884.0,0.0,1.0
+sph,1,1080,tremor_-6,without evidence term,"recordings, any label",,,,16.0,37.0
+sph,1,1080,tremor_-6,without evidence term,"recordings, any label but sinus rhythm",,,,14.0,35.0
+sph,1,1080,tremor_-6,one view per electrode,AF,40.0,12.0,602.0,1.0,1.0
+sph,1,1080,tremor_-6,one view per electrode,IAVB,15.0,0.0,987.0,0.0,2.0
+sph,1,1080,tremor_-6,one view per electrode,RBBB,26.0,13.0,898.0,0.0,0.0
+sph,1,1080,tremor_-6,one view per electrode,IRBBB,30.0,1.0,1028.0,0.0,7.0
+sph,1,1080,tremor_-6,one view per electrode,LBBB,4.0,0.0,1076.0,0.0,2.0
+sph,1,1080,tremor_-6,one view per electrode,LAnFB,19.0,0.0,959.0,0.0,1.0
+sph,1,1080,tremor_-6,one view per electrode,LQRSV,39.0,2.0,981.0,0.0,3.0
+sph,1,1080,tremor_-6,one view per electrode,NSIVCB,28.0,7.0,389.0,1.0,0.0
+sph,1,1080,tremor_-6,one view per electrode,NSR,986.0,319.0,49.0,0.0,1.0
+sph,1,1080,tremor_-6,one view per electrode,PAC,46.0,2.0,766.0,1.0,5.0
+sph,1,1080,tremor_-6,one view per electrode,PVC,59.0,28.0,738.0,0.0,0.0
+sph,1,1080,tremor_-6,one view per electrode,SB,17.0,0.0,1049.0,0.0,0.0
+sph,1,1080,tremor_-6,one view per electrode,STach,26.0,6.0,1012.0,1.0,0.0
+sph,1,1080,tremor_-6,one view per electrode,SA,96.0,2.0,854.0,0.0,8.0
+sph,1,1080,tremor_-6,one view per electrode,TAb,80.0,0.0,936.0,0.0,3.0
+sph,1,1080,tremor_-6,one view per electrode,TInv,25.0,0.0,1033.0,0.0,2.0
+sph,1,1080,tremor_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,tremor_-6,one view per electrode,STD,80.0,1.0,852.0,0.0,3.0
+sph,1,1080,tremor_-6,one view per electrode,"recordings, any label",,,,4.0,37.0
+sph,1,1080,tremor_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,4.0,36.0
+sph,1,1080,tremor_-6,output margin,AF,40.0,15.0,685.0,4.0,0.0
+sph,1,1080,tremor_-6,output margin,IAVB,15.0,0.0,735.0,0.0,1.0
+sph,1,1080,tremor_-6,output margin,RBBB,26.0,23.0,1033.0,1.0,0.0
+sph,1,1080,tremor_-6,output margin,IRBBB,30.0,1.0,972.0,0.0,0.0
+sph,1,1080,tremor_-6,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,tremor_-6,output margin,LAnFB,19.0,4.0,999.0,2.0,2.0
+sph,1,1080,tremor_-6,output margin,LQRSV,39.0,1.0,575.0,0.0,1.0
+sph,1,1080,tremor_-6,output margin,NSIVCB,28.0,1.0,324.0,0.0,0.0
+sph,1,1080,tremor_-6,output margin,NSR,986.0,857.0,8.0,7.0,0.0
+sph,1,1080,tremor_-6,output margin,PAC,46.0,2.0,663.0,0.0,0.0
+sph,1,1080,tremor_-6,output margin,PVC,59.0,38.0,904.0,1.0,1.0
+sph,1,1080,tremor_-6,output margin,SB,17.0,1.0,878.0,0.0,0.0
+sph,1,1080,tremor_-6,output margin,STach,26.0,17.0,995.0,2.0,1.0
+sph,1,1080,tremor_-6,output margin,SA,96.0,4.0,479.0,2.0,8.0
+sph,1,1080,tremor_-6,output margin,TAb,80.0,0.0,610.0,0.0,5.0
+sph,1,1080,tremor_-6,output margin,TInv,25.0,0.0,857.0,0.0,2.0
+sph,1,1080,tremor_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,tremor_-6,output margin,STD,80.0,0.0,522.0,0.0,2.0
+sph,1,1080,tremor_-6,output margin,"recordings, any label",,,,19.0,26.0
+sph,1,1080,tremor_-6,output margin,"recordings, any label but sinus rhythm",,,,12.0,26.0
+sph,1,1080,tremor_-6,repaired margin,AF,40.0,37.0,1018.0,0.0,0.0
+sph,1,1080,tremor_-6,repaired margin,IAVB,15.0,10.0,1055.0,0.0,0.0
+sph,1,1080,tremor_-6,repaired margin,RBBB,26.0,25.0,1048.0,0.0,0.0
+sph,1,1080,tremor_-6,repaired margin,IRBBB,30.0,6.0,1030.0,1.0,1.0
+sph,1,1080,tremor_-6,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,tremor_-6,repaired margin,LAnFB,19.0,13.0,1036.0,0.0,0.0
+sph,1,1080,tremor_-6,repaired margin,LQRSV,39.0,16.0,964.0,0.0,0.0
+sph,1,1080,tremor_-6,repaired margin,NSIVCB,28.0,8.0,985.0,0.0,0.0
+sph,1,1080,tremor_-6,repaired margin,NSR,986.0,974.0,76.0,0.0,0.0
+sph,1,1080,tremor_-6,repaired margin,PAC,46.0,19.0,920.0,0.0,1.0
+sph,1,1080,tremor_-6,repaired margin,PVC,59.0,53.0,1017.0,0.0,0.0
+sph,1,1080,tremor_-6,repaired margin,SB,17.0,11.0,1052.0,0.0,0.0
+sph,1,1080,tremor_-6,repaired margin,STach,26.0,21.0,1050.0,1.0,0.0
+sph,1,1080,tremor_-6,repaired margin,SA,96.0,56.0,891.0,0.0,2.0
+sph,1,1080,tremor_-6,repaired margin,TAb,80.0,36.0,912.0,2.0,0.0
+sph,1,1080,tremor_-6,repaired margin,TInv,25.0,11.0,1030.0,1.0,0.0
+sph,1,1080,tremor_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,tremor_-6,repaired margin,STD,80.0,29.0,909.0,1.0,0.0
+sph,1,1080,tremor_-6,repaired margin,"recordings, any label",,,,6.0,8.0
+sph,1,1080,tremor_-6,repaired margin,"recordings, any label but sinus rhythm",,,,6.0,8.0
+sph,1,1080,tremor_-6,"output margin, each kind",AF,40.0,22.0,781.0,13.0,0.0
+sph,1,1080,tremor_-6,"output margin, each kind",IAVB,15.0,1.0,852.0,1.0,2.0
+sph,1,1080,tremor_-6,"output margin, each kind",RBBB,26.0,25.0,1039.0,2.0,0.0
+sph,1,1080,tremor_-6,"output margin, each kind",IRBBB,30.0,4.0,1004.0,0.0,1.0
+sph,1,1080,tremor_-6,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,tremor_-6,"output margin, each kind",LAnFB,19.0,8.0,1009.0,2.0,3.0
+sph,1,1080,tremor_-6,"output margin, each kind",LQRSV,39.0,6.0,727.0,0.0,5.0
+sph,1,1080,tremor_-6,"output margin, each kind",NSIVCB,28.0,4.0,518.0,6.0,0.0
+sph,1,1080,tremor_-6,"output margin, each kind",NSR,986.0,932.0,18.0,18.0,0.0
+sph,1,1080,tremor_-6,"output margin, each kind",PAC,46.0,3.0,830.0,2.0,5.0
+sph,1,1080,tremor_-6,"output margin, each kind",PVC,59.0,42.0,950.0,5.0,2.0
+sph,1,1080,tremor_-6,"output margin, each kind",SB,17.0,3.0,931.0,0.0,0.0
+sph,1,1080,tremor_-6,"output margin, each kind",STach,26.0,19.0,1011.0,4.0,2.0
+sph,1,1080,tremor_-6,"output margin, each kind",SA,96.0,8.0,662.0,3.0,19.0
+sph,1,1080,tremor_-6,"output margin, each kind",TAb,80.0,0.0,756.0,0.0,10.0
+sph,1,1080,tremor_-6,"output margin, each kind",TInv,25.0,2.0,928.0,2.0,3.0
+sph,1,1080,tremor_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,tremor_-6,"output margin, each kind",STD,80.0,6.0,659.0,1.0,4.0
+sph,1,1080,tremor_-6,"output margin, each kind","recordings, any label",,,,56.0,58.0
+sph,1,1080,tremor_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,39.0,58.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",AF,40.0,40.0,1031.0,2.0,0.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",IAVB,15.0,11.0,1062.0,0.0,0.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",RBBB,26.0,25.0,1049.0,0.0,1.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",IRBBB,30.0,9.0,1048.0,1.0,4.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",LAnFB,19.0,13.0,1060.0,0.0,1.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",LQRSV,39.0,25.0,1022.0,3.0,2.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",NSIVCB,28.0,17.0,1043.0,0.0,2.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",NSR,986.0,981.0,89.0,1.0,2.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",PAC,46.0,22.0,1019.0,0.0,6.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",PVC,59.0,53.0,1019.0,0.0,0.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",SB,17.0,12.0,1058.0,0.0,0.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",STach,26.0,23.0,1052.0,1.0,2.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",SA,96.0,69.0,962.0,3.0,8.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",TAb,80.0,45.0,979.0,5.0,7.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",TInv,25.0,19.0,1052.0,1.0,3.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,tremor_-6,"repaired margin, each kind",STD,80.0,43.0,981.0,1.0,5.0
+sph,1,1080,tremor_-6,"repaired margin, each kind","recordings, any label",,,,18.0,45.0
+sph,1,1080,tremor_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,17.0,43.0
+sph,1,1080,tremor_-6,no protection,AF,40.0,34.0,1002.0,38.0,6.0
+sph,1,1080,tremor_-6,no protection,IAVB,15.0,6.0,1044.0,21.0,9.0
+sph,1,1080,tremor_-6,no protection,RBBB,26.0,25.0,1052.0,2.0,1.0
+sph,1,1080,tremor_-6,no protection,IRBBB,30.0,11.0,1046.0,4.0,19.0
+sph,1,1080,tremor_-6,no protection,LBBB,4.0,4.0,1075.0,1.0,0.0
+sph,1,1080,tremor_-6,no protection,LAnFB,19.0,8.0,1059.0,2.0,11.0
+sph,1,1080,tremor_-6,no protection,LQRSV,39.0,12.0,1035.0,6.0,27.0
+sph,1,1080,tremor_-6,no protection,NSIVCB,28.0,18.0,936.0,116.0,10.0
+sph,1,1080,tremor_-6,no protection,NSR,986.0,937.0,75.0,19.0,49.0
+sph,1,1080,tremor_-6,no protection,PAC,46.0,21.0,1003.0,31.0,25.0
+sph,1,1080,tremor_-6,no protection,PVC,59.0,55.0,1000.0,21.0,4.0
+sph,1,1080,tremor_-6,no protection,SB,17.0,6.0,1060.0,3.0,11.0
+sph,1,1080,tremor_-6,no protection,STach,26.0,19.0,1050.0,4.0,7.0
+sph,1,1080,tremor_-6,no protection,SA,96.0,25.0,968.0,16.0,71.0
+sph,1,1080,tremor_-6,no protection,TAb,80.0,12.0,995.0,5.0,68.0
+sph,1,1080,tremor_-6,no protection,TInv,25.0,12.0,1042.0,13.0,13.0
+sph,1,1080,tremor_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,tremor_-6,no protection,STD,80.0,32.0,966.0,34.0,48.0
+sph,1,1080,tremor_-6,no protection,"recordings, any label",,,,274.0,291.0
+sph,1,1080,tremor_-6,no protection,"recordings, any label but sinus rhythm",,,,261.0,268.0
+sph,1,1080,white_-6,certificate,AF,40.0,31.0,1024.0,4.0,3.0
+sph,1,1080,white_-6,certificate,IAVB,15.0,7.0,1059.0,0.0,2.0
+sph,1,1080,white_-6,certificate,RBBB,26.0,19.0,1047.0,0.0,2.0
+sph,1,1080,white_-6,certificate,IRBBB,30.0,11.0,1036.0,3.0,4.0
+sph,1,1080,white_-6,certificate,LBBB,4.0,1.0,1076.0,0.0,2.0
+sph,1,1080,white_-6,certificate,LAnFB,19.0,7.0,1041.0,0.0,0.0
+sph,1,1080,white_-6,certificate,LQRSV,39.0,18.0,992.0,3.0,2.0
+sph,1,1080,white_-6,certificate,NSIVCB,28.0,6.0,1009.0,1.0,2.0
+sph,1,1080,white_-6,certificate,NSR,986.0,964.0,69.0,4.0,1.0
+sph,1,1080,white_-6,certificate,PAC,46.0,3.0,955.0,2.0,8.0
+sph,1,1080,white_-6,certificate,PVC,59.0,48.0,1014.0,1.0,1.0
+sph,1,1080,white_-6,certificate,SB,17.0,13.0,1044.0,1.0,0.0
+sph,1,1080,white_-6,certificate,STach,26.0,26.0,1043.0,4.0,0.0
+sph,1,1080,white_-6,certificate,SA,96.0,36.0,893.0,2.0,4.0
+sph,1,1080,white_-6,certificate,TAb,80.0,30.0,913.0,3.0,3.0
+sph,1,1080,white_-6,certificate,TInv,25.0,5.0,1029.0,0.0,3.0
+sph,1,1080,white_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,white_-6,certificate,STD,80.0,16.0,923.0,0.0,2.0
+sph,1,1080,white_-6,certificate,"recordings, any label",,,,26.0,36.0
+sph,1,1080,white_-6,certificate,"recordings, any label but sinus rhythm",,,,22.0,35.0
+sph,1,1080,white_-6,without evidence term,AF,40.0,27.0,1021.0,4.0,3.0
+sph,1,1080,white_-6,without evidence term,IAVB,15.0,1.0,1061.0,0.0,2.0
+sph,1,1080,white_-6,without evidence term,RBBB,26.0,12.0,1045.0,0.0,2.0
+sph,1,1080,white_-6,without evidence term,IRBBB,30.0,7.0,1022.0,0.0,4.0
+sph,1,1080,white_-6,without evidence term,LBBB,4.0,1.0,1076.0,0.0,2.0
+sph,1,1080,white_-6,without evidence term,LAnFB,19.0,1.0,1033.0,0.0,1.0
+sph,1,1080,white_-6,without evidence term,LQRSV,39.0,3.0,978.0,0.0,2.0
+sph,1,1080,white_-6,without evidence term,NSIVCB,28.0,3.0,984.0,1.0,2.0
+sph,1,1080,white_-6,without evidence term,NSR,986.0,940.0,52.0,1.0,2.0
+sph,1,1080,white_-6,without evidence term,PAC,46.0,1.0,889.0,1.0,1.0
+sph,1,1080,white_-6,without evidence term,PVC,59.0,39.0,1007.0,1.0,1.0
+sph,1,1080,white_-6,without evidence term,SB,17.0,7.0,1045.0,0.0,0.0
+sph,1,1080,white_-6,without evidence term,STach,26.0,25.0,1042.0,2.0,0.0
+sph,1,1080,white_-6,without evidence term,SA,96.0,21.0,823.0,0.0,7.0
+sph,1,1080,white_-6,without evidence term,TAb,80.0,16.0,877.0,0.0,3.0
+sph,1,1080,white_-6,without evidence term,TInv,25.0,0.0,1026.0,0.0,2.0
+sph,1,1080,white_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,white_-6,without evidence term,STD,80.0,3.0,850.0,0.0,1.0
+sph,1,1080,white_-6,without evidence term,"recordings, any label",,,,10.0,33.0
+sph,1,1080,white_-6,without evidence term,"recordings, any label but sinus rhythm",,,,9.0,31.0
+sph,1,1080,white_-6,one view per electrode,AF,40.0,5.0,992.0,2.0,3.0
+sph,1,1080,white_-6,one view per electrode,IAVB,15.0,0.0,1062.0,0.0,2.0
+sph,1,1080,white_-6,one view per electrode,RBBB,26.0,11.0,1047.0,0.0,0.0
+sph,1,1080,white_-6,one view per electrode,IRBBB,30.0,6.0,1011.0,1.0,3.0
+sph,1,1080,white_-6,one view per electrode,LBBB,4.0,0.0,1076.0,0.0,1.0
+sph,1,1080,white_-6,one view per electrode,LAnFB,19.0,1.0,1023.0,0.0,1.0
+sph,1,1080,white_-6,one view per electrode,LQRSV,39.0,1.0,997.0,1.0,2.0
+sph,1,1080,white_-6,one view per electrode,NSIVCB,28.0,2.0,965.0,1.0,0.0
+sph,1,1080,white_-6,one view per electrode,NSR,986.0,791.0,37.0,1.0,1.0
+sph,1,1080,white_-6,one view per electrode,PAC,46.0,1.0,787.0,2.0,2.0
+sph,1,1080,white_-6,one view per electrode,PVC,59.0,30.0,993.0,1.0,1.0
+sph,1,1080,white_-6,one view per electrode,SB,17.0,0.0,1048.0,0.0,0.0
+sph,1,1080,white_-6,one view per electrode,STach,26.0,17.0,1040.0,1.0,0.0
+sph,1,1080,white_-6,one view per electrode,SA,96.0,12.0,776.0,0.0,5.0
+sph,1,1080,white_-6,one view per electrode,TAb,80.0,13.0,832.0,0.0,1.0
+sph,1,1080,white_-6,one view per electrode,TInv,25.0,0.0,1031.0,0.0,3.0
+sph,1,1080,white_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,white_-6,one view per electrode,STD,80.0,2.0,866.0,0.0,6.0
+sph,1,1080,white_-6,one view per electrode,"recordings, any label",,,,10.0,30.0
+sph,1,1080,white_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,9.0,29.0
+sph,1,1080,white_-6,output margin,AF,40.0,18.0,894.0,0.0,0.0
+sph,1,1080,white_-6,output margin,IAVB,15.0,0.0,991.0,0.0,1.0
+sph,1,1080,white_-6,output margin,RBBB,26.0,21.0,1042.0,2.0,0.0
+sph,1,1080,white_-6,output margin,IRBBB,30.0,2.0,964.0,0.0,0.0
+sph,1,1080,white_-6,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,white_-6,output margin,LAnFB,19.0,12.0,1026.0,0.0,0.0
+sph,1,1080,white_-6,output margin,LQRSV,39.0,1.0,558.0,0.0,0.0
+sph,1,1080,white_-6,output margin,NSIVCB,28.0,0.0,655.0,0.0,0.0
+sph,1,1080,white_-6,output margin,NSR,986.0,953.0,11.0,8.0,0.0
+sph,1,1080,white_-6,output margin,PAC,46.0,2.0,632.0,0.0,0.0
+sph,1,1080,white_-6,output margin,PVC,59.0,41.0,992.0,0.0,0.0
+sph,1,1080,white_-6,output margin,SB,17.0,4.0,916.0,0.0,0.0
+sph,1,1080,white_-6,output margin,STach,26.0,21.0,1029.0,1.0,0.0
+sph,1,1080,white_-6,output margin,SA,96.0,5.0,407.0,0.0,4.0
+sph,1,1080,white_-6,output margin,TAb,80.0,6.0,397.0,0.0,0.0
+sph,1,1080,white_-6,output margin,TInv,25.0,1.0,862.0,0.0,1.0
+sph,1,1080,white_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,white_-6,output margin,STD,80.0,1.0,540.0,0.0,0.0
+sph,1,1080,white_-6,output margin,"recordings, any label",,,,11.0,10.0
+sph,1,1080,white_-6,output margin,"recordings, any label but sinus rhythm",,,,3.0,10.0
+sph,1,1080,white_-6,repaired margin,AF,40.0,37.0,1019.0,1.0,0.0
+sph,1,1080,white_-6,repaired margin,IAVB,15.0,9.0,1058.0,0.0,1.0
+sph,1,1080,white_-6,repaired margin,RBBB,26.0,24.0,1047.0,1.0,1.0
+sph,1,1080,white_-6,repaired margin,IRBBB,30.0,6.0,1036.0,1.0,1.0
+sph,1,1080,white_-6,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,white_-6,repaired margin,LAnFB,19.0,15.0,1037.0,0.0,0.0
+sph,1,1080,white_-6,repaired margin,LQRSV,39.0,19.0,972.0,0.0,0.0
+sph,1,1080,white_-6,repaired margin,NSIVCB,28.0,9.0,995.0,0.0,0.0
+sph,1,1080,white_-6,repaired margin,NSR,986.0,973.0,82.0,0.0,1.0
+sph,1,1080,white_-6,repaired margin,PAC,46.0,16.0,921.0,0.0,1.0
+sph,1,1080,white_-6,repaired margin,PVC,59.0,55.0,1017.0,0.0,0.0
+sph,1,1080,white_-6,repaired margin,SB,17.0,12.0,1052.0,1.0,0.0
+sph,1,1080,white_-6,repaired margin,STach,26.0,22.0,1050.0,1.0,0.0
+sph,1,1080,white_-6,repaired margin,SA,96.0,49.0,882.0,2.0,3.0
+sph,1,1080,white_-6,repaired margin,TAb,80.0,39.0,907.0,1.0,0.0
+sph,1,1080,white_-6,repaired margin,TInv,25.0,10.0,1026.0,1.0,0.0
+sph,1,1080,white_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,white_-6,repaired margin,STD,80.0,29.0,905.0,0.0,1.0
+sph,1,1080,white_-6,repaired margin,"recordings, any label",,,,9.0,13.0
+sph,1,1080,white_-6,repaired margin,"recordings, any label but sinus rhythm",,,,9.0,12.0
+sph,1,1080,white_-6,"output margin, each kind",AF,40.0,22.0,937.0,2.0,0.0
+sph,1,1080,white_-6,"output margin, each kind",IAVB,15.0,0.0,1032.0,0.0,1.0
+sph,1,1080,white_-6,"output margin, each kind",RBBB,26.0,22.0,1044.0,3.0,0.0
+sph,1,1080,white_-6,"output margin, each kind",IRBBB,30.0,7.0,998.0,0.0,0.0
+sph,1,1080,white_-6,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,white_-6,"output margin, each kind",LAnFB,19.0,12.0,1037.0,1.0,1.0
+sph,1,1080,white_-6,"output margin, each kind",LQRSV,39.0,7.0,695.0,0.0,1.0
+sph,1,1080,white_-6,"output margin, each kind",NSIVCB,28.0,1.0,824.0,0.0,0.0
+sph,1,1080,white_-6,"output margin, each kind",NSR,986.0,980.0,16.0,16.0,0.0
+sph,1,1080,white_-6,"output margin, each kind",PAC,46.0,7.0,794.0,0.0,1.0
+sph,1,1080,white_-6,"output margin, each kind",PVC,59.0,45.0,1004.0,1.0,1.0
+sph,1,1080,white_-6,"output margin, each kind",SB,17.0,10.0,954.0,2.0,0.0
+sph,1,1080,white_-6,"output margin, each kind",STach,26.0,25.0,1032.0,3.0,0.0
+sph,1,1080,white_-6,"output margin, each kind",SA,96.0,18.0,586.0,3.0,5.0
+sph,1,1080,white_-6,"output margin, each kind",TAb,80.0,20.0,546.0,5.0,0.0
+sph,1,1080,white_-6,"output margin, each kind",TInv,25.0,3.0,915.0,0.0,1.0
+sph,1,1080,white_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,white_-6,"output margin, each kind",STD,80.0,11.0,679.0,3.0,1.0
+sph,1,1080,white_-6,"output margin, each kind","recordings, any label",,,,39.0,16.0
+sph,1,1080,white_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,23.0,16.0
+sph,1,1080,white_-6,"repaired margin, each kind",AF,40.0,38.0,1029.0,3.0,0.0
+sph,1,1080,white_-6,"repaired margin, each kind",IAVB,15.0,11.0,1064.0,0.0,1.0
+sph,1,1080,white_-6,"repaired margin, each kind",RBBB,26.0,24.0,1048.0,1.0,2.0
+sph,1,1080,white_-6,"repaired margin, each kind",IRBBB,30.0,11.0,1049.0,1.0,5.0
+sph,1,1080,white_-6,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,white_-6,"repaired margin, each kind",LAnFB,19.0,16.0,1054.0,1.0,0.0
+sph,1,1080,white_-6,"repaired margin, each kind",LQRSV,39.0,26.0,1025.0,1.0,1.0
+sph,1,1080,white_-6,"repaired margin, each kind",NSIVCB,28.0,16.0,1043.0,0.0,2.0
+sph,1,1080,white_-6,"repaired margin, each kind",NSR,986.0,976.0,89.0,1.0,5.0
+sph,1,1080,white_-6,"repaired margin, each kind",PAC,46.0,20.0,1015.0,0.0,4.0
+sph,1,1080,white_-6,"repaired margin, each kind",PVC,59.0,55.0,1020.0,0.0,1.0
+sph,1,1080,white_-6,"repaired margin, each kind",SB,17.0,14.0,1060.0,1.0,0.0
+sph,1,1080,white_-6,"repaired margin, each kind",STach,26.0,24.0,1052.0,1.0,0.0
+sph,1,1080,white_-6,"repaired margin, each kind",SA,96.0,70.0,959.0,5.0,4.0
+sph,1,1080,white_-6,"repaired margin, each kind",TAb,80.0,50.0,968.0,4.0,4.0
+sph,1,1080,white_-6,"repaired margin, each kind",TInv,25.0,17.0,1049.0,1.0,4.0
+sph,1,1080,white_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,white_-6,"repaired margin, each kind",STD,80.0,45.0,981.0,1.0,4.0
+sph,1,1080,white_-6,"repaired margin, each kind","recordings, any label",,,,21.0,39.0
+sph,1,1080,white_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,20.0,35.0
+sph,1,1080,white_-6,no protection,AF,40.0,34.0,1032.0,8.0,6.0
+sph,1,1080,white_-6,no protection,IAVB,15.0,3.0,1065.0,0.0,12.0
+sph,1,1080,white_-6,no protection,RBBB,26.0,22.0,1051.0,3.0,4.0
+sph,1,1080,white_-6,no protection,IRBBB,30.0,20.0,1044.0,6.0,10.0
+sph,1,1080,white_-6,no protection,LBBB,4.0,4.0,1076.0,0.0,0.0
+sph,1,1080,white_-6,no protection,LAnFB,19.0,14.0,1060.0,1.0,5.0
+sph,1,1080,white_-6,no protection,LQRSV,39.0,16.0,1030.0,11.0,23.0
+sph,1,1080,white_-6,no protection,NSIVCB,28.0,19.0,1034.0,18.0,9.0
+sph,1,1080,white_-6,no protection,NSR,986.0,980.0,76.0,18.0,6.0
+sph,1,1080,white_-6,no protection,PAC,46.0,36.0,980.0,54.0,10.0
+sph,1,1080,white_-6,no protection,PVC,59.0,55.0,1014.0,7.0,4.0
+sph,1,1080,white_-6,no protection,SB,17.0,16.0,1060.0,3.0,1.0
+sph,1,1080,white_-6,no protection,STach,26.0,25.0,1051.0,3.0,1.0
+sph,1,1080,white_-6,no protection,SA,96.0,44.0,961.0,23.0,52.0
+sph,1,1080,white_-6,no protection,TAb,80.0,51.0,955.0,45.0,29.0
+sph,1,1080,white_-6,no protection,TInv,25.0,15.0,1041.0,14.0,10.0
+sph,1,1080,white_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,white_-6,no protection,STD,80.0,54.0,960.0,40.0,26.0
+sph,1,1080,white_-6,no protection,"recordings, any label",,,,197.0,179.0
+sph,1,1080,white_-6,no protection,"recordings, any label but sinus rhythm",,,,185.0,175.0
+sph,1,1080,flat,certificate,AF,40.0,32.0,1014.0,4.0,2.0
+sph,1,1080,flat,certificate,IAVB,15.0,3.0,1051.0,0.0,2.0
+sph,1,1080,flat,certificate,RBBB,26.0,16.0,1044.0,2.0,1.0
+sph,1,1080,flat,certificate,IRBBB,30.0,6.0,1024.0,2.0,3.0
+sph,1,1080,flat,certificate,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,flat,certificate,LAnFB,19.0,2.0,1012.0,1.0,0.0
+sph,1,1080,flat,certificate,LQRSV,39.0,11.0,940.0,2.0,0.0
+sph,1,1080,flat,certificate,NSIVCB,28.0,6.0,965.0,1.0,0.0
+sph,1,1080,flat,certificate,NSR,986.0,950.0,58.0,3.0,2.0
+sph,1,1080,flat,certificate,PAC,46.0,5.0,925.0,1.0,6.0
+sph,1,1080,flat,certificate,PVC,59.0,43.0,1013.0,0.0,1.0
+sph,1,1080,flat,certificate,SB,17.0,9.0,1038.0,1.0,0.0
+sph,1,1080,flat,certificate,STach,26.0,25.0,1040.0,5.0,0.0
+sph,1,1080,flat,certificate,SA,96.0,28.0,865.0,1.0,4.0
+sph,1,1080,flat,certificate,TAb,80.0,19.0,841.0,0.0,1.0
+sph,1,1080,flat,certificate,TInv,25.0,4.0,1010.0,0.0,1.0
+sph,1,1080,flat,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,flat,certificate,STD,80.0,7.0,869.0,0.0,1.0
+sph,1,1080,flat,certificate,"recordings, any label",,,,22.0,23.0
+sph,1,1080,flat,certificate,"recordings, any label but sinus rhythm",,,,19.0,21.0
+sph,1,1080,flat,without evidence term,AF,40.0,32.0,1017.0,4.0,2.0
+sph,1,1080,flat,without evidence term,IAVB,15.0,2.0,1049.0,0.0,1.0
+sph,1,1080,flat,without evidence term,RBBB,26.0,16.0,1046.0,0.0,2.0
+sph,1,1080,flat,without evidence term,IRBBB,30.0,5.0,1029.0,1.0,5.0
+sph,1,1080,flat,without evidence term,LBBB,4.0,1.0,1076.0,0.0,2.0
+sph,1,1080,flat,without evidence term,LAnFB,19.0,2.0,1012.0,1.0,0.0
+sph,1,1080,flat,without evidence term,LQRSV,39.0,8.0,938.0,2.0,0.0
+sph,1,1080,flat,without evidence term,NSIVCB,28.0,6.0,974.0,0.0,0.0
+sph,1,1080,flat,without evidence term,NSR,986.0,951.0,55.0,3.0,2.0
+sph,1,1080,flat,without evidence term,PAC,46.0,4.0,920.0,1.0,5.0
+sph,1,1080,flat,without evidence term,PVC,59.0,44.0,1010.0,0.0,1.0
+sph,1,1080,flat,without evidence term,SB,17.0,8.0,1037.0,0.0,0.0
+sph,1,1080,flat,without evidence term,STach,26.0,25.0,1041.0,5.0,0.0
+sph,1,1080,flat,without evidence term,SA,96.0,29.0,848.0,1.0,3.0
+sph,1,1080,flat,without evidence term,TAb,80.0,21.0,841.0,0.0,1.0
+sph,1,1080,flat,without evidence term,TInv,25.0,4.0,1012.0,1.0,1.0
+sph,1,1080,flat,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,flat,without evidence term,STD,80.0,9.0,862.0,0.0,1.0
+sph,1,1080,flat,without evidence term,"recordings, any label",,,,18.0,24.0
+sph,1,1080,flat,without evidence term,"recordings, any label but sinus rhythm",,,,15.0,22.0
+sph,1,1080,flat,one view per electrode,AF,40.0,29.0,1003.0,4.0,2.0
+sph,1,1080,flat,one view per electrode,IAVB,15.0,1.0,1051.0,0.0,3.0
+sph,1,1080,flat,one view per electrode,RBBB,26.0,16.0,1046.0,1.0,0.0
+sph,1,1080,flat,one view per electrode,IRBBB,30.0,5.0,915.0,0.0,2.0
+sph,1,1080,flat,one view per electrode,LBBB,4.0,0.0,1076.0,0.0,1.0
+sph,1,1080,flat,one view per electrode,LAnFB,19.0,2.0,1001.0,0.0,0.0
+sph,1,1080,flat,one view per electrode,LQRSV,39.0,10.0,883.0,1.0,0.0
+sph,1,1080,flat,one view per electrode,NSIVCB,28.0,8.0,989.0,1.0,1.0
+sph,1,1080,flat,one view per electrode,NSR,986.0,955.0,60.0,5.0,2.0
+sph,1,1080,flat,one view per electrode,PAC,46.0,5.0,933.0,1.0,7.0
+sph,1,1080,flat,one view per electrode,PVC,59.0,39.0,1013.0,0.0,1.0
+sph,1,1080,flat,one view per electrode,SB,17.0,10.0,1039.0,2.0,0.0
+sph,1,1080,flat,one view per electrode,STach,26.0,22.0,1041.0,1.0,0.0
+sph,1,1080,flat,one view per electrode,SA,96.0,30.0,876.0,2.0,6.0
+sph,1,1080,flat,one view per electrode,TAb,80.0,21.0,808.0,1.0,0.0
+sph,1,1080,flat,one view per electrode,TInv,25.0,5.0,1026.0,1.0,2.0
+sph,1,1080,flat,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,flat,one view per electrode,STD,80.0,14.0,900.0,0.0,2.0
+sph,1,1080,flat,one view per electrode,"recordings, any label",,,,19.0,27.0
+sph,1,1080,flat,one view per electrode,"recordings, any label but sinus rhythm",,,,14.0,25.0
+sph,1,1080,flat,output margin,AF,40.0,28.0,1006.0,0.0,0.0
+sph,1,1080,flat,output margin,IAVB,15.0,1.0,1028.0,0.0,0.0
+sph,1,1080,flat,output margin,RBBB,26.0,18.0,1045.0,0.0,2.0
+sph,1,1080,flat,output margin,IRBBB,30.0,5.0,866.0,0.0,0.0
+sph,1,1080,flat,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,flat,output margin,LAnFB,19.0,13.0,1017.0,2.0,0.0
+sph,1,1080,flat,output margin,LQRSV,39.0,2.0,505.0,0.0,0.0
+sph,1,1080,flat,output margin,NSIVCB,28.0,0.0,805.0,0.0,0.0
+sph,1,1080,flat,output margin,NSR,986.0,953.0,39.0,0.0,0.0
+sph,1,1080,flat,output margin,PAC,46.0,5.0,823.0,0.0,1.0
+sph,1,1080,flat,output margin,PVC,59.0,48.0,1015.0,0.0,0.0
+sph,1,1080,flat,output margin,SB,17.0,6.0,962.0,0.0,0.0
+sph,1,1080,flat,output margin,STach,26.0,21.0,1041.0,0.0,0.0
+sph,1,1080,flat,output margin,SA,96.0,17.0,524.0,1.0,0.0
+sph,1,1080,flat,output margin,TAb,80.0,8.0,559.0,0.0,0.0
+sph,1,1080,flat,output margin,TInv,25.0,3.0,971.0,0.0,0.0
+sph,1,1080,flat,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,flat,output margin,STD,80.0,4.0,755.0,0.0,0.0
+sph,1,1080,flat,output margin,"recordings, any label",,,,3.0,7.0
+sph,1,1080,flat,output margin,"recordings, any label but sinus rhythm",,,,3.0,7.0
+sph,1,1080,flat,repaired margin,AF,40.0,38.0,1021.0,1.0,0.0
+sph,1,1080,flat,repaired margin,IAVB,15.0,9.0,1059.0,0.0,0.0
+sph,1,1080,flat,repaired margin,RBBB,26.0,21.0,1047.0,0.0,3.0
+sph,1,1080,flat,repaired margin,IRBBB,30.0,6.0,960.0,0.0,0.0
+sph,1,1080,flat,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,flat,repaired margin,LAnFB,19.0,11.0,1032.0,0.0,0.0
+sph,1,1080,flat,repaired margin,LQRSV,39.0,22.0,947.0,8.0,2.0
+sph,1,1080,flat,repaired margin,NSIVCB,28.0,7.0,988.0,0.0,2.0
+sph,1,1080,flat,repaired margin,NSR,986.0,969.0,73.0,0.0,0.0
+sph,1,1080,flat,repaired margin,PAC,46.0,18.0,899.0,0.0,0.0
+sph,1,1080,flat,repaired margin,PVC,59.0,55.0,1018.0,0.0,0.0
+sph,1,1080,flat,repaired margin,SB,17.0,13.0,1047.0,2.0,0.0
+sph,1,1080,flat,repaired margin,STach,26.0,21.0,1050.0,0.0,0.0
+sph,1,1080,flat,repaired margin,SA,96.0,48.0,881.0,3.0,4.0
+sph,1,1080,flat,repaired margin,TAb,80.0,36.0,898.0,3.0,4.0
+sph,1,1080,flat,repaired margin,TInv,25.0,11.0,1027.0,0.0,1.0
+sph,1,1080,flat,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,flat,repaired margin,STD,80.0,25.0,913.0,1.0,3.0
+sph,1,1080,flat,repaired margin,"recordings, any label",,,,17.0,22.0
+sph,1,1080,flat,repaired margin,"recordings, any label but sinus rhythm",,,,17.0,22.0
+sph,1,1080,flat,"output margin, each kind",AF,40.0,37.0,1016.0,0.0,0.0
+sph,1,1080,flat,"output margin, each kind",IAVB,15.0,7.0,1049.0,0.0,0.0
+sph,1,1080,flat,"output margin, each kind",RBBB,26.0,22.0,1047.0,1.0,2.0
+sph,1,1080,flat,"output margin, each kind",IRBBB,30.0,10.0,905.0,0.0,0.0
+sph,1,1080,flat,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,flat,"output margin, each kind",LAnFB,19.0,15.0,1027.0,6.0,0.0
+sph,1,1080,flat,"output margin, each kind",LQRSV,39.0,18.0,622.0,3.0,0.0
+sph,1,1080,flat,"output margin, each kind",NSIVCB,28.0,5.0,906.0,0.0,0.0
+sph,1,1080,flat,"output margin, each kind",NSR,986.0,977.0,44.0,4.0,0.0
+sph,1,1080,flat,"output margin, each kind",PAC,46.0,10.0,925.0,0.0,3.0
+sph,1,1080,flat,"output margin, each kind",PVC,59.0,53.0,1017.0,0.0,0.0
+sph,1,1080,flat,"output margin, each kind",SB,17.0,14.0,985.0,3.0,0.0
+sph,1,1080,flat,"output margin, each kind",STach,26.0,23.0,1044.0,0.0,0.0
+sph,1,1080,flat,"output margin, each kind",SA,96.0,32.0,684.0,1.0,0.0
+sph,1,1080,flat,"output margin, each kind",TAb,80.0,26.0,660.0,0.0,0.0
+sph,1,1080,flat,"output margin, each kind",TInv,25.0,9.0,1000.0,0.0,0.0
+sph,1,1080,flat,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,flat,"output margin, each kind",STD,80.0,19.0,838.0,0.0,1.0
+sph,1,1080,flat,"output margin, each kind","recordings, any label",,,,18.0,10.0
+sph,1,1080,flat,"output margin, each kind","recordings, any label but sinus rhythm",,,,14.0,10.0
+sph,1,1080,flat,"repaired margin, each kind",AF,40.0,39.0,1033.0,1.0,0.0
+sph,1,1080,flat,"repaired margin, each kind",IAVB,15.0,9.0,1063.0,0.0,1.0
+sph,1,1080,flat,"repaired margin, each kind",RBBB,26.0,21.0,1048.0,2.0,4.0
+sph,1,1080,flat,"repaired margin, each kind",IRBBB,30.0,11.0,1034.0,2.0,3.0
+sph,1,1080,flat,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,flat,"repaired margin, each kind",LAnFB,19.0,13.0,1051.0,0.0,1.0
+sph,1,1080,flat,"repaired margin, each kind",LQRSV,39.0,25.0,1000.0,13.0,4.0
+sph,1,1080,flat,"repaired margin, each kind",NSIVCB,28.0,15.0,1043.0,0.0,5.0
+sph,1,1080,flat,"repaired margin, each kind",NSR,986.0,975.0,87.0,0.0,1.0
+sph,1,1080,flat,"repaired margin, each kind",PAC,46.0,26.0,1005.0,2.0,6.0
+sph,1,1080,flat,"repaired margin, each kind",PVC,59.0,56.0,1021.0,0.0,1.0
+sph,1,1080,flat,"repaired margin, each kind",SB,17.0,13.0,1055.0,3.0,0.0
+sph,1,1080,flat,"repaired margin, each kind",STach,26.0,23.0,1053.0,0.0,1.0
+sph,1,1080,flat,"repaired margin, each kind",SA,96.0,63.0,962.0,5.0,12.0
+sph,1,1080,flat,"repaired margin, each kind",TAb,80.0,48.0,959.0,10.0,11.0
+sph,1,1080,flat,"repaired margin, each kind",TInv,25.0,17.0,1053.0,0.0,3.0
+sph,1,1080,flat,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,flat,"repaired margin, each kind",STD,80.0,44.0,972.0,3.0,8.0
+sph,1,1080,flat,"repaired margin, each kind","recordings, any label",,,,39.0,57.0
+sph,1,1080,flat,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,39.0,56.0
+sph,1,1080,flat,no protection,AF,40.0,39.0,1039.0,1.0,1.0
+sph,1,1080,flat,no protection,IAVB,15.0,12.0,1065.0,0.0,3.0
+sph,1,1080,flat,no protection,RBBB,26.0,22.0,1053.0,1.0,4.0
+sph,1,1080,flat,no protection,IRBBB,30.0,26.0,1029.0,21.0,4.0
+sph,1,1080,flat,no protection,LBBB,4.0,4.0,1076.0,0.0,0.0
+sph,1,1080,flat,no protection,LAnFB,19.0,15.0,1054.0,7.0,4.0
+sph,1,1080,flat,no protection,LQRSV,39.0,29.0,1013.0,28.0,10.0
+sph,1,1080,flat,no protection,NSIVCB,28.0,18.0,1049.0,3.0,10.0
+sph,1,1080,flat,no protection,NSR,986.0,977.0,89.0,5.0,9.0
+sph,1,1080,flat,no protection,PAC,46.0,36.0,1014.0,20.0,10.0
+sph,1,1080,flat,no protection,PVC,59.0,58.0,1020.0,1.0,1.0
+sph,1,1080,flat,no protection,SB,17.0,17.0,1056.0,7.0,0.0
+sph,1,1080,flat,no protection,STach,26.0,23.0,1054.0,0.0,3.0
+sph,1,1080,flat,no protection,SA,96.0,73.0,971.0,13.0,23.0
+sph,1,1080,flat,no protection,TAb,80.0,62.0,962.0,38.0,18.0
+sph,1,1080,flat,no protection,TInv,25.0,19.0,1053.0,2.0,6.0
+sph,1,1080,flat,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,flat,no protection,STD,80.0,65.0,980.0,20.0,15.0
+sph,1,1080,flat,no protection,"recordings, any label",,,,151.0,106.0
+sph,1,1080,flat,no protection,"recordings, any label but sinus rhythm",,,,147.0,100.0
+sph,1,1080,em_0,certificate,AF,40.0,33.0,1021.0,4.0,3.0
+sph,1,1080,em_0,certificate,IAVB,15.0,5.0,1056.0,0.0,2.0
+sph,1,1080,em_0,certificate,RBBB,26.0,21.0,1044.0,3.0,1.0
+sph,1,1080,em_0,certificate,IRBBB,30.0,8.0,1034.0,0.0,4.0
+sph,1,1080,em_0,certificate,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,em_0,certificate,LAnFB,19.0,5.0,1028.0,0.0,0.0
+sph,1,1080,em_0,certificate,LQRSV,39.0,14.0,990.0,1.0,0.0
+sph,1,1080,em_0,certificate,NSIVCB,28.0,6.0,980.0,1.0,0.0
+sph,1,1080,em_0,certificate,NSR,986.0,959.0,64.0,2.0,1.0
+sph,1,1080,em_0,certificate,PAC,46.0,6.0,930.0,3.0,6.0
+sph,1,1080,em_0,certificate,PVC,59.0,50.0,1009.0,1.0,1.0
+sph,1,1080,em_0,certificate,SB,17.0,7.0,1044.0,0.0,0.0
+sph,1,1080,em_0,certificate,STach,26.0,26.0,1040.0,4.0,0.0
+sph,1,1080,em_0,certificate,SA,96.0,29.0,888.0,1.0,1.0
+sph,1,1080,em_0,certificate,TAb,80.0,26.0,909.0,2.0,2.0
+sph,1,1080,em_0,certificate,TInv,25.0,6.0,1023.0,0.0,0.0
+sph,1,1080,em_0,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_0,certificate,STD,80.0,16.0,887.0,0.0,1.0
+sph,1,1080,em_0,certificate,"recordings, any label",,,,21.0,21.0
+sph,1,1080,em_0,certificate,"recordings, any label but sinus rhythm",,,,19.0,20.0
+sph,1,1080,em_0,without evidence term,AF,40.0,30.0,1020.0,5.0,3.0
+sph,1,1080,em_0,without evidence term,IAVB,15.0,2.0,1055.0,0.0,2.0
+sph,1,1080,em_0,without evidence term,RBBB,26.0,17.0,1044.0,1.0,1.0
+sph,1,1080,em_0,without evidence term,IRBBB,30.0,6.0,1032.0,0.0,5.0
+sph,1,1080,em_0,without evidence term,LBBB,4.0,1.0,1076.0,0.0,2.0
+sph,1,1080,em_0,without evidence term,LAnFB,19.0,3.0,1011.0,0.0,0.0
+sph,1,1080,em_0,without evidence term,LQRSV,39.0,7.0,982.0,0.0,0.0
+sph,1,1080,em_0,without evidence term,NSIVCB,28.0,5.0,933.0,1.0,0.0
+sph,1,1080,em_0,without evidence term,NSR,986.0,946.0,55.0,3.0,2.0
+sph,1,1080,em_0,without evidence term,PAC,46.0,3.0,875.0,2.0,2.0
+sph,1,1080,em_0,without evidence term,PVC,59.0,45.0,1006.0,1.0,1.0
+sph,1,1080,em_0,without evidence term,SB,17.0,6.0,1044.0,0.0,0.0
+sph,1,1080,em_0,without evidence term,STach,26.0,25.0,1042.0,4.0,0.0
+sph,1,1080,em_0,without evidence term,SA,96.0,21.0,851.0,0.0,3.0
+sph,1,1080,em_0,without evidence term,TAb,80.0,14.0,883.0,0.0,0.0
+sph,1,1080,em_0,without evidence term,TInv,25.0,3.0,1010.0,0.0,0.0
+sph,1,1080,em_0,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_0,without evidence term,STD,80.0,7.0,825.0,0.0,0.0
+sph,1,1080,em_0,without evidence term,"recordings, any label",,,,16.0,20.0
+sph,1,1080,em_0,without evidence term,"recordings, any label but sinus rhythm",,,,13.0,18.0
+sph,1,1080,em_0,one view per electrode,AF,40.0,23.0,1009.0,3.0,1.0
+sph,1,1080,em_0,one view per electrode,IAVB,15.0,1.0,1054.0,0.0,2.0
+sph,1,1080,em_0,one view per electrode,RBBB,26.0,14.0,1042.0,0.0,0.0
+sph,1,1080,em_0,one view per electrode,IRBBB,30.0,5.0,1030.0,0.0,2.0
+sph,1,1080,em_0,one view per electrode,LBBB,4.0,1.0,1076.0,0.0,2.0
+sph,1,1080,em_0,one view per electrode,LAnFB,19.0,3.0,1010.0,0.0,0.0
+sph,1,1080,em_0,one view per electrode,LQRSV,39.0,3.0,993.0,0.0,0.0
+sph,1,1080,em_0,one view per electrode,NSIVCB,28.0,7.0,933.0,1.0,1.0
+sph,1,1080,em_0,one view per electrode,NSR,986.0,915.0,58.0,7.0,2.0
+sph,1,1080,em_0,one view per electrode,PAC,46.0,6.0,829.0,4.0,2.0
+sph,1,1080,em_0,one view per electrode,PVC,59.0,40.0,986.0,0.0,1.0
+sph,1,1080,em_0,one view per electrode,SB,17.0,1.0,1047.0,0.0,0.0
+sph,1,1080,em_0,one view per electrode,STach,26.0,24.0,1042.0,2.0,0.0
+sph,1,1080,em_0,one view per electrode,SA,96.0,13.0,860.0,0.0,2.0
+sph,1,1080,em_0,one view per electrode,TAb,80.0,14.0,876.0,0.0,1.0
+sph,1,1080,em_0,one view per electrode,TInv,25.0,3.0,1018.0,0.0,0.0
+sph,1,1080,em_0,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_0,one view per electrode,STD,80.0,13.0,851.0,0.0,2.0
+sph,1,1080,em_0,one view per electrode,"recordings, any label",,,,17.0,17.0
+sph,1,1080,em_0,one view per electrode,"recordings, any label but sinus rhythm",,,,10.0,15.0
+sph,1,1080,em_0,output margin,AF,40.0,24.0,989.0,0.0,0.0
+sph,1,1080,em_0,output margin,IAVB,15.0,0.0,993.0,0.0,0.0
+sph,1,1080,em_0,output margin,RBBB,26.0,24.0,1046.0,0.0,0.0
+sph,1,1080,em_0,output margin,IRBBB,30.0,2.0,997.0,0.0,0.0
+sph,1,1080,em_0,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,em_0,output margin,LAnFB,19.0,10.0,1021.0,0.0,0.0
+sph,1,1080,em_0,output margin,LQRSV,39.0,0.0,665.0,0.0,0.0
+sph,1,1080,em_0,output margin,NSIVCB,28.0,0.0,716.0,0.0,0.0
+sph,1,1080,em_0,output margin,NSR,986.0,968.0,27.0,4.0,0.0
+sph,1,1080,em_0,output margin,PAC,46.0,5.0,728.0,0.0,0.0
+sph,1,1080,em_0,output margin,PVC,59.0,49.0,1003.0,0.0,1.0
+sph,1,1080,em_0,output margin,SB,17.0,3.0,974.0,0.0,0.0
+sph,1,1080,em_0,output margin,STach,26.0,22.0,1039.0,0.0,0.0
+sph,1,1080,em_0,output margin,SA,96.0,7.0,493.0,0.0,1.0
+sph,1,1080,em_0,output margin,TAb,80.0,1.0,573.0,0.0,0.0
+sph,1,1080,em_0,output margin,TInv,25.0,2.0,927.0,0.0,0.0
+sph,1,1080,em_0,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_0,output margin,STD,80.0,3.0,627.0,0.0,0.0
+sph,1,1080,em_0,output margin,"recordings, any label",,,,4.0,6.0
+sph,1,1080,em_0,output margin,"recordings, any label but sinus rhythm",,,,0.0,6.0
+sph,1,1080,em_0,repaired margin,AF,40.0,37.0,1025.0,1.0,0.0
+sph,1,1080,em_0,repaired margin,IAVB,15.0,9.0,1057.0,0.0,0.0
+sph,1,1080,em_0,repaired margin,RBBB,26.0,24.0,1048.0,1.0,0.0
+sph,1,1080,em_0,repaired margin,IRBBB,30.0,4.0,1030.0,0.0,0.0
+sph,1,1080,em_0,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,em_0,repaired margin,LAnFB,19.0,10.0,1038.0,0.0,2.0
+sph,1,1080,em_0,repaired margin,LQRSV,39.0,13.0,980.0,0.0,1.0
+sph,1,1080,em_0,repaired margin,NSIVCB,28.0,9.0,994.0,1.0,1.0
+sph,1,1080,em_0,repaired margin,NSR,986.0,973.0,81.0,0.0,1.0
+sph,1,1080,em_0,repaired margin,PAC,46.0,17.0,918.0,1.0,0.0
+sph,1,1080,em_0,repaired margin,PVC,59.0,54.0,1018.0,0.0,0.0
+sph,1,1080,em_0,repaired margin,SB,17.0,12.0,1053.0,1.0,1.0
+sph,1,1080,em_0,repaired margin,STach,26.0,24.0,1049.0,0.0,0.0
+sph,1,1080,em_0,repaired margin,SA,96.0,57.0,893.0,0.0,2.0
+sph,1,1080,em_0,repaired margin,TAb,80.0,39.0,914.0,3.0,0.0
+sph,1,1080,em_0,repaired margin,TInv,25.0,12.0,1030.0,0.0,0.0
+sph,1,1080,em_0,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_0,repaired margin,STD,80.0,31.0,913.0,0.0,0.0
+sph,1,1080,em_0,repaired margin,"recordings, any label",,,,8.0,12.0
+sph,1,1080,em_0,repaired margin,"recordings, any label but sinus rhythm",,,,8.0,11.0
+sph,1,1080,em_0,"output margin, each kind",AF,40.0,29.0,1002.0,1.0,0.0
+sph,1,1080,em_0,"output margin, each kind",IAVB,15.0,3.0,1029.0,0.0,0.0
+sph,1,1080,em_0,"output margin, each kind",RBBB,26.0,25.0,1046.0,1.0,0.0
+sph,1,1080,em_0,"output margin, each kind",IRBBB,30.0,7.0,1022.0,0.0,0.0
+sph,1,1080,em_0,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,em_0,"output margin, each kind",LAnFB,19.0,13.0,1035.0,1.0,0.0
+sph,1,1080,em_0,"output margin, each kind",LQRSV,39.0,5.0,780.0,0.0,0.0
+sph,1,1080,em_0,"output margin, each kind",NSIVCB,28.0,3.0,855.0,0.0,1.0
+sph,1,1080,em_0,"output margin, each kind",NSR,986.0,980.0,37.0,8.0,0.0
+sph,1,1080,em_0,"output margin, each kind",PAC,46.0,8.0,857.0,0.0,1.0
+sph,1,1080,em_0,"output margin, each kind",PVC,59.0,51.0,1013.0,0.0,1.0
+sph,1,1080,em_0,"output margin, each kind",SB,17.0,6.0,996.0,0.0,0.0
+sph,1,1080,em_0,"output margin, each kind",STach,26.0,25.0,1044.0,0.0,0.0
+sph,1,1080,em_0,"output margin, each kind",SA,96.0,23.0,664.0,0.0,3.0
+sph,1,1080,em_0,"output margin, each kind",TAb,80.0,22.0,675.0,1.0,2.0
+sph,1,1080,em_0,"output margin, each kind",TInv,25.0,11.0,962.0,2.0,0.0
+sph,1,1080,em_0,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_0,"output margin, each kind",STD,80.0,19.0,745.0,2.0,0.0
+sph,1,1080,em_0,"output margin, each kind","recordings, any label",,,,16.0,12.0
+sph,1,1080,em_0,"output margin, each kind","recordings, any label but sinus rhythm",,,,8.0,12.0
+sph,1,1080,em_0,"repaired margin, each kind",AF,40.0,39.0,1036.0,1.0,1.0
+sph,1,1080,em_0,"repaired margin, each kind",IAVB,15.0,11.0,1064.0,0.0,1.0
+sph,1,1080,em_0,"repaired margin, each kind",RBBB,26.0,25.0,1051.0,1.0,1.0
+sph,1,1080,em_0,"repaired margin, each kind",IRBBB,30.0,8.0,1049.0,1.0,4.0
+sph,1,1080,em_0,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,em_0,"repaired margin, each kind",LAnFB,19.0,13.0,1054.0,0.0,2.0
+sph,1,1080,em_0,"repaired margin, each kind",LQRSV,39.0,17.0,1025.0,0.0,4.0
+sph,1,1080,em_0,"repaired margin, each kind",NSIVCB,28.0,17.0,1040.0,1.0,2.0
+sph,1,1080,em_0,"repaired margin, each kind",NSR,986.0,979.0,89.0,1.0,2.0
+sph,1,1080,em_0,"repaired margin, each kind",PAC,46.0,23.0,1016.0,1.0,2.0
+sph,1,1080,em_0,"repaired margin, each kind",PVC,59.0,55.0,1021.0,0.0,2.0
+sph,1,1080,em_0,"repaired margin, each kind",SB,17.0,13.0,1057.0,1.0,1.0
+sph,1,1080,em_0,"repaired margin, each kind",STach,26.0,25.0,1052.0,0.0,1.0
+sph,1,1080,em_0,"repaired margin, each kind",SA,96.0,68.0,965.0,0.0,11.0
+sph,1,1080,em_0,"repaired margin, each kind",TAb,80.0,53.0,967.0,4.0,8.0
+sph,1,1080,em_0,"repaired margin, each kind",TInv,25.0,18.0,1048.0,0.0,1.0
+sph,1,1080,em_0,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_0,"repaired margin, each kind",STD,80.0,43.0,977.0,0.0,5.0
+sph,1,1080,em_0,"repaired margin, each kind","recordings, any label",,,,11.0,49.0
+sph,1,1080,em_0,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,10.0,47.0
+sph,1,1080,em_0,no protection,AF,40.0,36.0,1035.0,5.0,4.0
+sph,1,1080,em_0,no protection,IAVB,15.0,10.0,1065.0,0.0,5.0
+sph,1,1080,em_0,no protection,RBBB,26.0,25.0,1053.0,1.0,1.0
+sph,1,1080,em_0,no protection,IRBBB,30.0,21.0,1048.0,2.0,9.0
+sph,1,1080,em_0,no protection,LBBB,4.0,4.0,1076.0,0.0,0.0
+sph,1,1080,em_0,no protection,LAnFB,19.0,15.0,1060.0,1.0,4.0
+sph,1,1080,em_0,no protection,LQRSV,39.0,15.0,1039.0,2.0,24.0
+sph,1,1080,em_0,no protection,NSIVCB,28.0,18.0,1041.0,11.0,10.0
+sph,1,1080,em_0,no protection,NSR,986.0,982.0,84.0,10.0,4.0
+sph,1,1080,em_0,no protection,PAC,46.0,39.0,1004.0,30.0,7.0
+sph,1,1080,em_0,no protection,PVC,59.0,55.0,1019.0,2.0,4.0
+sph,1,1080,em_0,no protection,SB,17.0,13.0,1063.0,0.0,4.0
+sph,1,1080,em_0,no protection,STach,26.0,25.0,1054.0,0.0,1.0
+sph,1,1080,em_0,no protection,SA,96.0,55.0,973.0,11.0,41.0
+sph,1,1080,em_0,no protection,TAb,80.0,51.0,982.0,18.0,29.0
+sph,1,1080,em_0,no protection,TInv,25.0,23.0,1043.0,12.0,2.0
+sph,1,1080,em_0,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,em_0,no protection,STD,80.0,69.0,956.0,44.0,11.0
+sph,1,1080,em_0,no protection,"recordings, any label",,,,124.0,141.0
+sph,1,1080,em_0,no protection,"recordings, any label but sinus rhythm",,,,118.0,139.0
+sph,1,1080,moved,certificate,AF,40.0,32.0,1014.0,4.0,2.0
+sph,1,1080,moved,certificate,IAVB,15.0,4.0,1044.0,0.0,1.0
+sph,1,1080,moved,certificate,RBBB,26.0,17.0,1042.0,0.0,1.0
+sph,1,1080,moved,certificate,IRBBB,30.0,7.0,1024.0,0.0,3.0
+sph,1,1080,moved,certificate,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,moved,certificate,LAnFB,19.0,4.0,1018.0,0.0,1.0
+sph,1,1080,moved,certificate,LQRSV,39.0,11.0,937.0,1.0,0.0
+sph,1,1080,moved,certificate,NSIVCB,28.0,6.0,974.0,1.0,0.0
+sph,1,1080,moved,certificate,NSR,986.0,951.0,58.0,2.0,1.0
+sph,1,1080,moved,certificate,PAC,46.0,4.0,917.0,1.0,4.0
+sph,1,1080,moved,certificate,PVC,59.0,46.0,1013.0,1.0,2.0
+sph,1,1080,moved,certificate,SB,17.0,9.0,1036.0,0.0,0.0
+sph,1,1080,moved,certificate,STach,26.0,26.0,1041.0,5.0,0.0
+sph,1,1080,moved,certificate,SA,96.0,26.0,830.0,0.0,1.0
+sph,1,1080,moved,certificate,TAb,80.0,21.0,848.0,1.0,2.0
+sph,1,1080,moved,certificate,TInv,25.0,4.0,1007.0,0.0,0.0
+sph,1,1080,moved,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,moved,certificate,STD,80.0,11.0,855.0,0.0,0.0
+sph,1,1080,moved,certificate,"recordings, any label",,,,15.0,16.0
+sph,1,1080,moved,certificate,"recordings, any label but sinus rhythm",,,,13.0,15.0
+sph,1,1080,moved,without evidence term,AF,40.0,32.0,1016.0,4.0,2.0
+sph,1,1080,moved,without evidence term,IAVB,15.0,4.0,1044.0,0.0,1.0
+sph,1,1080,moved,without evidence term,RBBB,26.0,17.0,1045.0,1.0,1.0
+sph,1,1080,moved,without evidence term,IRBBB,30.0,7.0,1028.0,0.0,5.0
+sph,1,1080,moved,without evidence term,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,moved,without evidence term,LAnFB,19.0,4.0,1018.0,0.0,1.0
+sph,1,1080,moved,without evidence term,LQRSV,39.0,8.0,934.0,1.0,0.0
+sph,1,1080,moved,without evidence term,NSIVCB,28.0,7.0,973.0,1.0,0.0
+sph,1,1080,moved,without evidence term,NSR,986.0,949.0,57.0,2.0,1.0
+sph,1,1080,moved,without evidence term,PAC,46.0,3.0,920.0,1.0,5.0
+sph,1,1080,moved,without evidence term,PVC,59.0,47.0,1013.0,1.0,2.0
+sph,1,1080,moved,without evidence term,SB,17.0,10.0,1034.0,0.0,0.0
+sph,1,1080,moved,without evidence term,STach,26.0,26.0,1041.0,6.0,0.0
+sph,1,1080,moved,without evidence term,SA,96.0,30.0,829.0,0.0,1.0
+sph,1,1080,moved,without evidence term,TAb,80.0,22.0,852.0,0.0,3.0
+sph,1,1080,moved,without evidence term,TInv,25.0,4.0,1006.0,0.0,0.0
+sph,1,1080,moved,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,moved,without evidence term,STD,80.0,12.0,853.0,0.0,0.0
+sph,1,1080,moved,without evidence term,"recordings, any label",,,,16.0,20.0
+sph,1,1080,moved,without evidence term,"recordings, any label but sinus rhythm",,,,14.0,19.0
+sph,1,1080,moved,one view per electrode,AF,40.0,30.0,1011.0,3.0,2.0
+sph,1,1080,moved,one view per electrode,IAVB,15.0,4.0,1050.0,0.0,1.0
+sph,1,1080,moved,one view per electrode,RBBB,26.0,18.0,1048.0,2.0,1.0
+sph,1,1080,moved,one view per electrode,IRBBB,30.0,7.0,1018.0,0.0,3.0
+sph,1,1080,moved,one view per electrode,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,moved,one view per electrode,LAnFB,19.0,4.0,1028.0,0.0,2.0
+sph,1,1080,moved,one view per electrode,LQRSV,39.0,10.0,959.0,1.0,0.0
+sph,1,1080,moved,one view per electrode,NSIVCB,28.0,8.0,994.0,1.0,0.0
+sph,1,1080,moved,one view per electrode,NSR,986.0,960.0,69.0,3.0,2.0
+sph,1,1080,moved,one view per electrode,PAC,46.0,6.0,944.0,2.0,5.0
+sph,1,1080,moved,one view per electrode,PVC,59.0,46.0,1014.0,0.0,2.0
+sph,1,1080,moved,one view per electrode,SB,17.0,10.0,1041.0,1.0,0.0
+sph,1,1080,moved,one view per electrode,STach,26.0,25.0,1041.0,1.0,0.0
+sph,1,1080,moved,one view per electrode,SA,96.0,31.0,883.0,1.0,3.0
+sph,1,1080,moved,one view per electrode,TAb,80.0,26.0,865.0,1.0,2.0
+sph,1,1080,moved,one view per electrode,TInv,25.0,7.0,1022.0,0.0,0.0
+sph,1,1080,moved,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,moved,one view per electrode,STD,80.0,20.0,895.0,0.0,2.0
+sph,1,1080,moved,one view per electrode,"recordings, any label",,,,15.0,24.0
+sph,1,1080,moved,one view per electrode,"recordings, any label but sinus rhythm",,,,12.0,22.0
+sph,1,1080,moved,output margin,AF,40.0,26.0,1016.0,0.0,0.0
+sph,1,1080,moved,output margin,IAVB,15.0,2.0,1030.0,0.0,0.0
+sph,1,1080,moved,output margin,RBBB,26.0,24.0,1048.0,0.0,2.0
+sph,1,1080,moved,output margin,IRBBB,30.0,4.0,1000.0,0.0,3.0
+sph,1,1080,moved,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,moved,output margin,LAnFB,19.0,13.0,1038.0,0.0,0.0
+sph,1,1080,moved,output margin,LQRSV,39.0,0.0,632.0,0.0,0.0
+sph,1,1080,moved,output margin,NSIVCB,28.0,0.0,805.0,1.0,0.0
+sph,1,1080,moved,output margin,NSR,986.0,959.0,40.0,0.0,0.0
+sph,1,1080,moved,output margin,PAC,46.0,7.0,842.0,0.0,0.0
+sph,1,1080,moved,output margin,PVC,59.0,51.0,1018.0,0.0,0.0
+sph,1,1080,moved,output margin,SB,17.0,8.0,973.0,0.0,0.0
+sph,1,1080,moved,output margin,STach,26.0,23.0,1042.0,0.0,0.0
+sph,1,1080,moved,output margin,SA,96.0,20.0,496.0,0.0,0.0
+sph,1,1080,moved,output margin,TAb,80.0,7.0,618.0,0.0,0.0
+sph,1,1080,moved,output margin,TInv,25.0,3.0,987.0,0.0,0.0
+sph,1,1080,moved,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,moved,output margin,STD,80.0,4.0,762.0,0.0,0.0
+sph,1,1080,moved,output margin,"recordings, any label",,,,1.0,8.0
+sph,1,1080,moved,output margin,"recordings, any label but sinus rhythm",,,,1.0,8.0
+sph,1,1080,moved,repaired margin,AF,40.0,34.0,1027.0,0.0,0.0
+sph,1,1080,moved,repaired margin,IAVB,15.0,9.0,1059.0,0.0,0.0
+sph,1,1080,moved,repaired margin,RBBB,26.0,23.0,1048.0,0.0,3.0
+sph,1,1080,moved,repaired margin,IRBBB,30.0,4.0,1029.0,0.0,3.0
+sph,1,1080,moved,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,moved,repaired margin,LAnFB,19.0,12.0,1041.0,0.0,0.0
+sph,1,1080,moved,repaired margin,LQRSV,39.0,14.0,987.0,0.0,1.0
+sph,1,1080,moved,repaired margin,NSIVCB,28.0,11.0,985.0,0.0,0.0
+sph,1,1080,moved,repaired margin,NSR,986.0,976.0,78.0,0.0,0.0
+sph,1,1080,moved,repaired margin,PAC,46.0,20.0,889.0,0.0,0.0
+sph,1,1080,moved,repaired margin,PVC,59.0,53.0,1018.0,0.0,0.0
+sph,1,1080,moved,repaired margin,SB,17.0,12.0,1052.0,0.0,0.0
+sph,1,1080,moved,repaired margin,STach,26.0,24.0,1049.0,0.0,0.0
+sph,1,1080,moved,repaired margin,SA,96.0,56.0,880.0,3.0,1.0
+sph,1,1080,moved,repaired margin,TAb,80.0,43.0,891.0,3.0,0.0
+sph,1,1080,moved,repaired margin,TInv,25.0,15.0,1026.0,0.0,0.0
+sph,1,1080,moved,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,moved,repaired margin,STD,80.0,32.0,896.0,0.0,0.0
+sph,1,1080,moved,repaired margin,"recordings, any label",,,,6.0,11.0
+sph,1,1080,moved,repaired margin,"recordings, any label but sinus rhythm",,,,6.0,11.0
+sph,1,1080,moved,"output margin, each kind",AF,40.0,35.0,1023.0,0.0,0.0
+sph,1,1080,moved,"output margin, each kind",IAVB,15.0,7.0,1051.0,0.0,0.0
+sph,1,1080,moved,"output margin, each kind",RBBB,26.0,24.0,1049.0,0.0,2.0
+sph,1,1080,moved,"output margin, each kind",IRBBB,30.0,9.0,1021.0,0.0,3.0
+sph,1,1080,moved,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,moved,"output margin, each kind",LAnFB,19.0,15.0,1041.0,0.0,0.0
+sph,1,1080,moved,"output margin, each kind",LQRSV,39.0,10.0,742.0,0.0,0.0
+sph,1,1080,moved,"output margin, each kind",NSIVCB,28.0,5.0,919.0,1.0,0.0
+sph,1,1080,moved,"output margin, each kind",NSR,986.0,984.0,44.0,1.0,0.0
+sph,1,1080,moved,"output margin, each kind",PAC,46.0,9.0,939.0,0.0,0.0
+sph,1,1080,moved,"output margin, each kind",PVC,59.0,53.0,1019.0,0.0,0.0
+sph,1,1080,moved,"output margin, each kind",SB,17.0,12.0,1002.0,0.0,0.0
+sph,1,1080,moved,"output margin, each kind",STach,26.0,26.0,1046.0,0.0,0.0
+sph,1,1080,moved,"output margin, each kind",SA,96.0,32.0,686.0,0.0,0.0
+sph,1,1080,moved,"output margin, each kind",TAb,80.0,20.0,714.0,2.0,0.0
+sph,1,1080,moved,"output margin, each kind",TInv,25.0,8.0,1002.0,0.0,0.0
+sph,1,1080,moved,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,moved,"output margin, each kind",STD,80.0,14.0,832.0,0.0,0.0
+sph,1,1080,moved,"output margin, each kind","recordings, any label",,,,4.0,8.0
+sph,1,1080,moved,"output margin, each kind","recordings, any label but sinus rhythm",,,,3.0,8.0
+sph,1,1080,moved,"repaired margin, each kind",AF,40.0,37.0,1033.0,1.0,0.0
+sph,1,1080,moved,"repaired margin, each kind",IAVB,15.0,10.0,1064.0,0.0,1.0
+sph,1,1080,moved,"repaired margin, each kind",RBBB,26.0,23.0,1049.0,2.0,3.0
+sph,1,1080,moved,"repaired margin, each kind",IRBBB,30.0,8.0,1050.0,0.0,6.0
+sph,1,1080,moved,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,moved,"repaired margin, each kind",LAnFB,19.0,15.0,1054.0,1.0,1.0
+sph,1,1080,moved,"repaired margin, each kind",LQRSV,39.0,20.0,1030.0,0.0,3.0
+sph,1,1080,moved,"repaired margin, each kind",NSIVCB,28.0,18.0,1042.0,3.0,1.0
+sph,1,1080,moved,"repaired margin, each kind",NSR,986.0,978.0,89.0,1.0,1.0
+sph,1,1080,moved,"repaired margin, each kind",PAC,46.0,24.0,1011.0,2.0,1.0
+sph,1,1080,moved,"repaired margin, each kind",PVC,59.0,55.0,1021.0,0.0,3.0
+sph,1,1080,moved,"repaired margin, each kind",SB,17.0,13.0,1061.0,0.0,0.0
+sph,1,1080,moved,"repaired margin, each kind",STach,26.0,25.0,1052.0,0.0,0.0
+sph,1,1080,moved,"repaired margin, each kind",SA,96.0,74.0,961.0,4.0,5.0
+sph,1,1080,moved,"repaired margin, each kind",TAb,80.0,53.0,962.0,7.0,4.0
+sph,1,1080,moved,"repaired margin, each kind",TInv,25.0,20.0,1045.0,1.0,0.0
+sph,1,1080,moved,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,moved,"repaired margin, each kind",STD,80.0,51.0,966.0,2.0,6.0
+sph,1,1080,moved,"repaired margin, each kind","recordings, any label",,,,24.0,37.0
+sph,1,1080,moved,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,23.0,36.0
+sph,1,1080,moved,no protection,AF,40.0,39.0,1037.0,3.0,1.0
+sph,1,1080,moved,no protection,IAVB,15.0,13.0,1065.0,0.0,2.0
+sph,1,1080,moved,no protection,RBBB,26.0,24.0,1054.0,0.0,2.0
+sph,1,1080,moved,no protection,IRBBB,30.0,23.0,1049.0,1.0,7.0
+sph,1,1080,moved,no protection,LBBB,4.0,4.0,1076.0,0.0,0.0
+sph,1,1080,moved,no protection,LAnFB,19.0,16.0,1058.0,3.0,3.0
+sph,1,1080,moved,no protection,LQRSV,39.0,33.0,1040.0,1.0,6.0
+sph,1,1080,moved,no protection,NSIVCB,28.0,24.0,1046.0,6.0,4.0
+sph,1,1080,moved,no protection,NSR,986.0,986.0,92.0,2.0,0.0
+sph,1,1080,moved,no protection,PAC,46.0,41.0,1025.0,9.0,5.0
+sph,1,1080,moved,no protection,PVC,59.0,56.0,1021.0,0.0,3.0
+sph,1,1080,moved,no protection,SB,17.0,16.0,1062.0,1.0,1.0
+sph,1,1080,moved,no protection,STach,26.0,26.0,1054.0,0.0,0.0
+sph,1,1080,moved,no protection,SA,96.0,86.0,976.0,8.0,10.0
+sph,1,1080,moved,no protection,TAb,80.0,64.0,985.0,15.0,16.0
+sph,1,1080,moved,no protection,TInv,25.0,24.0,1054.0,1.0,1.0
+sph,1,1080,moved,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,moved,no protection,STD,80.0,72.0,987.0,13.0,8.0
+sph,1,1080,moved,no protection,"recordings, any label",,,,60.0,64.0
+sph,1,1080,moved,no protection,"recordings, any label but sinus rhythm",,,,58.0,64.0
+sph,1,1080,wander_-6,certificate,AF,40.0,30.0,1030.0,3.0,2.0
+sph,1,1080,wander_-6,certificate,IAVB,15.0,6.0,1051.0,0.0,2.0
+sph,1,1080,wander_-6,certificate,RBBB,26.0,19.0,1048.0,0.0,1.0
+sph,1,1080,wander_-6,certificate,IRBBB,30.0,7.0,1031.0,0.0,4.0
+sph,1,1080,wander_-6,certificate,LBBB,4.0,1.0,1076.0,0.0,2.0
+sph,1,1080,wander_-6,certificate,LAnFB,19.0,5.0,1014.0,0.0,0.0
+sph,1,1080,wander_-6,certificate,LQRSV,39.0,6.0,994.0,0.0,2.0
+sph,1,1080,wander_-6,certificate,NSIVCB,28.0,6.0,917.0,0.0,0.0
+sph,1,1080,wander_-6,certificate,NSR,986.0,970.0,54.0,5.0,2.0
+sph,1,1080,wander_-6,certificate,PAC,46.0,6.0,858.0,3.0,1.0
+sph,1,1080,wander_-6,certificate,PVC,59.0,39.0,1012.0,1.0,1.0
+sph,1,1080,wander_-6,certificate,SB,17.0,8.0,1044.0,0.0,0.0
+sph,1,1080,wander_-6,certificate,STach,26.0,24.0,1042.0,3.0,0.0
+sph,1,1080,wander_-6,certificate,SA,96.0,24.0,881.0,0.0,3.0
+sph,1,1080,wander_-6,certificate,TAb,80.0,18.0,839.0,0.0,0.0
+sph,1,1080,wander_-6,certificate,TInv,25.0,5.0,1013.0,0.0,1.0
+sph,1,1080,wander_-6,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-6,certificate,STD,80.0,16.0,774.0,0.0,0.0
+sph,1,1080,wander_-6,certificate,"recordings, any label",,,,14.0,21.0
+sph,1,1080,wander_-6,certificate,"recordings, any label but sinus rhythm",,,,9.0,19.0
+sph,1,1080,wander_-6,without evidence term,AF,40.0,27.0,1030.0,3.0,2.0
+sph,1,1080,wander_-6,without evidence term,IAVB,15.0,3.0,1054.0,0.0,2.0
+sph,1,1080,wander_-6,without evidence term,RBBB,26.0,15.0,1047.0,0.0,2.0
+sph,1,1080,wander_-6,without evidence term,IRBBB,30.0,7.0,1032.0,0.0,5.0
+sph,1,1080,wander_-6,without evidence term,LBBB,4.0,1.0,1076.0,0.0,2.0
+sph,1,1080,wander_-6,without evidence term,LAnFB,19.0,1.0,1009.0,0.0,0.0
+sph,1,1080,wander_-6,without evidence term,LQRSV,39.0,4.0,989.0,0.0,2.0
+sph,1,1080,wander_-6,without evidence term,NSIVCB,28.0,7.0,918.0,0.0,0.0
+sph,1,1080,wander_-6,without evidence term,NSR,986.0,969.0,50.0,6.0,1.0
+sph,1,1080,wander_-6,without evidence term,PAC,46.0,6.0,852.0,2.0,1.0
+sph,1,1080,wander_-6,without evidence term,PVC,59.0,39.0,1012.0,1.0,1.0
+sph,1,1080,wander_-6,without evidence term,SB,17.0,6.0,1043.0,0.0,0.0
+sph,1,1080,wander_-6,without evidence term,STach,26.0,24.0,1042.0,3.0,0.0
+sph,1,1080,wander_-6,without evidence term,SA,96.0,25.0,875.0,0.0,5.0
+sph,1,1080,wander_-6,without evidence term,TAb,80.0,19.0,816.0,0.0,1.0
+sph,1,1080,wander_-6,without evidence term,TInv,25.0,4.0,1011.0,0.0,0.0
+sph,1,1080,wander_-6,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-6,without evidence term,STD,80.0,11.0,757.0,0.0,0.0
+sph,1,1080,wander_-6,without evidence term,"recordings, any label",,,,14.0,23.0
+sph,1,1080,wander_-6,without evidence term,"recordings, any label but sinus rhythm",,,,8.0,22.0
+sph,1,1080,wander_-6,one view per electrode,AF,40.0,8.0,1022.0,0.0,2.0
+sph,1,1080,wander_-6,one view per electrode,IAVB,15.0,0.0,1048.0,0.0,3.0
+sph,1,1080,wander_-6,one view per electrode,RBBB,26.0,12.0,1047.0,0.0,0.0
+sph,1,1080,wander_-6,one view per electrode,IRBBB,30.0,6.0,1032.0,0.0,3.0
+sph,1,1080,wander_-6,one view per electrode,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,wander_-6,one view per electrode,LAnFB,19.0,1.0,935.0,0.0,1.0
+sph,1,1080,wander_-6,one view per electrode,LQRSV,39.0,0.0,1002.0,0.0,2.0
+sph,1,1080,wander_-6,one view per electrode,NSIVCB,28.0,7.0,712.0,0.0,0.0
+sph,1,1080,wander_-6,one view per electrode,NSR,986.0,966.0,29.0,8.0,2.0
+sph,1,1080,wander_-6,one view per electrode,PAC,46.0,9.0,291.0,3.0,0.0
+sph,1,1080,wander_-6,one view per electrode,PVC,59.0,26.0,1012.0,1.0,2.0
+sph,1,1080,wander_-6,one view per electrode,SB,17.0,0.0,1050.0,0.0,0.0
+sph,1,1080,wander_-6,one view per electrode,STach,26.0,16.0,1042.0,1.0,0.0
+sph,1,1080,wander_-6,one view per electrode,SA,96.0,8.0,874.0,0.0,7.0
+sph,1,1080,wander_-6,one view per electrode,TAb,80.0,19.0,589.0,0.0,0.0
+sph,1,1080,wander_-6,one view per electrode,TInv,25.0,3.0,960.0,0.0,0.0
+sph,1,1080,wander_-6,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-6,one view per electrode,STD,80.0,20.0,287.0,0.0,0.0
+sph,1,1080,wander_-6,one view per electrode,"recordings, any label",,,,13.0,21.0
+sph,1,1080,wander_-6,one view per electrode,"recordings, any label but sinus rhythm",,,,5.0,19.0
+sph,1,1080,wander_-6,output margin,AF,40.0,25.0,939.0,1.0,0.0
+sph,1,1080,wander_-6,output margin,IAVB,15.0,0.0,959.0,0.0,0.0
+sph,1,1080,wander_-6,output margin,RBBB,26.0,19.0,1044.0,0.0,0.0
+sph,1,1080,wander_-6,output margin,IRBBB,30.0,4.0,963.0,0.0,0.0
+sph,1,1080,wander_-6,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,wander_-6,output margin,LAnFB,19.0,9.0,1018.0,0.0,0.0
+sph,1,1080,wander_-6,output margin,LQRSV,39.0,0.0,676.0,0.0,4.0
+sph,1,1080,wander_-6,output margin,NSIVCB,28.0,0.0,613.0,0.0,0.0
+sph,1,1080,wander_-6,output margin,NSR,986.0,967.0,16.0,9.0,0.0
+sph,1,1080,wander_-6,output margin,PAC,46.0,7.0,349.0,3.0,0.0
+sph,1,1080,wander_-6,output margin,PVC,59.0,40.0,1001.0,0.0,1.0
+sph,1,1080,wander_-6,output margin,SB,17.0,6.0,918.0,0.0,0.0
+sph,1,1080,wander_-6,output margin,STach,26.0,22.0,1034.0,0.0,0.0
+sph,1,1080,wander_-6,output margin,SA,96.0,6.0,502.0,0.0,2.0
+sph,1,1080,wander_-6,output margin,TAb,80.0,10.0,246.0,6.0,0.0
+sph,1,1080,wander_-6,output margin,TInv,25.0,8.0,691.0,5.0,0.0
+sph,1,1080,wander_-6,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-6,output margin,STD,80.0,24.0,220.0,32.0,0.0
+sph,1,1080,wander_-6,output margin,"recordings, any label",,,,48.0,11.0
+sph,1,1080,wander_-6,output margin,"recordings, any label but sinus rhythm",,,,39.0,11.0
+sph,1,1080,wander_-6,repaired margin,AF,40.0,38.0,1022.0,1.0,0.0
+sph,1,1080,wander_-6,repaired margin,IAVB,15.0,9.0,1061.0,0.0,0.0
+sph,1,1080,wander_-6,repaired margin,RBBB,26.0,24.0,1045.0,0.0,1.0
+sph,1,1080,wander_-6,repaired margin,IRBBB,30.0,4.0,1027.0,0.0,1.0
+sph,1,1080,wander_-6,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,wander_-6,repaired margin,LAnFB,19.0,14.0,1033.0,0.0,0.0
+sph,1,1080,wander_-6,repaired margin,LQRSV,39.0,11.0,987.0,0.0,3.0
+sph,1,1080,wander_-6,repaired margin,NSIVCB,28.0,8.0,985.0,1.0,1.0
+sph,1,1080,wander_-6,repaired margin,NSR,986.0,972.0,75.0,0.0,0.0
+sph,1,1080,wander_-6,repaired margin,PAC,46.0,20.0,859.0,16.0,0.0
+sph,1,1080,wander_-6,repaired margin,PVC,59.0,53.0,1018.0,0.0,0.0
+sph,1,1080,wander_-6,repaired margin,SB,17.0,11.0,1052.0,0.0,0.0
+sph,1,1080,wander_-6,repaired margin,STach,26.0,23.0,1049.0,1.0,0.0
+sph,1,1080,wander_-6,repaired margin,SA,96.0,55.0,896.0,0.0,3.0
+sph,1,1080,wander_-6,repaired margin,TAb,80.0,42.0,868.0,26.0,1.0
+sph,1,1080,wander_-6,repaired margin,TInv,25.0,18.0,988.0,8.0,0.0
+sph,1,1080,wander_-6,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-6,repaired margin,STD,80.0,39.0,848.0,40.0,0.0
+sph,1,1080,wander_-6,repaired margin,"recordings, any label",,,,57.0,14.0
+sph,1,1080,wander_-6,repaired margin,"recordings, any label but sinus rhythm",,,,57.0,14.0
+sph,1,1080,wander_-6,"output margin, each kind",AF,40.0,32.0,969.0,2.0,0.0
+sph,1,1080,wander_-6,"output margin, each kind",IAVB,15.0,1.0,1000.0,0.0,1.0
+sph,1,1080,wander_-6,"output margin, each kind",RBBB,26.0,25.0,1045.0,1.0,0.0
+sph,1,1080,wander_-6,"output margin, each kind",IRBBB,30.0,9.0,991.0,0.0,0.0
+sph,1,1080,wander_-6,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,wander_-6,"output margin, each kind",LAnFB,19.0,16.0,1032.0,2.0,0.0
+sph,1,1080,wander_-6,"output margin, each kind",LQRSV,39.0,1.0,813.0,0.0,6.0
+sph,1,1080,wander_-6,"output margin, each kind",NSIVCB,28.0,1.0,792.0,0.0,1.0
+sph,1,1080,wander_-6,"output margin, each kind",NSR,986.0,982.0,19.0,23.0,0.0
+sph,1,1080,wander_-6,"output margin, each kind",PAC,46.0,13.0,506.0,13.0,0.0
+sph,1,1080,wander_-6,"output margin, each kind",PVC,59.0,45.0,1013.0,0.0,3.0
+sph,1,1080,wander_-6,"output margin, each kind",SB,17.0,11.0,966.0,0.0,0.0
+sph,1,1080,wander_-6,"output margin, each kind",STach,26.0,23.0,1038.0,3.0,0.0
+sph,1,1080,wander_-6,"output margin, each kind",SA,96.0,14.0,682.0,3.0,4.0
+sph,1,1080,wander_-6,"output margin, each kind",TAb,80.0,36.0,360.0,36.0,0.0
+sph,1,1080,wander_-6,"output margin, each kind",TInv,25.0,14.0,777.0,30.0,0.0
+sph,1,1080,wander_-6,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-6,"output margin, each kind",STD,80.0,55.0,309.0,98.0,0.0
+sph,1,1080,wander_-6,"output margin, each kind","recordings, any label",,,,161.0,19.0
+sph,1,1080,wander_-6,"output margin, each kind","recordings, any label but sinus rhythm",,,,143.0,19.0
+sph,1,1080,wander_-6,"repaired margin, each kind",AF,40.0,38.0,1035.0,1.0,0.0
+sph,1,1080,wander_-6,"repaired margin, each kind",IAVB,15.0,11.0,1063.0,0.0,0.0
+sph,1,1080,wander_-6,"repaired margin, each kind",RBBB,26.0,24.0,1048.0,1.0,2.0
+sph,1,1080,wander_-6,"repaired margin, each kind",IRBBB,30.0,7.0,1048.0,1.0,4.0
+sph,1,1080,wander_-6,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,wander_-6,"repaired margin, each kind",LAnFB,19.0,15.0,1054.0,0.0,1.0
+sph,1,1080,wander_-6,"repaired margin, each kind",LQRSV,39.0,20.0,1025.0,3.0,6.0
+sph,1,1080,wander_-6,"repaired margin, each kind",NSIVCB,28.0,16.0,1040.0,1.0,5.0
+sph,1,1080,wander_-6,"repaired margin, each kind",NSR,986.0,976.0,88.0,2.0,3.0
+sph,1,1080,wander_-6,"repaired margin, each kind",PAC,46.0,26.0,967.0,29.0,1.0
+sph,1,1080,wander_-6,"repaired margin, each kind",PVC,59.0,53.0,1021.0,0.0,3.0
+sph,1,1080,wander_-6,"repaired margin, each kind",SB,17.0,13.0,1058.0,0.0,1.0
+sph,1,1080,wander_-6,"repaired margin, each kind",STach,26.0,24.0,1052.0,1.0,0.0
+sph,1,1080,wander_-6,"repaired margin, each kind",SA,96.0,71.0,967.0,2.0,7.0
+sph,1,1080,wander_-6,"repaired margin, each kind",TAb,80.0,57.0,934.0,30.0,4.0
+sph,1,1080,wander_-6,"repaired margin, each kind",TInv,25.0,19.0,1026.0,12.0,2.0
+sph,1,1080,wander_-6,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-6,"repaired margin, each kind",STD,80.0,53.0,927.0,43.0,1.0
+sph,1,1080,wander_-6,"repaired margin, each kind","recordings, any label",,,,75.0,43.0
+sph,1,1080,wander_-6,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,74.0,40.0
+sph,1,1080,wander_-6,no protection,AF,40.0,37.0,1033.0,7.0,3.0
+sph,1,1080,wander_-6,no protection,IAVB,15.0,7.0,1061.0,4.0,8.0
+sph,1,1080,wander_-6,no protection,RBBB,26.0,25.0,1053.0,1.0,1.0
+sph,1,1080,wander_-6,no protection,IRBBB,30.0,23.0,1047.0,3.0,7.0
+sph,1,1080,wander_-6,no protection,LBBB,4.0,4.0,1076.0,0.0,0.0
+sph,1,1080,wander_-6,no protection,LAnFB,19.0,16.0,1058.0,3.0,3.0
+sph,1,1080,wander_-6,no protection,LQRSV,39.0,10.0,1040.0,1.0,29.0
+sph,1,1080,wander_-6,no protection,NSIVCB,28.0,17.0,1035.0,17.0,11.0
+sph,1,1080,wander_-6,no protection,NSR,986.0,984.0,69.0,25.0,2.0
+sph,1,1080,wander_-6,no protection,PAC,46.0,44.0,829.0,205.0,2.0
+sph,1,1080,wander_-6,no protection,PVC,59.0,52.0,1020.0,1.0,7.0
+sph,1,1080,wander_-6,no protection,SB,17.0,14.0,1059.0,4.0,3.0
+sph,1,1080,wander_-6,no protection,STach,26.0,23.0,1051.0,3.0,3.0
+sph,1,1080,wander_-6,no protection,SA,96.0,43.0,965.0,19.0,53.0
+sph,1,1080,wander_-6,no protection,TAb,80.0,61.0,866.0,134.0,19.0
+sph,1,1080,wander_-6,no protection,TInv,25.0,19.0,982.0,73.0,6.0
+sph,1,1080,wander_-6,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-6,no protection,STD,80.0,79.0,682.0,318.0,1.0
+sph,1,1080,wander_-6,no protection,"recordings, any label",,,,498.0,141.0
+sph,1,1080,wander_-6,no protection,"recordings, any label but sinus rhythm",,,,493.0,140.0
+sph,1,1080,wander_-12,certificate,AF,40.0,32.0,1028.0,4.0,2.0
+sph,1,1080,wander_-12,certificate,IAVB,15.0,4.0,1060.0,0.0,2.0
+sph,1,1080,wander_-12,certificate,RBBB,26.0,18.0,1046.0,0.0,2.0
+sph,1,1080,wander_-12,certificate,IRBBB,30.0,6.0,1040.0,0.0,4.0
+sph,1,1080,wander_-12,certificate,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,wander_-12,certificate,LAnFB,19.0,2.0,973.0,0.0,1.0
+sph,1,1080,wander_-12,certificate,LQRSV,39.0,7.0,995.0,0.0,0.0
+sph,1,1080,wander_-12,certificate,NSIVCB,28.0,8.0,921.0,1.0,0.0
+sph,1,1080,wander_-12,certificate,NSR,986.0,970.0,55.0,5.0,1.0
+sph,1,1080,wander_-12,certificate,PAC,46.0,6.0,856.0,2.0,2.0
+sph,1,1080,wander_-12,certificate,PVC,59.0,43.0,1013.0,0.0,1.0
+sph,1,1080,wander_-12,certificate,SB,17.0,9.0,1047.0,0.0,0.0
+sph,1,1080,wander_-12,certificate,STach,26.0,25.0,1043.0,2.0,0.0
+sph,1,1080,wander_-12,certificate,SA,96.0,21.0,875.0,0.0,3.0
+sph,1,1080,wander_-12,certificate,TAb,80.0,15.0,848.0,1.0,0.0
+sph,1,1080,wander_-12,certificate,TInv,25.0,1.0,1014.0,0.0,0.0
+sph,1,1080,wander_-12,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-12,certificate,STD,80.0,13.0,781.0,0.0,1.0
+sph,1,1080,wander_-12,certificate,"recordings, any label",,,,15.0,19.0
+sph,1,1080,wander_-12,certificate,"recordings, any label but sinus rhythm",,,,10.0,18.0
+sph,1,1080,wander_-12,without evidence term,AF,40.0,28.0,1026.0,4.0,3.0
+sph,1,1080,wander_-12,without evidence term,IAVB,15.0,2.0,1059.0,0.0,1.0
+sph,1,1080,wander_-12,without evidence term,RBBB,26.0,14.0,1047.0,0.0,2.0
+sph,1,1080,wander_-12,without evidence term,IRBBB,30.0,5.0,1040.0,0.0,5.0
+sph,1,1080,wander_-12,without evidence term,LBBB,4.0,1.0,1076.0,0.0,3.0
+sph,1,1080,wander_-12,without evidence term,LAnFB,19.0,1.0,974.0,0.0,2.0
+sph,1,1080,wander_-12,without evidence term,LQRSV,39.0,4.0,993.0,0.0,0.0
+sph,1,1080,wander_-12,without evidence term,NSIVCB,28.0,8.0,913.0,1.0,0.0
+sph,1,1080,wander_-12,without evidence term,NSR,986.0,970.0,50.0,4.0,1.0
+sph,1,1080,wander_-12,without evidence term,PAC,46.0,6.0,847.0,2.0,1.0
+sph,1,1080,wander_-12,without evidence term,PVC,59.0,40.0,1015.0,0.0,2.0
+sph,1,1080,wander_-12,without evidence term,SB,17.0,7.0,1045.0,0.0,0.0
+sph,1,1080,wander_-12,without evidence term,STach,26.0,24.0,1044.0,2.0,0.0
+sph,1,1080,wander_-12,without evidence term,SA,96.0,19.0,868.0,0.0,3.0
+sph,1,1080,wander_-12,without evidence term,TAb,80.0,16.0,816.0,1.0,1.0
+sph,1,1080,wander_-12,without evidence term,TInv,25.0,2.0,1017.0,0.0,1.0
+sph,1,1080,wander_-12,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-12,without evidence term,STD,80.0,10.0,762.0,0.0,0.0
+sph,1,1080,wander_-12,without evidence term,"recordings, any label",,,,14.0,25.0
+sph,1,1080,wander_-12,without evidence term,"recordings, any label but sinus rhythm",,,,10.0,24.0
+sph,1,1080,wander_-12,one view per electrode,AF,40.0,5.0,1023.0,0.0,3.0
+sph,1,1080,wander_-12,one view per electrode,IAVB,15.0,0.0,1041.0,0.0,3.0
+sph,1,1080,wander_-12,one view per electrode,RBBB,26.0,3.0,1047.0,0.0,1.0
+sph,1,1080,wander_-12,one view per electrode,IRBBB,30.0,3.0,1036.0,0.0,3.0
+sph,1,1080,wander_-12,one view per electrode,LBBB,4.0,0.0,1076.0,0.0,2.0
+sph,1,1080,wander_-12,one view per electrode,LAnFB,19.0,0.0,966.0,0.0,0.0
+sph,1,1080,wander_-12,one view per electrode,LQRSV,39.0,0.0,1009.0,0.0,0.0
+sph,1,1080,wander_-12,one view per electrode,NSIVCB,28.0,7.0,270.0,2.0,0.0
+sph,1,1080,wander_-12,one view per electrode,NSR,986.0,971.0,13.0,7.0,1.0
+sph,1,1080,wander_-12,one view per electrode,PAC,46.0,7.0,87.0,1.0,0.0
+sph,1,1080,wander_-12,one view per electrode,PVC,59.0,12.0,1005.0,0.0,2.0
+sph,1,1080,wander_-12,one view per electrode,SB,17.0,0.0,1038.0,0.0,0.0
+sph,1,1080,wander_-12,one view per electrode,STach,26.0,5.0,1043.0,0.0,0.0
+sph,1,1080,wander_-12,one view per electrode,SA,96.0,2.0,797.0,0.0,4.0
+sph,1,1080,wander_-12,one view per electrode,TAb,80.0,11.0,331.0,0.0,1.0
+sph,1,1080,wander_-12,one view per electrode,TInv,25.0,0.0,884.0,0.0,1.0
+sph,1,1080,wander_-12,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-12,one view per electrode,STD,80.0,12.0,107.0,0.0,0.0
+sph,1,1080,wander_-12,one view per electrode,"recordings, any label",,,,10.0,19.0
+sph,1,1080,wander_-12,one view per electrode,"recordings, any label but sinus rhythm",,,,3.0,18.0
+sph,1,1080,wander_-12,output margin,AF,40.0,16.0,771.0,0.0,0.0
+sph,1,1080,wander_-12,output margin,IAVB,15.0,0.0,725.0,0.0,2.0
+sph,1,1080,wander_-12,output margin,RBBB,26.0,8.0,1040.0,0.0,1.0
+sph,1,1080,wander_-12,output margin,IRBBB,30.0,3.0,747.0,0.0,0.0
+sph,1,1080,wander_-12,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,wander_-12,output margin,LAnFB,19.0,4.0,893.0,0.0,1.0
+sph,1,1080,wander_-12,output margin,LQRSV,39.0,0.0,656.0,0.0,3.0
+sph,1,1080,wander_-12,output margin,NSIVCB,28.0,0.0,316.0,0.0,0.0
+sph,1,1080,wander_-12,output margin,NSR,986.0,968.0,6.0,36.0,0.0
+sph,1,1080,wander_-12,output margin,PAC,46.0,5.0,136.0,2.0,1.0
+sph,1,1080,wander_-12,output margin,PVC,59.0,25.0,973.0,0.0,7.0
+sph,1,1080,wander_-12,output margin,SB,17.0,7.0,763.0,0.0,0.0
+sph,1,1080,wander_-12,output margin,STach,26.0,13.0,1013.0,1.0,0.0
+sph,1,1080,wander_-12,output margin,SA,96.0,3.0,465.0,0.0,5.0
+sph,1,1080,wander_-12,output margin,TAb,80.0,17.0,69.0,7.0,0.0
+sph,1,1080,wander_-12,output margin,TInv,25.0,7.0,327.0,48.0,1.0
+sph,1,1080,wander_-12,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-12,output margin,STD,80.0,27.0,81.0,118.0,0.0
+sph,1,1080,wander_-12,output margin,"recordings, any label",,,,164.0,24.0
+sph,1,1080,wander_-12,output margin,"recordings, any label but sinus rhythm",,,,135.0,24.0
+sph,1,1080,wander_-12,repaired margin,AF,40.0,35.0,1013.0,0.0,0.0
+sph,1,1080,wander_-12,repaired margin,IAVB,15.0,9.0,1057.0,0.0,0.0
+sph,1,1080,wander_-12,repaired margin,RBBB,26.0,24.0,1046.0,0.0,1.0
+sph,1,1080,wander_-12,repaired margin,IRBBB,30.0,5.0,1028.0,0.0,0.0
+sph,1,1080,wander_-12,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,wander_-12,repaired margin,LAnFB,19.0,11.0,1036.0,0.0,0.0
+sph,1,1080,wander_-12,repaired margin,LQRSV,39.0,17.0,972.0,2.0,2.0
+sph,1,1080,wander_-12,repaired margin,NSIVCB,28.0,10.0,989.0,0.0,0.0
+sph,1,1080,wander_-12,repaired margin,NSR,986.0,970.0,79.0,1.0,0.0
+sph,1,1080,wander_-12,repaired margin,PAC,46.0,17.0,898.0,14.0,1.0
+sph,1,1080,wander_-12,repaired margin,PVC,59.0,52.0,1017.0,0.0,0.0
+sph,1,1080,wander_-12,repaired margin,SB,17.0,12.0,1050.0,1.0,0.0
+sph,1,1080,wander_-12,repaired margin,STach,26.0,21.0,1049.0,0.0,0.0
+sph,1,1080,wander_-12,repaired margin,SA,96.0,57.0,903.0,0.0,4.0
+sph,1,1080,wander_-12,repaired margin,TAb,80.0,38.0,897.0,15.0,1.0
+sph,1,1080,wander_-12,repaired margin,TInv,25.0,11.0,1007.0,15.0,0.0
+sph,1,1080,wander_-12,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-12,repaired margin,STD,80.0,29.0,895.0,18.0,1.0
+sph,1,1080,wander_-12,repaired margin,"recordings, any label",,,,24.0,14.0
+sph,1,1080,wander_-12,repaired margin,"recordings, any label but sinus rhythm",,,,24.0,14.0
+sph,1,1080,wander_-12,"output margin, each kind",AF,40.0,24.0,866.0,4.0,2.0
+sph,1,1080,wander_-12,"output margin, each kind",IAVB,15.0,0.0,794.0,2.0,5.0
+sph,1,1080,wander_-12,"output margin, each kind",RBBB,26.0,12.0,1044.0,1.0,1.0
+sph,1,1080,wander_-12,"output margin, each kind",IRBBB,30.0,5.0,864.0,2.0,0.0
+sph,1,1080,wander_-12,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,wander_-12,"output margin, each kind",LAnFB,19.0,6.0,955.0,0.0,1.0
+sph,1,1080,wander_-12,"output margin, each kind",LQRSV,39.0,0.0,827.0,0.0,6.0
+sph,1,1080,wander_-12,"output margin, each kind",NSIVCB,28.0,1.0,518.0,0.0,0.0
+sph,1,1080,wander_-12,"output margin, each kind",NSR,986.0,983.0,7.0,52.0,0.0
+sph,1,1080,wander_-12,"output margin, each kind",PAC,46.0,11.0,227.0,31.0,1.0
+sph,1,1080,wander_-12,"output margin, each kind",PVC,59.0,28.0,1002.0,0.0,11.0
+sph,1,1080,wander_-12,"output margin, each kind",SB,17.0,11.0,839.0,9.0,0.0
+sph,1,1080,wander_-12,"output margin, each kind",STach,26.0,14.0,1025.0,1.0,4.0
+sph,1,1080,wander_-12,"output margin, each kind",SA,96.0,6.0,661.0,2.0,16.0
+sph,1,1080,wander_-12,"output margin, each kind",TAb,80.0,35.0,108.0,80.0,1.0
+sph,1,1080,wander_-12,"output margin, each kind",TInv,25.0,12.0,450.0,115.0,1.0
+sph,1,1080,wander_-12,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-12,"output margin, each kind",STD,80.0,50.0,113.0,233.0,1.0
+sph,1,1080,wander_-12,"output margin, each kind","recordings, any label",,,,325.0,52.0
+sph,1,1080,wander_-12,"output margin, each kind","recordings, any label but sinus rhythm",,,,292.0,52.0
+sph,1,1080,wander_-12,"repaired margin, each kind",AF,40.0,39.0,1032.0,2.0,0.0
+sph,1,1080,wander_-12,"repaired margin, each kind",IAVB,15.0,12.0,1064.0,0.0,0.0
+sph,1,1080,wander_-12,"repaired margin, each kind",RBBB,26.0,25.0,1049.0,1.0,1.0
+sph,1,1080,wander_-12,"repaired margin, each kind",IRBBB,30.0,9.0,1049.0,1.0,4.0
+sph,1,1080,wander_-12,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,wander_-12,"repaired margin, each kind",LAnFB,19.0,12.0,1053.0,0.0,2.0
+sph,1,1080,wander_-12,"repaired margin, each kind",LQRSV,39.0,27.0,1023.0,4.0,2.0
+sph,1,1080,wander_-12,"repaired margin, each kind",NSIVCB,28.0,18.0,1035.0,0.0,0.0
+sph,1,1080,wander_-12,"repaired margin, each kind",NSR,986.0,978.0,87.0,2.0,0.0
+sph,1,1080,wander_-12,"repaired margin, each kind",PAC,46.0,23.0,997.0,18.0,7.0
+sph,1,1080,wander_-12,"repaired margin, each kind",PVC,59.0,53.0,1021.0,0.0,4.0
+sph,1,1080,wander_-12,"repaired margin, each kind",SB,17.0,14.0,1060.0,1.0,1.0
+sph,1,1080,wander_-12,"repaired margin, each kind",STach,26.0,24.0,1052.0,0.0,1.0
+sph,1,1080,wander_-12,"repaired margin, each kind",SA,96.0,68.0,960.0,0.0,5.0
+sph,1,1080,wander_-12,"repaired margin, each kind",TAb,80.0,50.0,956.0,17.0,5.0
+sph,1,1080,wander_-12,"repaired margin, each kind",TInv,25.0,16.0,1031.0,16.0,4.0
+sph,1,1080,wander_-12,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-12,"repaired margin, each kind",STD,80.0,48.0,955.0,18.0,5.0
+sph,1,1080,wander_-12,"repaired margin, each kind","recordings, any label",,,,33.0,42.0
+sph,1,1080,wander_-12,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,32.0,42.0
+sph,1,1080,wander_-12,no protection,AF,40.0,27.0,1027.0,13.0,13.0
+sph,1,1080,wander_-12,no protection,IAVB,15.0,2.0,1019.0,46.0,13.0
+sph,1,1080,wander_-12,no protection,RBBB,26.0,12.0,1053.0,1.0,14.0
+sph,1,1080,wander_-12,no protection,IRBBB,30.0,18.0,1045.0,5.0,12.0
+sph,1,1080,wander_-12,no protection,LBBB,4.0,4.0,1076.0,0.0,0.0
+sph,1,1080,wander_-12,no protection,LAnFB,19.0,7.0,1061.0,0.0,12.0
+sph,1,1080,wander_-12,no protection,LQRSV,39.0,5.0,1040.0,1.0,34.0
+sph,1,1080,wander_-12,no protection,NSIVCB,28.0,18.0,996.0,56.0,10.0
+sph,1,1080,wander_-12,no protection,NSR,986.0,985.0,42.0,52.0,1.0
+sph,1,1080,wander_-12,no protection,PAC,46.0,40.0,542.0,492.0,6.0
+sph,1,1080,wander_-12,no protection,PVC,59.0,40.0,1017.0,4.0,19.0
+sph,1,1080,wander_-12,no protection,SB,17.0,15.0,1042.0,21.0,2.0
+sph,1,1080,wander_-12,no protection,STach,26.0,14.0,1053.0,1.0,12.0
+sph,1,1080,wander_-12,no protection,SA,96.0,24.0,970.0,14.0,72.0
+sph,1,1080,wander_-12,no protection,TAb,80.0,60.0,753.0,247.0,20.0
+sph,1,1080,wander_-12,no protection,TInv,25.0,17.0,845.0,210.0,8.0
+sph,1,1080,wander_-12,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,wander_-12,no protection,STD,80.0,74.0,408.0,592.0,6.0
+sph,1,1080,wander_-12,no protection,"recordings, any label",,,,802.0,213.0
+sph,1,1080,wander_-12,no protection,"recordings, any label but sinus rhythm",,,,794.0,212.0
+sph,1,1080,pulse_12,certificate,AF,40.0,34.0,1015.0,5.0,2.0
+sph,1,1080,pulse_12,certificate,IAVB,15.0,4.0,1040.0,0.0,1.0
+sph,1,1080,pulse_12,certificate,RBBB,26.0,18.0,1046.0,0.0,1.0
+sph,1,1080,pulse_12,certificate,IRBBB,30.0,9.0,1026.0,1.0,3.0
+sph,1,1080,pulse_12,certificate,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,pulse_12,certificate,LAnFB,19.0,5.0,1019.0,0.0,0.0
+sph,1,1080,pulse_12,certificate,LQRSV,39.0,12.0,942.0,0.0,0.0
+sph,1,1080,pulse_12,certificate,NSIVCB,28.0,7.0,967.0,0.0,0.0
+sph,1,1080,pulse_12,certificate,NSR,986.0,951.0,62.0,1.0,1.0
+sph,1,1080,pulse_12,certificate,PAC,46.0,4.0,920.0,2.0,3.0
+sph,1,1080,pulse_12,certificate,PVC,59.0,47.0,1010.0,1.0,1.0
+sph,1,1080,pulse_12,certificate,SB,17.0,10.0,1038.0,0.0,0.0
+sph,1,1080,pulse_12,certificate,STach,26.0,25.0,1041.0,4.0,0.0
+sph,1,1080,pulse_12,certificate,SA,96.0,30.0,840.0,1.0,5.0
+sph,1,1080,pulse_12,certificate,TAb,80.0,19.0,865.0,0.0,1.0
+sph,1,1080,pulse_12,certificate,TInv,25.0,6.0,1011.0,0.0,1.0
+sph,1,1080,pulse_12,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_12,certificate,STD,80.0,12.0,867.0,0.0,0.0
+sph,1,1080,pulse_12,certificate,"recordings, any label",,,,14.0,19.0
+sph,1,1080,pulse_12,certificate,"recordings, any label but sinus rhythm",,,,13.0,18.0
+sph,1,1080,pulse_12,without evidence term,AF,40.0,33.0,1015.0,4.0,2.0
+sph,1,1080,pulse_12,without evidence term,IAVB,15.0,4.0,1046.0,1.0,1.0
+sph,1,1080,pulse_12,without evidence term,RBBB,26.0,17.0,1046.0,0.0,2.0
+sph,1,1080,pulse_12,without evidence term,IRBBB,30.0,9.0,1029.0,0.0,3.0
+sph,1,1080,pulse_12,without evidence term,LBBB,4.0,1.0,1076.0,0.0,2.0
+sph,1,1080,pulse_12,without evidence term,LAnFB,19.0,4.0,1018.0,0.0,0.0
+sph,1,1080,pulse_12,without evidence term,LQRSV,39.0,8.0,941.0,0.0,0.0
+sph,1,1080,pulse_12,without evidence term,NSIVCB,28.0,7.0,962.0,0.0,0.0
+sph,1,1080,pulse_12,without evidence term,NSR,986.0,945.0,60.0,1.0,1.0
+sph,1,1080,pulse_12,without evidence term,PAC,46.0,2.0,922.0,2.0,3.0
+sph,1,1080,pulse_12,without evidence term,PVC,59.0,47.0,1008.0,1.0,1.0
+sph,1,1080,pulse_12,without evidence term,SB,17.0,8.0,1040.0,0.0,0.0
+sph,1,1080,pulse_12,without evidence term,STach,26.0,26.0,1041.0,6.0,0.0
+sph,1,1080,pulse_12,without evidence term,SA,96.0,28.0,824.0,1.0,5.0
+sph,1,1080,pulse_12,without evidence term,TAb,80.0,17.0,862.0,0.0,2.0
+sph,1,1080,pulse_12,without evidence term,TInv,25.0,6.0,1010.0,0.0,1.0
+sph,1,1080,pulse_12,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_12,without evidence term,STD,80.0,8.0,859.0,0.0,0.0
+sph,1,1080,pulse_12,without evidence term,"recordings, any label",,,,14.0,22.0
+sph,1,1080,pulse_12,without evidence term,"recordings, any label but sinus rhythm",,,,13.0,21.0
+sph,1,1080,pulse_12,one view per electrode,AF,40.0,31.0,1005.0,4.0,2.0
+sph,1,1080,pulse_12,one view per electrode,IAVB,15.0,4.0,1040.0,0.0,1.0
+sph,1,1080,pulse_12,one view per electrode,RBBB,26.0,19.0,1047.0,0.0,0.0
+sph,1,1080,pulse_12,one view per electrode,IRBBB,30.0,10.0,1028.0,0.0,3.0
+sph,1,1080,pulse_12,one view per electrode,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,pulse_12,one view per electrode,LAnFB,19.0,6.0,1024.0,0.0,0.0
+sph,1,1080,pulse_12,one view per electrode,LQRSV,39.0,13.0,966.0,1.0,0.0
+sph,1,1080,pulse_12,one view per electrode,NSIVCB,28.0,7.0,984.0,0.0,0.0
+sph,1,1080,pulse_12,one view per electrode,NSR,986.0,953.0,68.0,3.0,3.0
+sph,1,1080,pulse_12,one view per electrode,PAC,46.0,6.0,930.0,4.0,7.0
+sph,1,1080,pulse_12,one view per electrode,PVC,59.0,47.0,1012.0,0.0,1.0
+sph,1,1080,pulse_12,one view per electrode,SB,17.0,10.0,1041.0,1.0,0.0
+sph,1,1080,pulse_12,one view per electrode,STach,26.0,24.0,1040.0,2.0,0.0
+sph,1,1080,pulse_12,one view per electrode,SA,96.0,33.0,879.0,1.0,5.0
+sph,1,1080,pulse_12,one view per electrode,TAb,80.0,26.0,871.0,1.0,0.0
+sph,1,1080,pulse_12,one view per electrode,TInv,25.0,6.0,1018.0,0.0,2.0
+sph,1,1080,pulse_12,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_12,one view per electrode,STD,80.0,17.0,902.0,0.0,1.0
+sph,1,1080,pulse_12,one view per electrode,"recordings, any label",,,,16.0,24.0
+sph,1,1080,pulse_12,one view per electrode,"recordings, any label but sinus rhythm",,,,13.0,22.0
+sph,1,1080,pulse_12,output margin,AF,40.0,28.0,1012.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,IAVB,15.0,3.0,1022.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,RBBB,26.0,24.0,1047.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,IRBBB,30.0,4.0,1003.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,pulse_12,output margin,LAnFB,19.0,15.0,1028.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,LQRSV,39.0,0.0,594.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,NSIVCB,28.0,0.0,801.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,NSR,986.0,964.0,40.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,PAC,46.0,7.0,829.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,PVC,59.0,51.0,1015.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,SB,17.0,6.0,962.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,STach,26.0,20.0,1039.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,SA,96.0,15.0,539.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,TAb,80.0,2.0,638.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,TInv,25.0,5.0,975.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,STD,80.0,3.0,769.0,0.0,0.0
+sph,1,1080,pulse_12,output margin,"recordings, any label",,,,0.0,4.0
+sph,1,1080,pulse_12,output margin,"recordings, any label but sinus rhythm",,,,0.0,4.0
+sph,1,1080,pulse_12,repaired margin,AF,40.0,37.0,1022.0,0.0,0.0
+sph,1,1080,pulse_12,repaired margin,IAVB,15.0,10.0,1053.0,0.0,0.0
+sph,1,1080,pulse_12,repaired margin,RBBB,26.0,26.0,1047.0,1.0,0.0
+sph,1,1080,pulse_12,repaired margin,IRBBB,30.0,4.0,1033.0,0.0,0.0
+sph,1,1080,pulse_12,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,pulse_12,repaired margin,LAnFB,19.0,15.0,1034.0,0.0,0.0
+sph,1,1080,pulse_12,repaired margin,LQRSV,39.0,15.0,993.0,0.0,0.0
+sph,1,1080,pulse_12,repaired margin,NSIVCB,28.0,12.0,985.0,1.0,0.0
+sph,1,1080,pulse_12,repaired margin,NSR,986.0,973.0,76.0,0.0,0.0
+sph,1,1080,pulse_12,repaired margin,PAC,46.0,22.0,880.0,0.0,0.0
+sph,1,1080,pulse_12,repaired margin,PVC,59.0,53.0,1018.0,0.0,0.0
+sph,1,1080,pulse_12,repaired margin,SB,17.0,12.0,1046.0,0.0,0.0
+sph,1,1080,pulse_12,repaired margin,STach,26.0,20.0,1050.0,1.0,0.0
+sph,1,1080,pulse_12,repaired margin,SA,96.0,52.0,892.0,2.0,1.0
+sph,1,1080,pulse_12,repaired margin,TAb,80.0,43.0,895.0,5.0,0.0
+sph,1,1080,pulse_12,repaired margin,TInv,25.0,16.0,1015.0,3.0,0.0
+sph,1,1080,pulse_12,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_12,repaired margin,STD,80.0,38.0,904.0,0.0,0.0
+sph,1,1080,pulse_12,repaired margin,"recordings, any label",,,,13.0,5.0
+sph,1,1080,pulse_12,repaired margin,"recordings, any label but sinus rhythm",,,,13.0,5.0
+sph,1,1080,pulse_12,"output margin, each kind",AF,40.0,36.0,1019.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",IAVB,15.0,9.0,1034.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",RBBB,26.0,26.0,1047.0,1.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",IRBBB,30.0,8.0,1023.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,pulse_12,"output margin, each kind",LAnFB,19.0,19.0,1038.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",LQRSV,39.0,12.0,706.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",NSIVCB,28.0,5.0,919.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",NSR,986.0,983.0,46.0,2.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",PAC,46.0,9.0,931.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",PVC,59.0,53.0,1019.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",SB,17.0,12.0,989.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",STach,26.0,25.0,1044.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",SA,96.0,31.0,691.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",TAb,80.0,28.0,735.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",TInv,25.0,12.0,992.0,1.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind",STD,80.0,13.0,844.0,0.0,0.0
+sph,1,1080,pulse_12,"output margin, each kind","recordings, any label",,,,4.0,4.0
+sph,1,1080,pulse_12,"output margin, each kind","recordings, any label but sinus rhythm",,,,2.0,4.0
+sph,1,1080,pulse_12,"repaired margin, each kind",AF,40.0,37.0,1036.0,2.0,0.0
+sph,1,1080,pulse_12,"repaired margin, each kind",IAVB,15.0,12.0,1061.0,0.0,0.0
+sph,1,1080,pulse_12,"repaired margin, each kind",RBBB,26.0,26.0,1048.0,2.0,0.0
+sph,1,1080,pulse_12,"repaired margin, each kind",IRBBB,30.0,7.0,1050.0,0.0,4.0
+sph,1,1080,pulse_12,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,pulse_12,"repaired margin, each kind",LAnFB,19.0,15.0,1053.0,1.0,0.0
+sph,1,1080,pulse_12,"repaired margin, each kind",LQRSV,39.0,22.0,1033.0,0.0,3.0
+sph,1,1080,pulse_12,"repaired margin, each kind",NSIVCB,28.0,16.0,1039.0,1.0,0.0
+sph,1,1080,pulse_12,"repaired margin, each kind",NSR,986.0,977.0,86.0,0.0,0.0
+sph,1,1080,pulse_12,"repaired margin, each kind",PAC,46.0,27.0,1006.0,1.0,4.0
+sph,1,1080,pulse_12,"repaired margin, each kind",PVC,59.0,55.0,1020.0,0.0,3.0
+sph,1,1080,pulse_12,"repaired margin, each kind",SB,17.0,12.0,1060.0,1.0,0.0
+sph,1,1080,pulse_12,"repaired margin, each kind",STach,26.0,24.0,1052.0,1.0,1.0
+sph,1,1080,pulse_12,"repaired margin, each kind",SA,96.0,73.0,957.0,3.0,6.0
+sph,1,1080,pulse_12,"repaired margin, each kind",TAb,80.0,61.0,968.0,8.0,4.0
+sph,1,1080,pulse_12,"repaired margin, each kind",TInv,25.0,18.0,1042.0,5.0,1.0
+sph,1,1080,pulse_12,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_12,"repaired margin, each kind",STD,80.0,54.0,966.0,3.0,4.0
+sph,1,1080,pulse_12,"repaired margin, each kind","recordings, any label",,,,28.0,33.0
+sph,1,1080,pulse_12,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,28.0,33.0
+sph,1,1080,pulse_12,no protection,AF,40.0,38.0,1037.0,3.0,2.0
+sph,1,1080,pulse_12,no protection,IAVB,15.0,15.0,1062.0,3.0,0.0
+sph,1,1080,pulse_12,no protection,RBBB,26.0,26.0,1053.0,1.0,0.0
+sph,1,1080,pulse_12,no protection,IRBBB,30.0,27.0,1050.0,0.0,3.0
+sph,1,1080,pulse_12,no protection,LBBB,4.0,4.0,1076.0,0.0,0.0
+sph,1,1080,pulse_12,no protection,LAnFB,19.0,19.0,1061.0,0.0,0.0
+sph,1,1080,pulse_12,no protection,LQRSV,39.0,36.0,1037.0,4.0,3.0
+sph,1,1080,pulse_12,no protection,NSIVCB,28.0,24.0,1047.0,5.0,4.0
+sph,1,1080,pulse_12,no protection,NSR,986.0,983.0,92.0,2.0,3.0
+sph,1,1080,pulse_12,no protection,PAC,46.0,39.0,1020.0,14.0,7.0
+sph,1,1080,pulse_12,no protection,PVC,59.0,58.0,1020.0,1.0,1.0
+sph,1,1080,pulse_12,no protection,SB,17.0,17.0,1060.0,3.0,0.0
+sph,1,1080,pulse_12,no protection,STach,26.0,25.0,1054.0,0.0,1.0
+sph,1,1080,pulse_12,no protection,SA,96.0,82.0,974.0,10.0,14.0
+sph,1,1080,pulse_12,no protection,TAb,80.0,71.0,985.0,15.0,9.0
+sph,1,1080,pulse_12,no protection,TInv,25.0,22.0,1050.0,5.0,3.0
+sph,1,1080,pulse_12,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_12,no protection,STD,80.0,70.0,981.0,19.0,10.0
+sph,1,1080,pulse_12,no protection,"recordings, any label",,,,79.0,55.0
+sph,1,1080,pulse_12,no protection,"recordings, any label but sinus rhythm",,,,77.0,52.0
+sph,1,1080,pulse_0,certificate,AF,40.0,30.0,1015.0,4.0,2.0
+sph,1,1080,pulse_0,certificate,IAVB,15.0,3.0,1050.0,0.0,2.0
+sph,1,1080,pulse_0,certificate,RBBB,26.0,20.0,1044.0,3.0,1.0
+sph,1,1080,pulse_0,certificate,IRBBB,30.0,9.0,1029.0,0.0,3.0
+sph,1,1080,pulse_0,certificate,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,pulse_0,certificate,LAnFB,19.0,5.0,1022.0,0.0,1.0
+sph,1,1080,pulse_0,certificate,LQRSV,39.0,12.0,981.0,1.0,1.0
+sph,1,1080,pulse_0,certificate,NSIVCB,28.0,11.0,973.0,1.0,0.0
+sph,1,1080,pulse_0,certificate,NSR,986.0,955.0,60.0,3.0,1.0
+sph,1,1080,pulse_0,certificate,PAC,46.0,6.0,905.0,2.0,4.0
+sph,1,1080,pulse_0,certificate,PVC,59.0,49.0,1005.0,1.0,1.0
+sph,1,1080,pulse_0,certificate,SB,17.0,9.0,1043.0,0.0,0.0
+sph,1,1080,pulse_0,certificate,STach,26.0,25.0,1041.0,6.0,0.0
+sph,1,1080,pulse_0,certificate,SA,96.0,22.0,895.0,2.0,4.0
+sph,1,1080,pulse_0,certificate,TAb,80.0,21.0,895.0,2.0,3.0
+sph,1,1080,pulse_0,certificate,TInv,25.0,6.0,1019.0,0.0,2.0
+sph,1,1080,pulse_0,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_0,certificate,STD,80.0,16.0,847.0,0.0,1.0
+sph,1,1080,pulse_0,certificate,"recordings, any label",,,,23.0,26.0
+sph,1,1080,pulse_0,certificate,"recordings, any label but sinus rhythm",,,,20.0,25.0
+sph,1,1080,pulse_0,without evidence term,AF,40.0,28.0,1016.0,3.0,2.0
+sph,1,1080,pulse_0,without evidence term,IAVB,15.0,2.0,1047.0,0.0,2.0
+sph,1,1080,pulse_0,without evidence term,RBBB,26.0,16.0,1043.0,1.0,2.0
+sph,1,1080,pulse_0,without evidence term,IRBBB,30.0,9.0,1031.0,0.0,5.0
+sph,1,1080,pulse_0,without evidence term,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,pulse_0,without evidence term,LAnFB,19.0,2.0,1021.0,0.0,0.0
+sph,1,1080,pulse_0,without evidence term,LQRSV,39.0,8.0,960.0,0.0,1.0
+sph,1,1080,pulse_0,without evidence term,NSIVCB,28.0,8.0,949.0,1.0,0.0
+sph,1,1080,pulse_0,without evidence term,NSR,986.0,943.0,56.0,2.0,1.0
+sph,1,1080,pulse_0,without evidence term,PAC,46.0,5.0,886.0,3.0,2.0
+sph,1,1080,pulse_0,without evidence term,PVC,59.0,46.0,1007.0,0.0,1.0
+sph,1,1080,pulse_0,without evidence term,SB,17.0,8.0,1043.0,1.0,0.0
+sph,1,1080,pulse_0,without evidence term,STach,26.0,25.0,1042.0,4.0,0.0
+sph,1,1080,pulse_0,without evidence term,SA,96.0,20.0,886.0,0.0,7.0
+sph,1,1080,pulse_0,without evidence term,TAb,80.0,15.0,883.0,1.0,4.0
+sph,1,1080,pulse_0,without evidence term,TInv,25.0,3.0,1011.0,1.0,0.0
+sph,1,1080,pulse_0,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_0,without evidence term,STD,80.0,12.0,823.0,1.0,1.0
+sph,1,1080,pulse_0,without evidence term,"recordings, any label",,,,17.0,28.0
+sph,1,1080,pulse_0,without evidence term,"recordings, any label but sinus rhythm",,,,15.0,27.0
+sph,1,1080,pulse_0,one view per electrode,AF,40.0,21.0,973.0,1.0,2.0
+sph,1,1080,pulse_0,one view per electrode,IAVB,15.0,1.0,1002.0,0.0,3.0
+sph,1,1080,pulse_0,one view per electrode,RBBB,26.0,17.0,1042.0,1.0,0.0
+sph,1,1080,pulse_0,one view per electrode,IRBBB,30.0,7.0,1028.0,0.0,1.0
+sph,1,1080,pulse_0,one view per electrode,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,pulse_0,one view per electrode,LAnFB,19.0,3.0,1009.0,0.0,0.0
+sph,1,1080,pulse_0,one view per electrode,LQRSV,39.0,4.0,980.0,0.0,1.0
+sph,1,1080,pulse_0,one view per electrode,NSIVCB,28.0,9.0,896.0,1.0,1.0
+sph,1,1080,pulse_0,one view per electrode,NSR,986.0,855.0,55.0,3.0,0.0
+sph,1,1080,pulse_0,one view per electrode,PAC,46.0,7.0,765.0,3.0,0.0
+sph,1,1080,pulse_0,one view per electrode,PVC,59.0,41.0,979.0,0.0,1.0
+sph,1,1080,pulse_0,one view per electrode,SB,17.0,5.0,1042.0,0.0,0.0
+sph,1,1080,pulse_0,one view per electrode,STach,26.0,19.0,1035.0,2.0,0.0
+sph,1,1080,pulse_0,one view per electrode,SA,96.0,11.0,887.0,0.0,5.0
+sph,1,1080,pulse_0,one view per electrode,TAb,80.0,10.0,832.0,2.0,3.0
+sph,1,1080,pulse_0,one view per electrode,TInv,25.0,6.0,979.0,1.0,1.0
+sph,1,1080,pulse_0,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_0,one view per electrode,STD,80.0,20.0,774.0,0.0,4.0
+sph,1,1080,pulse_0,one view per electrode,"recordings, any label",,,,14.0,22.0
+sph,1,1080,pulse_0,one view per electrode,"recordings, any label but sinus rhythm",,,,11.0,22.0
+sph,1,1080,pulse_0,output margin,AF,40.0,25.0,975.0,2.0,0.0
+sph,1,1080,pulse_0,output margin,IAVB,15.0,2.0,973.0,1.0,0.0
+sph,1,1080,pulse_0,output margin,RBBB,26.0,23.0,1047.0,0.0,0.0
+sph,1,1080,pulse_0,output margin,IRBBB,30.0,3.0,990.0,0.0,0.0
+sph,1,1080,pulse_0,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,pulse_0,output margin,LAnFB,19.0,13.0,1026.0,0.0,0.0
+sph,1,1080,pulse_0,output margin,LQRSV,39.0,0.0,624.0,0.0,0.0
+sph,1,1080,pulse_0,output margin,NSIVCB,28.0,2.0,721.0,0.0,0.0
+sph,1,1080,pulse_0,output margin,NSR,986.0,957.0,23.0,4.0,0.0
+sph,1,1080,pulse_0,output margin,PAC,46.0,7.0,694.0,0.0,1.0
+sph,1,1080,pulse_0,output margin,PVC,59.0,47.0,1006.0,0.0,0.0
+sph,1,1080,pulse_0,output margin,SB,17.0,6.0,942.0,0.0,0.0
+sph,1,1080,pulse_0,output margin,STach,26.0,24.0,1034.0,2.0,1.0
+sph,1,1080,pulse_0,output margin,SA,96.0,12.0,584.0,0.0,0.0
+sph,1,1080,pulse_0,output margin,TAb,80.0,3.0,549.0,1.0,0.0
+sph,1,1080,pulse_0,output margin,TInv,25.0,10.0,887.0,3.0,1.0
+sph,1,1080,pulse_0,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_0,output margin,STD,80.0,12.0,610.0,3.0,1.0
+sph,1,1080,pulse_0,output margin,"recordings, any label",,,,16.0,8.0
+sph,1,1080,pulse_0,output margin,"recordings, any label but sinus rhythm",,,,12.0,8.0
+sph,1,1080,pulse_0,repaired margin,AF,40.0,37.0,1017.0,0.0,0.0
+sph,1,1080,pulse_0,repaired margin,IAVB,15.0,8.0,1056.0,0.0,0.0
+sph,1,1080,pulse_0,repaired margin,RBBB,26.0,24.0,1047.0,0.0,0.0
+sph,1,1080,pulse_0,repaired margin,IRBBB,30.0,3.0,1032.0,1.0,0.0
+sph,1,1080,pulse_0,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,pulse_0,repaired margin,LAnFB,19.0,12.0,1039.0,0.0,1.0
+sph,1,1080,pulse_0,repaired margin,LQRSV,39.0,14.0,977.0,1.0,1.0
+sph,1,1080,pulse_0,repaired margin,NSIVCB,28.0,10.0,984.0,0.0,0.0
+sph,1,1080,pulse_0,repaired margin,NSR,986.0,964.0,77.0,1.0,1.0
+sph,1,1080,pulse_0,repaired margin,PAC,46.0,17.0,894.0,2.0,0.0
+sph,1,1080,pulse_0,repaired margin,PVC,59.0,54.0,1017.0,0.0,0.0
+sph,1,1080,pulse_0,repaired margin,SB,17.0,12.0,1048.0,0.0,0.0
+sph,1,1080,pulse_0,repaired margin,STach,26.0,23.0,1050.0,0.0,0.0
+sph,1,1080,pulse_0,repaired margin,SA,96.0,57.0,884.0,1.0,1.0
+sph,1,1080,pulse_0,repaired margin,TAb,80.0,45.0,896.0,9.0,1.0
+sph,1,1080,pulse_0,repaired margin,TInv,25.0,15.0,1024.0,2.0,0.0
+sph,1,1080,pulse_0,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_0,repaired margin,STD,80.0,35.0,903.0,0.0,1.0
+sph,1,1080,pulse_0,repaired margin,"recordings, any label",,,,17.0,10.0
+sph,1,1080,pulse_0,repaired margin,"recordings, any label but sinus rhythm",,,,16.0,9.0
+sph,1,1080,pulse_0,"output margin, each kind",AF,40.0,29.0,991.0,3.0,0.0
+sph,1,1080,pulse_0,"output margin, each kind",IAVB,15.0,6.0,1001.0,1.0,0.0
+sph,1,1080,pulse_0,"output margin, each kind",RBBB,26.0,24.0,1047.0,0.0,0.0
+sph,1,1080,pulse_0,"output margin, each kind",IRBBB,30.0,6.0,1014.0,0.0,0.0
+sph,1,1080,pulse_0,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,pulse_0,"output margin, each kind",LAnFB,19.0,16.0,1035.0,0.0,0.0
+sph,1,1080,pulse_0,"output margin, each kind",LQRSV,39.0,5.0,746.0,0.0,0.0
+sph,1,1080,pulse_0,"output margin, each kind",NSIVCB,28.0,7.0,847.0,1.0,0.0
+sph,1,1080,pulse_0,"output margin, each kind",NSR,986.0,976.0,36.0,10.0,0.0
+sph,1,1080,pulse_0,"output margin, each kind",PAC,46.0,13.0,819.0,4.0,2.0
+sph,1,1080,pulse_0,"output margin, each kind",PVC,59.0,50.0,1010.0,1.0,2.0
+sph,1,1080,pulse_0,"output margin, each kind",SB,17.0,11.0,964.0,0.0,0.0
+sph,1,1080,pulse_0,"output margin, each kind",STach,26.0,25.0,1036.0,2.0,1.0
+sph,1,1080,pulse_0,"output margin, each kind",SA,96.0,25.0,733.0,0.0,3.0
+sph,1,1080,pulse_0,"output margin, each kind",TAb,80.0,25.0,655.0,4.0,6.0
+sph,1,1080,pulse_0,"output margin, each kind",TInv,25.0,13.0,926.0,8.0,3.0
+sph,1,1080,pulse_0,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_0,"output margin, each kind",STD,80.0,30.0,705.0,14.0,1.0
+sph,1,1080,pulse_0,"output margin, each kind","recordings, any label",,,,46.0,21.0
+sph,1,1080,pulse_0,"output margin, each kind","recordings, any label but sinus rhythm",,,,37.0,21.0
+sph,1,1080,pulse_0,"repaired margin, each kind",AF,40.0,37.0,1029.0,2.0,0.0
+sph,1,1080,pulse_0,"repaired margin, each kind",IAVB,15.0,11.0,1064.0,0.0,0.0
+sph,1,1080,pulse_0,"repaired margin, each kind",RBBB,26.0,25.0,1050.0,1.0,1.0
+sph,1,1080,pulse_0,"repaired margin, each kind",IRBBB,30.0,8.0,1046.0,1.0,2.0
+sph,1,1080,pulse_0,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,pulse_0,"repaired margin, each kind",LAnFB,19.0,14.0,1054.0,2.0,1.0
+sph,1,1080,pulse_0,"repaired margin, each kind",LQRSV,39.0,21.0,1021.0,3.0,4.0
+sph,1,1080,pulse_0,"repaired margin, each kind",NSIVCB,28.0,17.0,1041.0,0.0,1.0
+sph,1,1080,pulse_0,"repaired margin, each kind",NSR,986.0,970.0,89.0,2.0,2.0
+sph,1,1080,pulse_0,"repaired margin, each kind",PAC,46.0,23.0,1006.0,5.0,4.0
+sph,1,1080,pulse_0,"repaired margin, each kind",PVC,59.0,54.0,1021.0,0.0,2.0
+sph,1,1080,pulse_0,"repaired margin, each kind",SB,17.0,13.0,1055.0,1.0,1.0
+sph,1,1080,pulse_0,"repaired margin, each kind",STach,26.0,24.0,1052.0,0.0,1.0
+sph,1,1080,pulse_0,"repaired margin, each kind",SA,96.0,72.0,959.0,6.0,5.0
+sph,1,1080,pulse_0,"repaired margin, each kind",TAb,80.0,53.0,953.0,9.0,7.0
+sph,1,1080,pulse_0,"repaired margin, each kind",TInv,25.0,19.0,1047.0,3.0,5.0
+sph,1,1080,pulse_0,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_0,"repaired margin, each kind",STD,80.0,48.0,975.0,4.0,8.0
+sph,1,1080,pulse_0,"repaired margin, each kind","recordings, any label",,,,37.0,44.0
+sph,1,1080,pulse_0,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,36.0,43.0
+sph,1,1080,pulse_0,no protection,AF,40.0,38.0,1027.0,13.0,2.0
+sph,1,1080,pulse_0,no protection,IAVB,15.0,11.0,1059.0,6.0,4.0
+sph,1,1080,pulse_0,no protection,RBBB,26.0,24.0,1054.0,0.0,2.0
+sph,1,1080,pulse_0,no protection,IRBBB,30.0,28.0,1048.0,2.0,2.0
+sph,1,1080,pulse_0,no protection,LBBB,4.0,4.0,1076.0,0.0,0.0
+sph,1,1080,pulse_0,no protection,LAnFB,19.0,16.0,1061.0,0.0,3.0
+sph,1,1080,pulse_0,no protection,LQRSV,39.0,22.0,1036.0,5.0,17.0
+sph,1,1080,pulse_0,no protection,NSIVCB,28.0,19.0,1033.0,19.0,9.0
+sph,1,1080,pulse_0,no protection,NSR,986.0,976.0,83.0,11.0,10.0
+sph,1,1080,pulse_0,no protection,PAC,46.0,35.0,975.0,59.0,11.0
+sph,1,1080,pulse_0,no protection,PVC,59.0,56.0,1019.0,2.0,3.0
+sph,1,1080,pulse_0,no protection,SB,17.0,14.0,1058.0,5.0,3.0
+sph,1,1080,pulse_0,no protection,STach,26.0,25.0,1052.0,2.0,1.0
+sph,1,1080,pulse_0,no protection,SA,96.0,60.0,968.0,16.0,36.0
+sph,1,1080,pulse_0,no protection,TAb,80.0,47.0,944.0,56.0,33.0
+sph,1,1080,pulse_0,no protection,TInv,25.0,20.0,1030.0,25.0,5.0
+sph,1,1080,pulse_0,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,pulse_0,no protection,STD,80.0,66.0,930.0,70.0,14.0
+sph,1,1080,pulse_0,no protection,"recordings, any label",,,,226.0,138.0
+sph,1,1080,pulse_0,no protection,"recordings, any label but sinus rhythm",,,,218.0,130.0
+sph,1,1080,gaps,certificate,AF,40.0,32.0,1009.0,4.0,2.0
+sph,1,1080,gaps,certificate,IAVB,15.0,5.0,1045.0,0.0,1.0
+sph,1,1080,gaps,certificate,RBBB,26.0,17.0,1044.0,0.0,1.0
+sph,1,1080,gaps,certificate,IRBBB,30.0,9.0,1022.0,0.0,2.0
+sph,1,1080,gaps,certificate,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,gaps,certificate,LAnFB,19.0,5.0,1021.0,0.0,1.0
+sph,1,1080,gaps,certificate,LQRSV,39.0,13.0,936.0,1.0,0.0
+sph,1,1080,gaps,certificate,NSIVCB,28.0,6.0,980.0,0.0,0.0
+sph,1,1080,gaps,certificate,NSR,986.0,950.0,61.0,3.0,1.0
+sph,1,1080,gaps,certificate,PAC,46.0,4.0,930.0,2.0,3.0
+sph,1,1080,gaps,certificate,PVC,59.0,46.0,1011.0,1.0,1.0
+sph,1,1080,gaps,certificate,SB,17.0,9.0,1034.0,0.0,0.0
+sph,1,1080,gaps,certificate,STach,26.0,25.0,1040.0,5.0,0.0
+sph,1,1080,gaps,certificate,SA,96.0,29.0,841.0,0.0,1.0
+sph,1,1080,gaps,certificate,TAb,80.0,21.0,857.0,1.0,0.0
+sph,1,1080,gaps,certificate,TInv,25.0,5.0,1012.0,0.0,0.0
+sph,1,1080,gaps,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,gaps,certificate,STD,80.0,11.0,876.0,0.0,0.0
+sph,1,1080,gaps,certificate,"recordings, any label",,,,16.0,14.0
+sph,1,1080,gaps,certificate,"recordings, any label but sinus rhythm",,,,13.0,13.0
+sph,1,1080,gaps,without evidence term,AF,40.0,33.0,1015.0,5.0,2.0
+sph,1,1080,gaps,without evidence term,IAVB,15.0,5.0,1043.0,0.0,1.0
+sph,1,1080,gaps,without evidence term,RBBB,26.0,17.0,1047.0,0.0,1.0
+sph,1,1080,gaps,without evidence term,IRBBB,30.0,8.0,1028.0,0.0,3.0
+sph,1,1080,gaps,without evidence term,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,gaps,without evidence term,LAnFB,19.0,3.0,1023.0,0.0,1.0
+sph,1,1080,gaps,without evidence term,LQRSV,39.0,10.0,935.0,0.0,0.0
+sph,1,1080,gaps,without evidence term,NSIVCB,28.0,5.0,982.0,0.0,1.0
+sph,1,1080,gaps,without evidence term,NSR,986.0,949.0,54.0,2.0,1.0
+sph,1,1080,gaps,without evidence term,PAC,46.0,2.0,933.0,2.0,3.0
+sph,1,1080,gaps,without evidence term,PVC,59.0,47.0,1012.0,1.0,1.0
+sph,1,1080,gaps,without evidence term,SB,17.0,10.0,1036.0,0.0,0.0
+sph,1,1080,gaps,without evidence term,STach,26.0,26.0,1041.0,5.0,0.0
+sph,1,1080,gaps,without evidence term,SA,96.0,31.0,825.0,0.0,1.0
+sph,1,1080,gaps,without evidence term,TAb,80.0,16.0,857.0,1.0,1.0
+sph,1,1080,gaps,without evidence term,TInv,25.0,4.0,1013.0,0.0,0.0
+sph,1,1080,gaps,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,gaps,without evidence term,STD,80.0,9.0,875.0,0.0,0.0
+sph,1,1080,gaps,without evidence term,"recordings, any label",,,,15.0,17.0
+sph,1,1080,gaps,without evidence term,"recordings, any label but sinus rhythm",,,,13.0,16.0
+sph,1,1080,gaps,one view per electrode,AF,40.0,32.0,1007.0,3.0,2.0
+sph,1,1080,gaps,one view per electrode,IAVB,15.0,6.0,1049.0,0.0,2.0
+sph,1,1080,gaps,one view per electrode,RBBB,26.0,18.0,1046.0,1.0,0.0
+sph,1,1080,gaps,one view per electrode,IRBBB,30.0,11.0,1016.0,0.0,4.0
+sph,1,1080,gaps,one view per electrode,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,gaps,one view per electrode,LAnFB,19.0,3.0,1027.0,0.0,1.0
+sph,1,1080,gaps,one view per electrode,LQRSV,39.0,12.0,951.0,2.0,0.0
+sph,1,1080,gaps,one view per electrode,NSIVCB,28.0,6.0,1005.0,1.0,0.0
+sph,1,1080,gaps,one view per electrode,NSR,986.0,960.0,68.0,4.0,2.0
+sph,1,1080,gaps,one view per electrode,PAC,46.0,4.0,954.0,2.0,7.0
+sph,1,1080,gaps,one view per electrode,PVC,59.0,45.0,1014.0,0.0,1.0
+sph,1,1080,gaps,one view per electrode,SB,17.0,10.0,1043.0,1.0,0.0
+sph,1,1080,gaps,one view per electrode,STach,26.0,22.0,1041.0,2.0,0.0
+sph,1,1080,gaps,one view per electrode,SA,96.0,33.0,881.0,0.0,3.0
+sph,1,1080,gaps,one view per electrode,TAb,80.0,22.0,873.0,2.0,1.0
+sph,1,1080,gaps,one view per electrode,TInv,25.0,6.0,1027.0,0.0,0.0
+sph,1,1080,gaps,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,gaps,one view per electrode,STD,80.0,17.0,920.0,0.0,2.0
+sph,1,1080,gaps,one view per electrode,"recordings, any label",,,,17.0,25.0
+sph,1,1080,gaps,one view per electrode,"recordings, any label but sinus rhythm",,,,13.0,23.0
+sph,1,1080,gaps,output margin,AF,40.0,27.0,1015.0,0.0,0.0
+sph,1,1080,gaps,output margin,IAVB,15.0,2.0,1031.0,0.0,0.0
+sph,1,1080,gaps,output margin,RBBB,26.0,23.0,1046.0,0.0,0.0
+sph,1,1080,gaps,output margin,IRBBB,30.0,5.0,996.0,0.0,0.0
+sph,1,1080,gaps,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,gaps,output margin,LAnFB,19.0,15.0,1028.0,0.0,0.0
+sph,1,1080,gaps,output margin,LQRSV,39.0,1.0,573.0,0.0,0.0
+sph,1,1080,gaps,output margin,NSIVCB,28.0,0.0,831.0,0.0,0.0
+sph,1,1080,gaps,output margin,NSR,986.0,961.0,40.0,0.0,0.0
+sph,1,1080,gaps,output margin,PAC,46.0,6.0,856.0,0.0,0.0
+sph,1,1080,gaps,output margin,PVC,59.0,53.0,1016.0,0.0,0.0
+sph,1,1080,gaps,output margin,SB,17.0,7.0,970.0,0.0,0.0
+sph,1,1080,gaps,output margin,STach,26.0,22.0,1044.0,0.0,0.0
+sph,1,1080,gaps,output margin,SA,96.0,17.0,496.0,1.0,0.0
+sph,1,1080,gaps,output margin,TAb,80.0,4.0,646.0,0.0,0.0
+sph,1,1080,gaps,output margin,TInv,25.0,3.0,987.0,0.0,0.0
+sph,1,1080,gaps,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,gaps,output margin,STD,80.0,2.0,786.0,0.0,0.0
+sph,1,1080,gaps,output margin,"recordings, any label",,,,1.0,4.0
+sph,1,1080,gaps,output margin,"recordings, any label but sinus rhythm",,,,1.0,4.0
+sph,1,1080,gaps,repaired margin,AF,40.0,37.0,1023.0,0.0,0.0
+sph,1,1080,gaps,repaired margin,IAVB,15.0,10.0,1056.0,1.0,0.0
+sph,1,1080,gaps,repaired margin,RBBB,26.0,24.0,1046.0,0.0,1.0
+sph,1,1080,gaps,repaired margin,IRBBB,30.0,5.0,1028.0,0.0,0.0
+sph,1,1080,gaps,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,gaps,repaired margin,LAnFB,19.0,14.0,1033.0,0.0,0.0
+sph,1,1080,gaps,repaired margin,LQRSV,39.0,19.0,975.0,0.0,0.0
+sph,1,1080,gaps,repaired margin,NSIVCB,28.0,9.0,999.0,0.0,0.0
+sph,1,1080,gaps,repaired margin,NSR,986.0,973.0,79.0,0.0,0.0
+sph,1,1080,gaps,repaired margin,PAC,46.0,18.0,906.0,0.0,0.0
+sph,1,1080,gaps,repaired margin,PVC,59.0,54.0,1018.0,0.0,0.0
+sph,1,1080,gaps,repaired margin,SB,17.0,12.0,1051.0,0.0,0.0
+sph,1,1080,gaps,repaired margin,STach,26.0,22.0,1049.0,0.0,0.0
+sph,1,1080,gaps,repaired margin,SA,96.0,57.0,890.0,3.0,2.0
+sph,1,1080,gaps,repaired margin,TAb,80.0,43.0,901.0,0.0,1.0
+sph,1,1080,gaps,repaired margin,TInv,25.0,15.0,1025.0,0.0,0.0
+sph,1,1080,gaps,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,gaps,repaired margin,STD,80.0,33.0,915.0,0.0,0.0
+sph,1,1080,gaps,repaired margin,"recordings, any label",,,,4.0,8.0
+sph,1,1080,gaps,repaired margin,"recordings, any label but sinus rhythm",,,,4.0,8.0
+sph,1,1080,gaps,"output margin, each kind",AF,40.0,36.0,1019.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind",IAVB,15.0,7.0,1051.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind",RBBB,26.0,26.0,1047.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind",IRBBB,30.0,9.0,1019.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,gaps,"output margin, each kind",LAnFB,19.0,15.0,1037.0,1.0,0.0
+sph,1,1080,gaps,"output margin, each kind",LQRSV,39.0,13.0,679.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind",NSIVCB,28.0,3.0,937.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind",NSR,986.0,984.0,47.0,2.0,0.0
+sph,1,1080,gaps,"output margin, each kind",PAC,46.0,9.0,947.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind",PVC,59.0,54.0,1018.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind",SB,17.0,12.0,998.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind",STach,26.0,24.0,1046.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind",SA,96.0,33.0,687.0,1.0,0.0
+sph,1,1080,gaps,"output margin, each kind",TAb,80.0,19.0,726.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind",TInv,25.0,7.0,1003.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind",STD,80.0,11.0,852.0,0.0,0.0
+sph,1,1080,gaps,"output margin, each kind","recordings, any label",,,,4.0,4.0
+sph,1,1080,gaps,"output margin, each kind","recordings, any label but sinus rhythm",,,,2.0,4.0
+sph,1,1080,gaps,"repaired margin, each kind",AF,40.0,39.0,1034.0,1.0,0.0
+sph,1,1080,gaps,"repaired margin, each kind",IAVB,15.0,11.0,1064.0,1.0,0.0
+sph,1,1080,gaps,"repaired margin, each kind",RBBB,26.0,25.0,1049.0,0.0,1.0
+sph,1,1080,gaps,"repaired margin, each kind",IRBBB,30.0,10.0,1050.0,0.0,4.0
+sph,1,1080,gaps,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,gaps,"repaired margin, each kind",LAnFB,19.0,15.0,1054.0,0.0,1.0
+sph,1,1080,gaps,"repaired margin, each kind",LQRSV,39.0,24.0,1023.0,1.0,1.0
+sph,1,1080,gaps,"repaired margin, each kind",NSIVCB,28.0,13.0,1043.0,0.0,2.0
+sph,1,1080,gaps,"repaired margin, each kind",NSR,986.0,981.0,85.0,0.0,0.0
+sph,1,1080,gaps,"repaired margin, each kind",PAC,46.0,21.0,1013.0,0.0,6.0
+sph,1,1080,gaps,"repaired margin, each kind",PVC,59.0,54.0,1021.0,0.0,1.0
+sph,1,1080,gaps,"repaired margin, each kind",SB,17.0,12.0,1059.0,0.0,0.0
+sph,1,1080,gaps,"repaired margin, each kind",STach,26.0,25.0,1054.0,0.0,0.0
+sph,1,1080,gaps,"repaired margin, each kind",SA,96.0,75.0,961.0,4.0,4.0
+sph,1,1080,gaps,"repaired margin, each kind",TAb,80.0,60.0,961.0,4.0,2.0
+sph,1,1080,gaps,"repaired margin, each kind",TInv,25.0,19.0,1049.0,0.0,1.0
+sph,1,1080,gaps,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,gaps,"repaired margin, each kind",STD,80.0,48.0,972.0,1.0,3.0
+sph,1,1080,gaps,"repaired margin, each kind","recordings, any label",,,,12.0,29.0
+sph,1,1080,gaps,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,12.0,29.0
+sph,1,1080,gaps,no protection,AF,40.0,40.0,1039.0,1.0,0.0
+sph,1,1080,gaps,no protection,IAVB,15.0,13.0,1064.0,1.0,2.0
+sph,1,1080,gaps,no protection,RBBB,26.0,26.0,1054.0,0.0,0.0
+sph,1,1080,gaps,no protection,IRBBB,30.0,26.0,1049.0,1.0,4.0
+sph,1,1080,gaps,no protection,LBBB,4.0,4.0,1076.0,0.0,0.0
+sph,1,1080,gaps,no protection,LAnFB,19.0,17.0,1060.0,1.0,2.0
+sph,1,1080,gaps,no protection,LQRSV,39.0,38.0,1035.0,6.0,1.0
+sph,1,1080,gaps,no protection,NSIVCB,28.0,21.0,1048.0,4.0,7.0
+sph,1,1080,gaps,no protection,NSR,986.0,984.0,90.0,4.0,2.0
+sph,1,1080,gaps,no protection,PAC,46.0,35.0,1026.0,8.0,11.0
+sph,1,1080,gaps,no protection,PVC,59.0,58.0,1021.0,0.0,1.0
+sph,1,1080,gaps,no protection,SB,17.0,17.0,1061.0,2.0,0.0
+sph,1,1080,gaps,no protection,STach,26.0,24.0,1054.0,0.0,2.0
+sph,1,1080,gaps,no protection,SA,96.0,86.0,977.0,7.0,10.0
+sph,1,1080,gaps,no protection,TAb,80.0,75.0,983.0,17.0,5.0
+sph,1,1080,gaps,no protection,TInv,25.0,23.0,1053.0,2.0,2.0
+sph,1,1080,gaps,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,gaps,no protection,STD,80.0,74.0,990.0,10.0,6.0
+sph,1,1080,gaps,no protection,"recordings, any label",,,,58.0,52.0
+sph,1,1080,gaps,no protection,"recordings, any label but sinus rhythm",,,,55.0,50.0
+sph,1,1080,touch,certificate,AF,40.0,31.0,1012.0,4.0,2.0
+sph,1,1080,touch,certificate,IAVB,15.0,6.0,1044.0,0.0,2.0
+sph,1,1080,touch,certificate,RBBB,26.0,19.0,1043.0,1.0,1.0
+sph,1,1080,touch,certificate,IRBBB,30.0,9.0,1019.0,0.0,3.0
+sph,1,1080,touch,certificate,LBBB,4.0,1.0,1076.0,0.0,1.0
+sph,1,1080,touch,certificate,LAnFB,19.0,4.0,1006.0,0.0,0.0
+sph,1,1080,touch,certificate,LQRSV,39.0,8.0,934.0,2.0,0.0
+sph,1,1080,touch,certificate,NSIVCB,28.0,5.0,972.0,0.0,0.0
+sph,1,1080,touch,certificate,NSR,986.0,951.0,57.0,1.0,1.0
+sph,1,1080,touch,certificate,PAC,46.0,3.0,932.0,1.0,2.0
+sph,1,1080,touch,certificate,PVC,59.0,45.0,1009.0,1.0,1.0
+sph,1,1080,touch,certificate,SB,17.0,10.0,1037.0,0.0,0.0
+sph,1,1080,touch,certificate,STach,26.0,26.0,1043.0,5.0,0.0
+sph,1,1080,touch,certificate,SA,96.0,26.0,828.0,1.0,3.0
+sph,1,1080,touch,certificate,TAb,80.0,15.0,854.0,0.0,2.0
+sph,1,1080,touch,certificate,TInv,25.0,4.0,1010.0,0.0,0.0
+sph,1,1080,touch,certificate,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,touch,certificate,STD,80.0,11.0,865.0,0.0,0.0
+sph,1,1080,touch,certificate,"recordings, any label",,,,15.0,17.0
+sph,1,1080,touch,certificate,"recordings, any label but sinus rhythm",,,,14.0,16.0
+sph,1,1080,touch,without evidence term,AF,40.0,31.0,1016.0,5.0,2.0
+sph,1,1080,touch,without evidence term,IAVB,15.0,4.0,1046.0,0.0,2.0
+sph,1,1080,touch,without evidence term,RBBB,26.0,17.0,1045.0,1.0,1.0
+sph,1,1080,touch,without evidence term,IRBBB,30.0,9.0,1025.0,0.0,4.0
+sph,1,1080,touch,without evidence term,LBBB,4.0,1.0,1076.0,0.0,2.0
+sph,1,1080,touch,without evidence term,LAnFB,19.0,4.0,1010.0,0.0,0.0
+sph,1,1080,touch,without evidence term,LQRSV,39.0,7.0,934.0,2.0,0.0
+sph,1,1080,touch,without evidence term,NSIVCB,28.0,6.0,971.0,0.0,0.0
+sph,1,1080,touch,without evidence term,NSR,986.0,947.0,55.0,1.0,1.0
+sph,1,1080,touch,without evidence term,PAC,46.0,2.0,927.0,1.0,2.0
+sph,1,1080,touch,without evidence term,PVC,59.0,45.0,1007.0,1.0,1.0
+sph,1,1080,touch,without evidence term,SB,17.0,10.0,1037.0,0.0,0.0
+sph,1,1080,touch,without evidence term,STach,26.0,26.0,1042.0,5.0,0.0
+sph,1,1080,touch,without evidence term,SA,96.0,26.0,832.0,0.0,2.0
+sph,1,1080,touch,without evidence term,TAb,80.0,15.0,862.0,1.0,3.0
+sph,1,1080,touch,without evidence term,TInv,25.0,4.0,1005.0,0.0,0.0
+sph,1,1080,touch,without evidence term,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,touch,without evidence term,STD,80.0,12.0,859.0,0.0,0.0
+sph,1,1080,touch,without evidence term,"recordings, any label",,,,16.0,19.0
+sph,1,1080,touch,without evidence term,"recordings, any label but sinus rhythm",,,,15.0,18.0
+sph,1,1080,touch,one view per electrode,AF,40.0,32.0,1010.0,3.0,2.0
+sph,1,1080,touch,one view per electrode,IAVB,15.0,7.0,1050.0,0.0,2.0
+sph,1,1080,touch,one view per electrode,RBBB,26.0,19.0,1044.0,3.0,0.0
+sph,1,1080,touch,one view per electrode,IRBBB,30.0,10.0,1011.0,0.0,2.0
+sph,1,1080,touch,one view per electrode,LBBB,4.0,0.0,1076.0,0.0,1.0
+sph,1,1080,touch,one view per electrode,LAnFB,19.0,9.0,1003.0,1.0,0.0
+sph,1,1080,touch,one view per electrode,LQRSV,39.0,10.0,949.0,2.0,0.0
+sph,1,1080,touch,one view per electrode,NSIVCB,28.0,8.0,988.0,1.0,0.0
+sph,1,1080,touch,one view per electrode,NSR,986.0,959.0,66.0,3.0,2.0
+sph,1,1080,touch,one view per electrode,PAC,46.0,4.0,944.0,2.0,5.0
+sph,1,1080,touch,one view per electrode,PVC,59.0,44.0,1011.0,0.0,1.0
+sph,1,1080,touch,one view per electrode,SB,17.0,10.0,1043.0,1.0,0.0
+sph,1,1080,touch,one view per electrode,STach,26.0,24.0,1042.0,2.0,0.0
+sph,1,1080,touch,one view per electrode,SA,96.0,30.0,875.0,0.0,2.0
+sph,1,1080,touch,one view per electrode,TAb,80.0,20.0,878.0,0.0,2.0
+sph,1,1080,touch,one view per electrode,TInv,25.0,6.0,1020.0,0.0,1.0
+sph,1,1080,touch,one view per electrode,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,touch,one view per electrode,STD,80.0,17.0,895.0,0.0,3.0
+sph,1,1080,touch,one view per electrode,"recordings, any label",,,,17.0,22.0
+sph,1,1080,touch,one view per electrode,"recordings, any label but sinus rhythm",,,,14.0,20.0
+sph,1,1080,touch,output margin,AF,40.0,28.0,1017.0,0.0,0.0
+sph,1,1080,touch,output margin,IAVB,15.0,2.0,1034.0,0.0,0.0
+sph,1,1080,touch,output margin,RBBB,26.0,24.0,1045.0,0.0,0.0
+sph,1,1080,touch,output margin,IRBBB,30.0,6.0,992.0,0.0,0.0
+sph,1,1080,touch,output margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,touch,output margin,LAnFB,19.0,13.0,1016.0,5.0,1.0
+sph,1,1080,touch,output margin,LQRSV,39.0,0.0,638.0,0.0,0.0
+sph,1,1080,touch,output margin,NSIVCB,28.0,0.0,799.0,0.0,0.0
+sph,1,1080,touch,output margin,NSR,986.0,960.0,37.0,0.0,0.0
+sph,1,1080,touch,output margin,PAC,46.0,5.0,849.0,0.0,0.0
+sph,1,1080,touch,output margin,PVC,59.0,48.0,1014.0,0.0,0.0
+sph,1,1080,touch,output margin,SB,17.0,7.0,978.0,0.0,0.0
+sph,1,1080,touch,output margin,STach,26.0,23.0,1044.0,0.0,0.0
+sph,1,1080,touch,output margin,SA,96.0,17.0,503.0,1.0,0.0
+sph,1,1080,touch,output margin,TAb,80.0,1.0,654.0,0.0,0.0
+sph,1,1080,touch,output margin,TInv,25.0,2.0,980.0,0.0,0.0
+sph,1,1080,touch,output margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,touch,output margin,STD,80.0,2.0,755.0,0.0,0.0
+sph,1,1080,touch,output margin,"recordings, any label",,,,6.0,5.0
+sph,1,1080,touch,output margin,"recordings, any label but sinus rhythm",,,,6.0,5.0
+sph,1,1080,touch,repaired margin,AF,40.0,36.0,1025.0,0.0,0.0
+sph,1,1080,touch,repaired margin,IAVB,15.0,9.0,1059.0,0.0,0.0
+sph,1,1080,touch,repaired margin,RBBB,26.0,25.0,1046.0,2.0,1.0
+sph,1,1080,touch,repaired margin,IRBBB,30.0,6.0,1029.0,0.0,0.0
+sph,1,1080,touch,repaired margin,LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,touch,repaired margin,LAnFB,19.0,13.0,1025.0,5.0,1.0
+sph,1,1080,touch,repaired margin,LQRSV,39.0,10.0,983.0,2.0,4.0
+sph,1,1080,touch,repaired margin,NSIVCB,28.0,10.0,990.0,0.0,0.0
+sph,1,1080,touch,repaired margin,NSR,986.0,969.0,78.0,0.0,1.0
+sph,1,1080,touch,repaired margin,PAC,46.0,16.0,897.0,0.0,0.0
+sph,1,1080,touch,repaired margin,PVC,59.0,53.0,1018.0,0.0,0.0
+sph,1,1080,touch,repaired margin,SB,17.0,13.0,1054.0,0.0,0.0
+sph,1,1080,touch,repaired margin,STach,26.0,21.0,1050.0,0.0,0.0
+sph,1,1080,touch,repaired margin,SA,96.0,59.0,871.0,4.0,1.0
+sph,1,1080,touch,repaired margin,TAb,80.0,35.0,906.0,2.0,3.0
+sph,1,1080,touch,repaired margin,TInv,25.0,14.0,1024.0,0.0,0.0
+sph,1,1080,touch,repaired margin,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,touch,repaired margin,STD,80.0,25.0,899.0,4.0,1.0
+sph,1,1080,touch,repaired margin,"recordings, any label",,,,19.0,16.0
+sph,1,1080,touch,repaired margin,"recordings, any label but sinus rhythm",,,,19.0,15.0
+sph,1,1080,touch,"output margin, each kind",AF,40.0,36.0,1022.0,0.0,0.0
+sph,1,1080,touch,"output margin, each kind",IAVB,15.0,8.0,1046.0,0.0,0.0
+sph,1,1080,touch,"output margin, each kind",RBBB,26.0,26.0,1046.0,2.0,0.0
+sph,1,1080,touch,"output margin, each kind",IRBBB,30.0,9.0,1015.0,0.0,0.0
+sph,1,1080,touch,"output margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,touch,"output margin, each kind",LAnFB,19.0,15.0,1027.0,7.0,1.0
+sph,1,1080,touch,"output margin, each kind",LQRSV,39.0,8.0,744.0,1.0,0.0
+sph,1,1080,touch,"output margin, each kind",NSIVCB,28.0,3.0,925.0,0.0,0.0
+sph,1,1080,touch,"output margin, each kind",NSR,986.0,983.0,46.0,0.0,0.0
+sph,1,1080,touch,"output margin, each kind",PAC,46.0,10.0,937.0,0.0,1.0
+sph,1,1080,touch,"output margin, each kind",PVC,59.0,51.0,1018.0,0.0,0.0
+sph,1,1080,touch,"output margin, each kind",SB,17.0,13.0,1004.0,0.0,0.0
+sph,1,1080,touch,"output margin, each kind",STach,26.0,24.0,1046.0,0.0,0.0
+sph,1,1080,touch,"output margin, each kind",SA,96.0,38.0,681.0,2.0,0.0
+sph,1,1080,touch,"output margin, each kind",TAb,80.0,16.0,742.0,1.0,0.0
+sph,1,1080,touch,"output margin, each kind",TInv,25.0,8.0,1000.0,0.0,0.0
+sph,1,1080,touch,"output margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,touch,"output margin, each kind",STD,80.0,12.0,838.0,2.0,0.0
+sph,1,1080,touch,"output margin, each kind","recordings, any label",,,,15.0,6.0
+sph,1,1080,touch,"output margin, each kind","recordings, any label but sinus rhythm",,,,15.0,6.0
+sph,1,1080,touch,"repaired margin, each kind",AF,40.0,38.0,1035.0,0.0,0.0
+sph,1,1080,touch,"repaired margin, each kind",IAVB,15.0,10.0,1064.0,0.0,3.0
+sph,1,1080,touch,"repaired margin, each kind",RBBB,26.0,25.0,1046.0,3.0,1.0
+sph,1,1080,touch,"repaired margin, each kind",IRBBB,30.0,9.0,1050.0,0.0,4.0
+sph,1,1080,touch,"repaired margin, each kind",LBBB,4.0,0.0,1076.0,0.0,4.0
+sph,1,1080,touch,"repaired margin, each kind",LAnFB,19.0,15.0,1049.0,6.0,2.0
+sph,1,1080,touch,"repaired margin, each kind",LQRSV,39.0,14.0,1023.0,4.0,7.0
+sph,1,1080,touch,"repaired margin, each kind",NSIVCB,28.0,16.0,1036.0,3.0,0.0
+sph,1,1080,touch,"repaired margin, each kind",NSR,986.0,978.0,89.0,0.0,3.0
+sph,1,1080,touch,"repaired margin, each kind",PAC,46.0,21.0,1009.0,0.0,6.0
+sph,1,1080,touch,"repaired margin, each kind",PVC,59.0,54.0,1021.0,0.0,0.0
+sph,1,1080,touch,"repaired margin, each kind",SB,17.0,13.0,1062.0,0.0,1.0
+sph,1,1080,touch,"repaired margin, each kind",STach,26.0,23.0,1053.0,0.0,1.0
+sph,1,1080,touch,"repaired margin, each kind",SA,96.0,75.0,954.0,6.0,4.0
+sph,1,1080,touch,"repaired margin, each kind",TAb,80.0,51.0,971.0,2.0,8.0
+sph,1,1080,touch,"repaired margin, each kind",TInv,25.0,17.0,1049.0,0.0,0.0
+sph,1,1080,touch,"repaired margin, each kind",PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,touch,"repaired margin, each kind",STD,80.0,46.0,966.0,7.0,4.0
+sph,1,1080,touch,"repaired margin, each kind","recordings, any label",,,,31.0,47.0
+sph,1,1080,touch,"repaired margin, each kind","recordings, any label but sinus rhythm",,,,31.0,44.0
+sph,1,1080,touch,no protection,AF,40.0,40.0,1040.0,0.0,0.0
+sph,1,1080,touch,no protection,IAVB,15.0,12.0,1065.0,0.0,3.0
+sph,1,1080,touch,no protection,RBBB,26.0,26.0,1052.0,2.0,0.0
+sph,1,1080,touch,no protection,IRBBB,30.0,27.0,1046.0,4.0,3.0
+sph,1,1080,touch,no protection,LBBB,4.0,4.0,1076.0,0.0,0.0
+sph,1,1080,touch,no protection,LAnFB,19.0,15.0,1054.0,7.0,4.0
+sph,1,1080,touch,no protection,LQRSV,39.0,27.0,1031.0,10.0,12.0
+sph,1,1080,touch,no protection,NSIVCB,28.0,27.0,1045.0,7.0,1.0
+sph,1,1080,touch,no protection,NSR,986.0,984.0,93.0,1.0,2.0
+sph,1,1080,touch,no protection,PAC,46.0,38.0,1026.0,8.0,8.0
+sph,1,1080,touch,no protection,PVC,59.0,59.0,1020.0,1.0,0.0
+sph,1,1080,touch,no protection,SB,17.0,14.0,1063.0,0.0,3.0
+sph,1,1080,touch,no protection,STach,26.0,24.0,1054.0,0.0,2.0
+sph,1,1080,touch,no protection,SA,96.0,87.0,967.0,17.0,9.0
+sph,1,1080,touch,no protection,TAb,80.0,69.0,990.0,10.0,11.0
+sph,1,1080,touch,no protection,TInv,25.0,21.0,1052.0,3.0,4.0
+sph,1,1080,touch,no protection,PR,0.0,0.0,1080.0,0.0,0.0
+sph,1,1080,touch,no protection,STD,80.0,73.0,982.0,18.0,7.0
+sph,1,1080,touch,no protection,"recordings, any label",,,,82.0,64.0
+sph,1,1080,touch,no protection,"recordings, any label but sinus rhythm",,,,81.0,62.0

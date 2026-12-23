@@ -1,0 +1,18 @@
+{
+ "protocol_sha256": null,
+ "read": "2026-12-23 02:39:56",
+ "role": "whole",
+ "model": "cnn seed 0",
+ "fitted_on": "site",
+ "alpha": 0.05,
+ "chosen": "fixed",
+ "critical_values_per": "recording",
+ "pairs": 297,
+ "findings": 393,
+ "visible": 32,
+ "clean_reader": 1574,
+ "clean_scale": 394,
+ "clean_critical": 786,
+ "clean_reference": 1181,
+ "allowed": 38
+}

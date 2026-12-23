@@ -1,0 +1,86 @@
+# Readings from the stored outputs, then tables, figures and derived data. Minutes each.
+second_extra | second_extra.py --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+levels_held | levels.py held --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+any_two_synthetic | any_two.py synthetic
+any_two_test | any_two.py test
+any_two_held | any_two.py held --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+any_two_hospital | any_two.py hospital ../../data/raw/mimic-iv-ecg-1.0 --roles develop whole warning several --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+by_age_test | by_age.py test
+by_age_held | by_age.py held --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+site_readers | site_readers.py --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+exchange_develop | exchange.py ../../data/raw/mimic-iv-ecg-1.0 --role develop
+exchange_confirm | exchange.py ../../data/raw/mimic-iv-ecg-1.0 --role confirm --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+statements | statements.py ../../data/raw/mimic-iv-ecg-1.0
+check_strength | checks.py strength ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+check_heldout | checks.py heldout ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+check_quiet | checks.py quiet ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+check_issued | checks.py issued ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+check_use | checks.py use ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+check_proportions | checks.py proportions ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+check_undisturbed | checks.py undisturbed ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+check_twin | checks.py twin ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+unknown_size | unknown_size.py ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+check_bundle | checks.py bundle ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+check_level | checks.py level ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+check_tie | checks.py tie ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+check_lost | checks.py lost ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+check_faults | checks.py faults ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+export | export.py ../../data/raw/mimic-iv-ecg-1.0 --sets ptbxl_fold9 mimic mimic_second ptbxl_fold10 georgia chapman_shaoxing ningbo cpsc_2018 sph --seeds 0 1 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md --first ../../protocols/2026-12-23_T3.2_protocol_frozen.md
+lib_tables_0 | library.py tables --seeds 0 --sets fold_9 hospital fold_10 georgia chapman_shaoxing ningbo cpsc_2018 sph --part 0
+lib_tables_1 | library.py tables --seeds 1 --sets fold_9 hospital fold_10 georgia chapman_shaoxing ningbo cpsc_2018 sph --part 1
+lib_tables_2 | library.py tables --seeds 2 --sets fold_9 hospital fold_10 georgia chapman_shaoxing ningbo cpsc_2018 sph --part 2
+lib_plain | library.py tables --arch plain --sets fold_9 hospital
+lib_removal | library.py tables --arch removal --sets fold_9 hospital --seeds 0
+lib_resnet | library.py tables --arch resnet --sets fold_9 --seeds 0
+two_margins | two_margins.py --seeds 0 1 2
+plausible_0 | plausible.py --seed 0
+plausible_1 | plausible.py --seed 1
+plausible_2 | plausible.py --seed 2
+lib_curve_0 | library.py curve --seeds 0 --draws 20
+lib_curve_1 | library.py curve --seeds 1 --draws 20
+lib_curve_2 | library.py curve --seeds 2 --draws 20
+labels_fold9_0 | by_label.py counts fold9 --seed 0
+labels_fold9_1 | by_label.py counts fold9 --seed 1
+labels_fold9_2 | by_label.py counts fold9 --seed 2
+labels_ptbxl_0 | by_label.py counts ptbxl --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_ptbxl_1 | by_label.py counts ptbxl --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_ptbxl_2 | by_label.py counts ptbxl --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_georgia_0 | by_label.py counts georgia --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_georgia_1 | by_label.py counts georgia --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_georgia_2 | by_label.py counts georgia --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_chapman_shaoxing_0 | by_label.py counts chapman_shaoxing --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_chapman_shaoxing_1 | by_label.py counts chapman_shaoxing --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_chapman_shaoxing_2 | by_label.py counts chapman_shaoxing --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_ningbo_0 | by_label.py counts ningbo --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_ningbo_1 | by_label.py counts ningbo --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_ningbo_2 | by_label.py counts ningbo --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_cpsc_2018_0 | by_label.py counts cpsc_2018 --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_cpsc_2018_1 | by_label.py counts cpsc_2018 --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_cpsc_2018_2 | by_label.py counts cpsc_2018 --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_sph_0 | by_label.py counts sph --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_sph_1 | by_label.py counts sph --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+labels_sph_2 | by_label.py counts sph --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+label_pairs | by_label.py pairs --folder ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+premise | premise.py ../../data/raw/mimic-iv-ecg-1.0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+tested | closed_more.py tested --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+transfer | closed_more.py transfer --folder ../../data/raw/mimic-iv-ecg-1.0
+wait
+lib_join | library.py join
+label_tables | by_label.py tables
+wait
+lib_closed | library.py closed
+lib_waveforms | library.py waveforms
+wait
+run_time | run_time.py --threads 1
+wait
+report | report.py
+wait
+paper_tables | paper_tables.py ../../results/certificate/paper
+figure_closed | figures.py closed
+figure_sites | figures.py sites
+figure_levels | figures.py levels
+figure_deceive | figures.py deceive
+figure_library | figures.py library
+figure_repeats | figures.py repeats
+figure_example | figures.py example --folder ../../data/raw/mimic-iv-ecg-1.0 --pair 1366
+verify | verify_released.py ../../results/certificate

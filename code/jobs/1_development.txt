@@ -1,0 +1,53 @@
+# Fitting, calibration and development data. PTB-XL folds 1 to 9 and all roles of the first set of MIMIC-IV-ECG except `confirm`.
+prepare_s0 | study.py prepare --seed 0
+prepare_s1 | study.py prepare --seed 1
+prepare_s2 | study.py prepare --seed 2
+clean_s0 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role clean --seed 0
+clean_s1 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role clean --seed 1
+clean_s2 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role clean --seed 2
+wait
+artefacts_a_s0 | study.py artefacts --seed 0 --names em_-6 ma_-6 step_-6
+artefacts_b_s0 | study.py artefacts --seed 0 --names other_-6 tremor_-6 white_-6
+artefacts_c_s0 | study.py artefacts --seed 0 --names flat em_0 moved
+artefacts_d_s0 | study.py artefacts --seed 0 --names wander_-6 pulse_12 gaps
+artefacts_e_s0 | study.py artefacts --seed 0 --names wander_-12 pulse_0 touch
+artefacts_a_s1 | study.py artefacts --seed 1 --names em_-6 ma_-6 step_-6
+artefacts_b_s1 | study.py artefacts --seed 1 --names other_-6 tremor_-6 white_-6
+artefacts_c_s1 | study.py artefacts --seed 1 --names flat em_0 moved
+artefacts_d_s1 | study.py artefacts --seed 1 --names wander_-6 pulse_12 gaps
+artefacts_e_s1 | study.py artefacts --seed 1 --names wander_-12 pulse_0 touch
+artefacts_a_s2 | study.py artefacts --seed 2 --names em_-6 ma_-6 step_-6
+artefacts_b_s2 | study.py artefacts --seed 2 --names other_-6 tremor_-6 white_-6
+artefacts_c_s2 | study.py artefacts --seed 2 --names flat em_0 moved
+artefacts_d_s2 | study.py artefacts --seed 2 --names wander_-6 pulse_12 gaps
+artefacts_e_s2 | study.py artefacts --seed 2 --names wander_-12 pulse_0 touch
+noted_s0 | study.py noted --seed 0
+noted_s1 | study.py noted --seed 1
+noted_s2 | study.py noted --seed 2
+two_s0 | two_electrodes.py --seed 0
+two_s1 | two_electrodes.py --seed 1
+two_s2 | two_electrodes.py --seed 2
+injected_s0 | natural.py injected ../../data/raw/mimic-iv-ecg-1.0 --seed 0
+injected_s1 | natural.py injected ../../data/raw/mimic-iv-ecg-1.0 --seed 1
+injected_s2 | natural.py injected ../../data/raw/mimic-iv-ecg-1.0 --seed 2
+develop_s0 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role develop --seed 0
+whole_s0 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role whole --seed 0
+reversal_s0 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role reversal --seed 0
+develop_s1 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role develop --seed 1
+whole_s1 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role whole --seed 1
+reversal_s1 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role reversal --seed 1
+develop_s2 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role develop --seed 2
+whole_s2 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role whole --seed 2
+reversal_s2 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role reversal --seed 2
+repeats_develop_s0 | natural.py repeats ../../data/raw/mimic-iv-ecg-1.0 --role develop --seed 0
+repeats_develop_s1 | natural.py repeats ../../data/raw/mimic-iv-ecg-1.0 --role develop --seed 1
+repeats_develop_s2 | natural.py repeats ../../data/raw/mimic-iv-ecg-1.0 --role develop --seed 2
+wait
+tables_s0 | study.py tables --seed 0
+tables_s1 | study.py tables --seed 1
+tables_s2 | study.py tables --seed 2
+hospital_tables_s0 | natural.py tables ../../data/raw/mimic-iv-ecg-1.0 --seed 0
+hospital_tables_s1 | natural.py tables ../../data/raw/mimic-iv-ecg-1.0 --seed 1
+hospital_tables_s2 | natural.py tables ../../data/raw/mimic-iv-ecg-1.0 --seed 2
+noted_tables | noted.py --seeds 0 1 2
+agreement_develop | agreement.py ../../data/raw/mimic-iv-ecg-1.0 --role develop --seeds 0 1 2

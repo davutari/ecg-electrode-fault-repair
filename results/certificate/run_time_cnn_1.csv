@@ -1,0 +1,6 @@
+step,median_ms,p10_ms,p90_ms,numbers_kept,megabytes,arch,threads,machine
+deployed classifier,2.97284999396652,2.747870096936822,3.1717701349407434,348437,1.393748,cnn,1,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu"
+output margin,3.6485999589785933,3.192939981818199,4.933200031518937,348509,1.394036,cnn,1,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu"
+"repair and classifier, with or without a margin",10.494249989278615,8.846309944055974,11.588059947825968,500344,2.001376,cnn,1,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu"
+one view per electrode,16.707599977962673,15.955210127867758,17.32253006193787,432244,1.728976,cnn,1,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu"
+"certificate, all labels",110.7694999082014,98.05732993409038,139.16097995825112,918014,3.672056,cnn,1,"Intel64 Family 6 Model 71 Stepping 1, GenuineIntel, torch 2.14.1+cpu"

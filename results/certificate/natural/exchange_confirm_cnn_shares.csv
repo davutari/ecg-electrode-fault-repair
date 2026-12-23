@@ -1,0 +1,31 @@
+seed,quantity,kind,share,recordings,low,up
+0,"certified, repeat as it is",positive,0.5426786953504511,810,,
+0,"certified, repeat as it is",negative,0.8922292411903493,810,,
+0,"wrong certificate, repeat as it is",positive,0.009876543209876543,810,0.004273361957439414,0.019367556801733708
+0,"wrong certificate, repeat as it is",negative,0.011111111111111112,810,0.0050929456877288224,0.020987167319009105
+0,"error of the named electrode, any waveform",positive,0.06419753086419754,810,0.04831383832032884,0.08333749075363373
+0,"error of the named electrode, any waveform, limb electrode",positive,0.030303030303030304,66,0.003691138961429867,0.10521664857965135
+0,"error of the named electrode, any waveform, precordial electrode",positive,0.06720430107526881,744,0.050288247654912466,0.08764378739510788
+0,"error of the named electrode, any waveform",negative,0.056790123456790124,810,0.041873892035591255,0.07502655886791343
+0,"error of the named electrode, any waveform, limb electrode",negative,0.045454545454545456,66,0.009473738563706213,0.1271425059113172
+0,"error of the named electrode, any waveform, precordial electrode",negative,0.05779569892473118,744,0.04213914465439645,0.07706403134372927
+1,"certified, repeat as it is",positive,0.5207456404088996,810,,
+1,"certified, repeat as it is",negative,0.8412170008515909,810,,
+1,"wrong certificate, repeat as it is",positive,0.003703703703703704,810,0.0007644449765757613,0.01078532053624235
+1,"wrong certificate, repeat as it is",negative,0.006172839506172839,810,0.0020072520145120397,0.014346132366696414
+1,"error of the named electrode, any waveform",positive,0.04567901234567901,810,0.032362978544343335,0.062415527905654265
+1,"error of the named electrode, any waveform, limb electrode",positive,0.09090909090909091,66,0.03409713277126852,0.18744265118647313
+1,"error of the named electrode, any waveform, precordial electrode",positive,0.041666666666666664,744,0.028483091279529957,0.058623564819590857
+1,"error of the named electrode, any waveform",negative,0.044444444444444446,810,0.03131937760100676,0.0610015717955299
+1,"error of the named electrode, any waveform, limb electrode",negative,0.06060606060606061,66,0.016758222698168,0.14796756394584562
+1,"error of the named electrode, any waveform, precordial electrode",negative,0.043010752688172046,744,0.029602289554521443,0.060178375727573404
+2,"certified, repeat as it is",positive,0.4802798982188295,810,,
+2,"certified, repeat as it is",negative,0.8592404674046741,810,,
+2,"wrong certificate, repeat as it is",positive,0.007407407407407408,810,0.002723097670941817,0.016052635133143305
+2,"wrong certificate, repeat as it is",negative,0.014814814814814815,810,0.007677843376567637,0.02573537981533464
+2,"error of the named electrode, any waveform",positive,0.05185185185185185,810,0.03762231825450022,0.06944538565677992
+2,"error of the named electrode, any waveform, limb electrode",positive,0.06060606060606061,66,0.016758222698168,0.14796756394584562
+2,"error of the named electrode, any waveform, precordial electrode",positive,0.051075268817204304,744,0.03639393393302957,0.06943375006287272
+2,"error of the named electrode, any waveform",negative,0.05802469135802469,810,0.042942263306968986,0.07641653346065484
+2,"error of the named electrode, any waveform, limb electrode",negative,0.07575757575757576,66,0.0250556129167234,0.16800659006371657
+2,"error of the named electrode, any waveform, precordial electrode",negative,0.056451612903225805,744,0.040984618144254505,0.07554328532983164

@@ -1,0 +1,14 @@
+phrase,ecgs
+unsuitable for analysis,19088
+data quality,7443
+lead reversal,2833
+available leads,2374
+external noise,1292
+please repeat,1236
+faulty,1097
+sequence error,710
+missing,448
+artifact,255
+not used for morphology,87
+unsatisfactory,81
+poor quality,33

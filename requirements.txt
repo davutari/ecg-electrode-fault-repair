@@ -1,4 +1,4 @@
-# versions used for the published results (CPU-only PyTorch)
+# versions used for the published results (CPU-only PyTorch, Python 3.10)
 numpy==2.2.6
 pandas==2.3.3
 scipy==1.15.3
@@ -8,5 +8,5 @@ wfdb==4.3.1
 h5py==3.16.0
 lightgbm==4.7.0
 matplotlib==3.10.9
-pyarrow
+pyarrow==25.0.1
 requests

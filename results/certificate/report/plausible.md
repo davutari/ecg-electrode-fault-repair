@@ -1,0 +1,10 @@
+| Calibration | Margin | Level | Artefacts not in the calibration | Above 0.05 with networks 0; 1; 2, positive | negative | Above 0.05 with two networks or more, mean share, positive | negative | Largest mean share, positive | negative |
+|---|---|---|---|---|---|---|---|---|---|
+| nine kinds | output margin | joint | 36 | 4; 4; 5 | 4; 5; 4 | gain -1 (0.114), delay 8 (0.098), wander -12 (0.097), pulse -12 (0.072), em -18 (0.063) | wide -12 (0.106), em -18 (0.105), other -12 (0.094), tremor -12 (0.055) | 0.114 | 0.106 |
+| nine kinds | output margin | per artefact | 36 | 14; 15; 11 | 7; 8; 11 | wander -12 (0.218), pulse -12 (0.173), gain -1 (0.169), delay 8 (0.147), em -18 (0.141), tremor -12 (0.107), pulse_early -6 (0.099), other -12 (0.096), pulse -6 (0.084), wander -6 (0.084), wide -12 (0.077), em -12 (0.056) | em -18 (0.178), wide -12 (0.165), other -12 (0.150), tremor -12 (0.105), pulse -12 (0.086), em -12 (0.069), pulse_early -6 (0.069), wide -6 (0.062) | 0.218 | 0.178 |
+| nine kinds | margin after repair | joint | 36 | 2; 0; 3 | 0; 0; 0 | wander -12 (0.069), wander -6 (0.053) | none | 0.069 | 0.025 |
+| nine kinds | margin after repair | per artefact | 36 | 6; 4; 3 | 3; 3; 3 | wander -12 (0.084), wander -6 (0.072), delay 8 (0.061), moved2 (0.058), pulse_early 0 (0.049) | moved2 (0.058), delay 15 (0.052) | 0.084 | 0.058 |
+| fifteen kinds | output margin | joint | 31 | 2; 0; 2 | 3; 3; 3 | gain -1 (0.099), delay 8 (0.084) | wide -12 (0.086), em -18 (0.084), other -12 (0.082) | 0.099 | 0.086 |
+| fifteen kinds | output margin | per artefact | 31 | 5; 4; 6 | 7; 8; 10 | gain -1 (0.135), delay 8 (0.122), em -18 (0.075), pulse -12 (0.061) | em -18 (0.174), wide -12 (0.167), other -12 (0.154), tremor -12 (0.104), pulse -12 (0.087), em -12 (0.071), pulse_early -6 (0.065), wide -6 (0.062) | 0.135 | 0.174 |
+| fifteen kinds | margin after repair | joint | 31 | 0; 0; 1 | 0; 0; 0 | none | none | 0.026 | 0.017 |
+| fifteen kinds | margin after repair | per artefact | 31 | 0; 1; 1 | 3; 3; 2 | none | moved2 (0.057), delay 15 (0.053) | 0.050 | 0.057 |

@@ -1,0 +1,2 @@
+condition,positive,negative,positive_tested,negative_tested
+MIMIC-IV-ECG,0.35129621336517886,0.7212264564169952,0.3422401353435836,0.697993867717915

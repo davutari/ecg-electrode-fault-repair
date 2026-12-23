@@ -1,0 +1,9 @@
+| Network | Data | Seeds | Guaranteed, positive | negative | Error, positive | negative | Stated under nine kinds, positive / negative: certificate | one view | output margin, joint | output margin, per artefact | margin after repair, joint | margin after repair, per artefact | Recordings with a wrong decision, no protection |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| trained with electrode faults, in use | PTB-XL, fold 9 | 3 | 0.608 | 0.864 | 0.048 | 0.052 | 0.745 / 0.958 | 0.553 / 0.928 | 0.561 / 0.805 | 0.671 / 0.875 | 0.769 / 0.952 | 0.848 / 0.984 | 0.195 / 0.186 |
+| trained with electrode faults, in use | MIMIC-IV-ECG | 3 | 0.368 | 0.726 | 0.042 | 0.058 | 0.527 / 0.889 | 0.401 / 0.871 | 0.365 / 0.711 | 0.482 / 0.810 | 0.584 / 0.882 | 0.689 / 0.926 | 0.286 / 0.243 |
+| trained on the recordings as they are | PTB-XL, fold 9 | 3 | 0.563 | 0.820 | 0.044 | 0.054 | 0.702 / 0.944 | 0.366 / 0.860 | 0.331 / 0.269 | 0.470 / 0.452 | 0.720 / 0.920 | 0.794 / 0.967 | 0.371 / 0.389 |
+| trained on the recordings as they are | MIMIC-IV-ECG | 3 | 0.266 | 0.589 | 0.045 | 0.050 | 0.422 / 0.838 | 0.238 / 0.783 | 0.183 / 0.207 | 0.288 / 0.338 | 0.457 / 0.777 | 0.570 / 0.868 | 0.409 / 0.407 |
+| trained with a random electrode removed | PTB-XL, fold 9 | 1 | 0.632 | 0.895 | 0.055 | 0.061 | 0.764 / 0.970 | 0.392 / 0.930 | 0.377 / 0.264 | 0.500 / 0.421 | 0.794 / 0.957 | 0.858 / 0.982 | 0.314 / 0.405 |
+| trained with a random electrode removed | MIMIC-IV-ECG | 1 | 0.369 | 0.690 | 0.045 | 0.047 | 0.524 / 0.888 | 0.293 / 0.878 | 0.214 / 0.186 | 0.337 / 0.273 | 0.557 / 0.883 | 0.634 / 0.922 | 0.340 / 0.414 |
+| residual network, 2.2 million weights | PTB-XL, fold 9 | 1 | 0.674 | 0.878 | 0.045 | 0.035 | 0.789 / 0.961 | 0.644 / 0.943 | 0.643 / 0.847 | 0.734 / 0.907 | 0.833 / 0.958 | 0.875 / 0.983 | 0.166 / 0.144 |

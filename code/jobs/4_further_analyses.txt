@@ -1,0 +1,97 @@
+# Further readings of the frozen configuration, waveforms made to deceive, networks trained in other ways.
+networks | checks.py networks ../../data/raw/mimic-iv-ecg-1.0
+levels_test | levels.py test
+labels_s0 | labels.py ../../data/raw/mimic-iv-ecg-1.0 --seed 0
+labels_site_s0 | labels.py ../../data/raw/mimic-iv-ecg-1.0 --seed 0 --thresholds site
+labels_s1 | labels.py ../../data/raw/mimic-iv-ecg-1.0 --seed 1
+labels_site_s1 | labels.py ../../data/raw/mimic-iv-ecg-1.0 --seed 1 --thresholds site
+labels_s2 | labels.py ../../data/raw/mimic-iv-ecg-1.0 --seed 2
+labels_site_s2 | labels.py ../../data/raw/mimic-iv-ecg-1.0 --seed 2 --thresholds site
+conditions_s0 | conditions.py ../../data/raw/mimic-iv-ecg-1.0 --seed 0
+variants_s0 | variants.py --seed 0
+further_s0 | further.py --seed 0
+validity_s0 | validity.py --seed 0
+assumption_ptbxl_s0 | assumption_study.py ptbxl --seed 0
+conditions_s1 | conditions.py ../../data/raw/mimic-iv-ecg-1.0 --seed 1
+variants_s1 | variants.py --seed 1
+further_s1 | further.py --seed 1
+validity_s1 | validity.py --seed 1
+assumption_ptbxl_s1 | assumption_study.py ptbxl --seed 1
+conditions_s2 | conditions.py ../../data/raw/mimic-iv-ecg-1.0 --seed 2
+variants_s2 | variants.py --seed 2
+further_s2 | further.py --seed 2
+validity_s2 | validity.py --seed 2
+assumption_ptbxl_s2 | assumption_study.py ptbxl --seed 2
+assumption_mimic_s0 | assumption_study.py mimic ../../data/raw/mimic-iv-ecg-1.0 --seed 0 --roles develop reversal whole
+assumption_mimic_s1 | assumption_study.py mimic ../../data/raw/mimic-iv-ecg-1.0 --seed 1 --roles develop reversal whole
+assumption_mimic_s2 | assumption_study.py mimic ../../data/raw/mimic-iv-ecg-1.0 --seed 2 --roles develop reversal whole
+exact | checks.py exact ../../data/raw/mimic-iv-ecg-1.0
+simulation | simulation.py --draws 20
+worst_remove_s0 | worst_case.py --aim remove --seed 0 --n 240 --steps 100 --starts 3
+worst_create_s0 | worst_case.py --aim create --seed 0 --n 240 --steps 100 --starts 3
+worst_block_s0 | worst_case.py --aim block --seed 0 --n 240 --steps 100 --starts 3
+worst_remove_s1 | worst_case.py --aim remove --seed 1 --n 240 --steps 100 --starts 3
+worst_create_s1 | worst_case.py --aim create --seed 1 --n 240 --steps 100 --starts 3
+worst_block_s1 | worst_case.py --aim block --seed 1 --n 240 --steps 100 --starts 3
+worst_remove_s2 | worst_case.py --aim remove --seed 2 --n 240 --steps 100 --starts 3
+worst_create_s2 | worst_case.py --aim create --seed 2 --n 240 --steps 100 --starts 3
+worst_block_s2 | worst_case.py --aim block --seed 2 --n 240 --steps 100 --starts 3
+wait
+plain_prepare_s2 | study.py prepare --arch plain --seed 2
+removal_train | removal.py --seed 0
+plain_clean_s0 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role clean --arch plain --seed 0
+plain_clean_s1 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role clean --arch plain --seed 1
+plain_clean_s2 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role clean --arch plain --seed 2
+wait
+plain_artefacts_a_s2 | study.py artefacts --arch plain --seed 2 --names em_-6 ma_-6 step_-6
+plain_artefacts_b_s2 | study.py artefacts --arch plain --seed 2 --names other_-6 tremor_-6 white_-6
+plain_artefacts_c_s2 | study.py artefacts --arch plain --seed 2 --names flat em_0 moved
+plain_injected_s0 | natural.py injected ../../data/raw/mimic-iv-ecg-1.0 --arch plain --seed 0
+plain_injected_s1 | natural.py injected ../../data/raw/mimic-iv-ecg-1.0 --arch plain --seed 1
+plain_injected_s2 | natural.py injected ../../data/raw/mimic-iv-ecg-1.0 --arch plain --seed 2
+removal_prepare | study.py prepare --arch removal --seed 0
+removal_clean | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role clean --arch removal --seed 0
+wait
+plain_tables_s2 | study.py tables --arch plain --seed 2
+plain_site_s0 | natural.py tables ../../data/raw/mimic-iv-ecg-1.0 --arch plain --seed 0
+plain_site_s1 | natural.py tables ../../data/raw/mimic-iv-ecg-1.0 --arch plain --seed 1
+plain_site_s2 | natural.py tables ../../data/raw/mimic-iv-ecg-1.0 --arch plain --seed 2
+removal_artefacts_a | study.py artefacts --arch removal --seed 0 --names em_-6 ma_-6 step_-6
+removal_artefacts_b | study.py artefacts --arch removal --seed 0 --names other_-6 tremor_-6 white_-6
+removal_artefacts_c | study.py artefacts --arch removal --seed 0 --names flat em_0 moved
+removal_injected | natural.py injected ../../data/raw/mimic-iv-ecg-1.0 --arch removal --seed 0
+wait
+removal_tables | study.py tables --arch removal --seed 0
+removal_site | natural.py tables ../../data/raw/mimic-iv-ecg-1.0 --arch removal --seed 0
+plain_level | checks.py level ../../data/raw/mimic-iv-ecg-1.0 --arch plain --seeds 0 1 2
+removal_level | checks.py level ../../data/raw/mimic-iv-ecg-1.0 --arch removal --seeds 0
+plain_labels_s0 | labels.py ../../data/raw/mimic-iv-ecg-1.0 --arch plain --seed 0
+plain_labels_s1 | labels.py ../../data/raw/mimic-iv-ecg-1.0 --arch plain --seed 1
+plain_labels_s2 | labels.py ../../data/raw/mimic-iv-ecg-1.0 --arch plain --seed 2
+removal_labels | labels.py ../../data/raw/mimic-iv-ecg-1.0 --arch removal --seed 0
+wait
+resnet_prepare | study.py prepare --arch resnet --seed 0
+wait
+resnet_artefacts | study.py artefacts --arch resnet --seed 0
+wait
+resnet_tables | study.py tables --arch resnet --seed 0
+wait
+# Outputs of the margins under the six further kinds on the calibration recordings, for the reading of longer lists. Minutes each.
+lib_ptbxl_0 | library.py outputs ptbxl --seed 0
+lib_georgia_0 | library.py outputs georgia --seed 0
+lib_chapman_shaoxing_0 | library.py outputs chapman_shaoxing --seed 0
+lib_ningbo_0 | library.py outputs ningbo --seed 0
+lib_cpsc_2018_0 | library.py outputs cpsc_2018 --seed 0
+lib_sph_0 | library.py outputs sph --seed 0
+lib_ptbxl_1 | library.py outputs ptbxl --seed 1
+lib_georgia_1 | library.py outputs georgia --seed 1
+lib_chapman_shaoxing_1 | library.py outputs chapman_shaoxing --seed 1
+lib_ningbo_1 | library.py outputs ningbo --seed 1
+lib_cpsc_2018_1 | library.py outputs cpsc_2018 --seed 1
+lib_sph_1 | library.py outputs sph --seed 1
+lib_ptbxl_2 | library.py outputs ptbxl --seed 2
+lib_georgia_2 | library.py outputs georgia --seed 2
+lib_chapman_shaoxing_2 | library.py outputs chapman_shaoxing --seed 2
+lib_ningbo_2 | library.py outputs ningbo --seed 2
+lib_cpsc_2018_2 | library.py outputs cpsc_2018 --seed 2
+lib_sph_2 | library.py outputs sph --seed 2

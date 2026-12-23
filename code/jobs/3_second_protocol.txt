@@ -1,0 +1,116 @@
+# Second frozen protocol: fold 10, five databases of other hospitals, second set of MIMIC-IV-ECG. Every part was read once.
+held_first_s0 | study.py artefacts --part held --seed 0 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_first_s0 | sites.py outputs georgia --seed 0 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+chapman_shaoxing_first_s0 | sites.py outputs chapman_shaoxing --seed 0 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+ningbo_first_s0 | sites.py outputs ningbo --seed 0 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+cpsc_2018_first_s0 | sites.py outputs cpsc_2018 --seed 0 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+sph_first_s0 | sites.py outputs sph --seed 0 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_first_s1 | study.py artefacts --part held --seed 1 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_first_s1 | sites.py outputs georgia --seed 1 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+chapman_shaoxing_first_s1 | sites.py outputs chapman_shaoxing --seed 1 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+ningbo_first_s1 | sites.py outputs ningbo --seed 1 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+cpsc_2018_first_s1 | sites.py outputs cpsc_2018 --seed 1 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+sph_first_s1 | sites.py outputs sph --seed 1 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_first_s2 | study.py artefacts --part held --seed 2 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_first_s2 | sites.py outputs georgia --seed 2 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+chapman_shaoxing_first_s2 | sites.py outputs chapman_shaoxing --seed 2 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+ningbo_first_s2 | sites.py outputs ningbo --seed 2 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+cpsc_2018_first_s2 | sites.py outputs cpsc_2018 --seed 2 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+sph_first_s2 | sites.py outputs sph --seed 2 --names em_-6 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_noted_s0 | study.py noted --part held --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_noted_s1 | study.py noted --part held --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_noted_s2 | study.py noted --part held --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+wait
+held_0_s0 | study.py artefacts --part held --seed 0 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_0_s0 | sites.py outputs georgia --seed 0 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+chapman_shaoxing_0_s0 | sites.py outputs chapman_shaoxing --seed 0 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+ningbo_0_s0 | sites.py outputs ningbo --seed 0 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+cpsc_2018_0_s0 | sites.py outputs cpsc_2018 --seed 0 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+sph_0_s0 | sites.py outputs sph --seed 0 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_0_s1 | study.py artefacts --part held --seed 1 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_0_s1 | sites.py outputs georgia --seed 1 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+chapman_shaoxing_0_s1 | sites.py outputs chapman_shaoxing --seed 1 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+ningbo_0_s1 | sites.py outputs ningbo --seed 1 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+cpsc_2018_0_s1 | sites.py outputs cpsc_2018 --seed 1 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+sph_0_s1 | sites.py outputs sph --seed 1 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_0_s2 | study.py artefacts --part held --seed 2 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_0_s2 | sites.py outputs georgia --seed 2 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+chapman_shaoxing_0_s2 | sites.py outputs chapman_shaoxing --seed 2 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+ningbo_0_s2 | sites.py outputs ningbo --seed 2 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+cpsc_2018_0_s2 | sites.py outputs cpsc_2018 --seed 2 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+sph_0_s2 | sites.py outputs sph --seed 2 --names ma_-6 tremor_-6 em_0 wander_-12 gaps --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_1_s0 | study.py artefacts --part held --seed 0 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_1_s0 | sites.py outputs georgia --seed 0 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+chapman_shaoxing_1_s0 | sites.py outputs chapman_shaoxing --seed 0 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+ningbo_1_s0 | sites.py outputs ningbo --seed 0 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+cpsc_2018_1_s0 | sites.py outputs cpsc_2018 --seed 0 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+sph_1_s0 | sites.py outputs sph --seed 0 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_1_s1 | study.py artefacts --part held --seed 1 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_1_s1 | sites.py outputs georgia --seed 1 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+chapman_shaoxing_1_s1 | sites.py outputs chapman_shaoxing --seed 1 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+ningbo_1_s1 | sites.py outputs ningbo --seed 1 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+cpsc_2018_1_s1 | sites.py outputs cpsc_2018 --seed 1 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+sph_1_s1 | sites.py outputs sph --seed 1 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_1_s2 | study.py artefacts --part held --seed 2 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_1_s2 | sites.py outputs georgia --seed 2 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+chapman_shaoxing_1_s2 | sites.py outputs chapman_shaoxing --seed 2 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+ningbo_1_s2 | sites.py outputs ningbo --seed 2 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+cpsc_2018_1_s2 | sites.py outputs cpsc_2018 --seed 2 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+sph_1_s2 | sites.py outputs sph --seed 2 --names step_-6 white_-6 moved pulse_12 touch --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_2_s0 | study.py artefacts --part held --seed 0 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_2_s0 | sites.py outputs georgia --seed 0 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+chapman_shaoxing_2_s0 | sites.py outputs chapman_shaoxing --seed 0 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+ningbo_2_s0 | sites.py outputs ningbo --seed 0 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+cpsc_2018_2_s0 | sites.py outputs cpsc_2018 --seed 0 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+sph_2_s0 | sites.py outputs sph --seed 0 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_2_s1 | study.py artefacts --part held --seed 1 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_2_s1 | sites.py outputs georgia --seed 1 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+chapman_shaoxing_2_s1 | sites.py outputs chapman_shaoxing --seed 1 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+ningbo_2_s1 | sites.py outputs ningbo --seed 1 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+cpsc_2018_2_s1 | sites.py outputs cpsc_2018 --seed 1 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+sph_2_s1 | sites.py outputs sph --seed 1 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_2_s2 | study.py artefacts --part held --seed 2 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_2_s2 | sites.py outputs georgia --seed 2 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+chapman_shaoxing_2_s2 | sites.py outputs chapman_shaoxing --seed 2 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+ningbo_2_s2 | sites.py outputs ningbo --seed 2 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+cpsc_2018_2_s2 | sites.py outputs cpsc_2018 --seed 2 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+sph_2_s2 | sites.py outputs sph --seed 2 --names other_-6 flat wander_-6 pulse_0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+wait
+held_tables_s0 | study.py tables --part held --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_tables_s0 | sites.py tables georgia --seed 0
+chapman_shaoxing_tables_s0 | sites.py tables chapman_shaoxing --seed 0
+ningbo_tables_s0 | sites.py tables ningbo --seed 0
+cpsc_2018_tables_s0 | sites.py tables cpsc_2018 --seed 0
+sph_tables_s0 | sites.py tables sph --seed 0
+held_tables_s1 | study.py tables --part held --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_tables_s1 | sites.py tables georgia --seed 1
+chapman_shaoxing_tables_s1 | sites.py tables chapman_shaoxing --seed 1
+ningbo_tables_s1 | sites.py tables ningbo --seed 1
+cpsc_2018_tables_s1 | sites.py tables cpsc_2018 --seed 1
+sph_tables_s1 | sites.py tables sph --seed 1
+held_tables_s2 | study.py tables --part held --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+georgia_tables_s2 | sites.py tables georgia --seed 2
+chapman_shaoxing_tables_s2 | sites.py tables chapman_shaoxing --seed 2
+ningbo_tables_s2 | sites.py tables ningbo --seed 2
+cpsc_2018_tables_s2 | sites.py tables cpsc_2018 --seed 2
+sph_tables_s2 | sites.py tables sph --seed 2
+held_noted | noted.py --part held --seeds 0 1 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+wait
+second_read | second.py --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_labels_s0 | labels.py ../../data/raw/mimic-iv-ecg-1.0 --seed 0 --part held --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_labels_s1 | labels.py ../../data/raw/mimic-iv-ecg-1.0 --seed 1 --part held --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+held_labels_s2 | labels.py ../../data/raw/mimic-iv-ecg-1.0 --seed 2 --part held --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+wait
+second_prepare | ../novelty/mimic_records.py prepare ../../data/raw/mimic-iv-ecg-1.0/second
+wait
+second_warning_s0 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role warning --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+second_several_s0 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role several --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+second_apart_s0 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role apart --seed 0 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+second_warning_s1 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role warning --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+second_several_s1 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role several --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+second_apart_s1 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role apart --seed 1 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+second_warning_s2 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role warning --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+second_several_s2 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role several --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+second_apart_s2 | natural.py outputs ../../data/raw/mimic-iv-ecg-1.0 --role apart --seed 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
+wait
+second_unknown | unknown.py ../../data/raw/mimic-iv-ecg-1.0 --seeds 0 1 2 --protocol ../../protocols/2026-12-23_T3.2_protocol2_frozen.md
