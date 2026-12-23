@@ -10,7 +10,7 @@ $`x \in \mathbb{R}^{8 \times T}`$: the eight independent leads I, II, V1 to V6 t
 has an entry in every precordial lead because of the central terminal. What is recorded is
 
 ```math
-y = x + a_F\, e^\top, \qquad F \in \{1, \dots, 9\}\ \text{unknown},\quad e \in \mathbb{R}^T\ \text{arbitrary}. \tag{1}
+y = x + a_F\, e^\top, \qquad F \in \{1, \dots, 9\}\ \text{unknown},\quad e \in \mathbb{R}^T\ \text{arbitrary}. \qquad (1)
 ```
 
 Electrode motion, a displaced electrode, a lost contact, tremor, a pulse wave under the electrode and the potential of another person are all of this form. An interchange of two cables is not, two electrodes change.
@@ -18,7 +18,7 @@ Electrode motion, a displaced electrode, a lost contact, tremor, a pulse wave un
 For a set $`V`$ of electrodes let the rows of $`N_V`$ span the orthogonal complement of $`\{a_k : k \in V\}`$. The view without $`V`$ is $`u_V(y) = N_V\, y`$. From $`N_V a_F = 0`$ for $`F \in V`$:
 
 ```math
-u_V(y) = u_V(x) \quad \text{whenever } F \in V, \text{ for every } e. \tag{2}
+u_V(y) = u_V(x) \quad \text{whenever } F \in V, \text{ for every } e. \qquad (2)
 ```
 
 This is the lead algebra that clinicians use when they look for the lead that a limb electrode spares. It is not new.
@@ -35,13 +35,13 @@ Two quantities are read from views. Neither has to be right for the guarantee; p
 Null hypothesis for a positive statement, one for every suspect $`S`$ and label $`l`$:
 
 ```math
-H(S, l): \quad F = S \ \text{ and } \ D_l(x) = 0 . \tag{3}
+H(S, l): \quad F = S \ \text{ and } \ D_l(x) = 0 . \qquad (3)
 ```
 
 Under the alternative another electrode is disturbed, or none, and the decision is positive. The statistic is the generalised likelihood ratio over these cases, read from the view without $`S`$:
 
 ```math
-T^{+}(S, l) = \max\Bigl\{\, h_l(\{S\}),\ \max_{j \ne S}\bigl[\, h_l(\{S, j\}) + \mathrm{clip}(\lambda_j(S), -m, M)\, \bigr] \Bigr\}, \qquad 0 \le m,\ M < \infty . \tag{4}
+T^{+}(S, l) = \max\Bigl\{\, h_l(\{S\}),\ \max_{j \ne S}\bigl[\, h_l(\{S, j\}) + \mathrm{clip}(\lambda_j(S), -m, M)\, \bigr] \Bigr\}, \qquad 0 \le m,\ M < \infty . \qquad (4)
 ```
 
 $`T^{-}(S, l)`$ is the same with $`-h_l`$. The first term is the case that no other electrode is disturbed. It costs nothing in level and is the reason why hardly anything is lost on clean recordings.
@@ -49,13 +49,13 @@ $`T^{-}(S, l)`$ is the same with $`-h_l`$. The first term is the case that no ot
 Calibration. $`x_1, \dots, x_n`$: clean recordings, one per patient, none used to fit $`h`$ or $`\lambda`$. The value that a wrong statement would need in recording $`i`$:
 
 ```math
-W_i^{+}(S) = \max\{\, T_i^{+}(S, l) : D_l(x_i) = 0 \,\}, \qquad W_i^{-}(S) = \max\{\, T_i^{-}(S, l) : D_l(x_i) = 1 \,\}, \tag{5}
+W_i^{+}(S) = \max\{\, T_i^{+}(S, l) : D_l(x_i) = 0 \,\}, \qquad W_i^{-}(S) = \max\{\, T_i^{-}(S, l) : D_l(x_i) = 1 \,\}, \qquad (5)
 ```
 
 minus infinity if there is no such label. The critical value $`c^{\pm}(S)`$ is the smallest $`c`$ with
 
 ```math
-1 + \#\{\, i : W_i^{\pm}(S) > c \,\} \le \alpha\,(n + 1) . \tag{6}
+1 + \#\{\, i : W_i^{\pm}(S) > c \,\} \le \alpha\,(n + 1) . \qquad (6)
 ```
 
 $`H(S, l)`$ is refuted if $`T^{+}(S, l) \gt c^{+}(S)`$. Label $`l`$ is certified positive if $`H(S, l)`$ is refuted for all nine $`S`$ and the negative statement is not, negative in the same way with $`T^{-}`$; otherwise it stays open.
@@ -74,7 +74,7 @@ Special cases. $`m = M = 0`$: views alone. Only the first term of (4): one view 
 Let $`x_1, \dots, x_n, x`$ be exchangeable, and let $`F`$ be fixed, or random and independent of the recordings. Then for every $`e`$, which may depend on $`x`$, on the calibration recordings, on the classifier, on $`h`$ and $`\lambda`$,
 
 ```math
-P(\text{some } l \text{ is certified positive although } D_l(x) = 0) \le \alpha, \qquad P(\text{some } l \text{ is certified negative although } D_l(x) = 1) \le \alpha . \tag{7}
+P(\text{some } l \text{ is certified positive although } D_l(x) = 0) \le \alpha, \qquad P(\text{some } l \text{ is certified negative although } D_l(x) = 1) \le \alpha . \qquad (7)
 ```
 
 The labels may depend on each other in any way. If $`W_i(S)`$ is replaced by its maximum over $`S`$, so that all suspects have one critical value, (7) also holds for an $`F`$ that is chosen with knowledge of $`x`$ and of everything else.
@@ -109,7 +109,7 @@ for one electrode computes anyway. Nothing is guaranteed for every waveform here
 For $`S \ne F`$ and every $`e`$: $`T^{+}(S, l)`$ computed from $`y`$ is at least $`h_l(\{S, F\}) - m`$, a value of the clean recording. Hence a label is certified positive for every $`e`$ on electrode $`F`$ if
 
 ```math
-h_l(\{S, F\}) - m > c^{+}(S) \ \text{for all } S \ne F, \qquad T^{+}(F, l) > c^{+}(F), \qquad T^{-}(F, l) \le c^{-}(F), \tag{8}
+h_l(\{S, F\}) - m > c^{+}(S) \ \text{for all } S \ne F, \qquad T^{+}(F, l) > c^{+}(F), \qquad T^{-}(F, l) \le c^{-}(F), \qquad (8)
 ```
 
 all computed from $`x`$. The same for negative statements with the signs exchanged.
@@ -125,7 +125,7 @@ Let $`P_d`$ be the law of $`x`$ given $`D_l(x) = d`$. Take any procedure whose p
 powerful test of level $`\alpha_0`$ of $`P_0`$ against $`P_1`$ that sees $`u_{\{S, F\}}`$ only. Then there is a waveform on $`F`$ for which
 
 ```math
-P(\text{positive certificate for } l \mid D_l(x) = 1) \le \min_{S \ne F} \beta_{SF}(\alpha_0) . \tag{9}
+P(\text{positive certificate for } l \mid D_l(x) = 1) \le \min_{S \ne F} \beta_{SF}(\alpha_0) . \qquad (9)
 ```
 
 A procedure with the level of Theorem 1 is of this kind with $`\alpha_0 = \alpha / P(D_l = 0)`$.
